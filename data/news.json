@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "game": 1,
+    "type": "イベント・ガチャ",
+    "headline": "冬の港で限定任務がスタート",
+    "summary": "毎日更新される任務で雪の結晶を集めよう。\n交換所には冬の家具が登場します。",
+    "source": "Yostar（サンプル）",
+    "url": "https://www.azurlane.jp/",
+    "published": "2026-12-16T08:00:00+09:00"
+  },
+  {
+    "id": 2,
+    "game": 2,
+    "type": "大会",
+    "headline": "週末の交流大会、参加受付中",
+    "summary": "初心者向けの部門も用意されています。\n試合形式は先に2勝した選手の勝ちです。",
+    "source": "カプコン（サンプル）",
+    "url": "https://www.streetfighter.com/6/ja-jp/",
+    "published": "2026-12-15T08:00:00+09:00"
+  },
+  {
+    "id": 3,
+    "game": 3,
+    "type": "その他",
+    "headline": "新しい星霊の紹介映像を公開",
+    "summary": "草原で暮らす小さな星霊が登場。\n冒険を助ける能力も紹介されています。",
+    "source": "Manjuu（サンプル）",
+    "url": "https://azurpromilia.com/",
+    "published": "2026-12-14T08:00:00+09:00"
+  },
+  {
+    "id": 4,
+    "game": 4,
+    "type": "発売",
+    "headline": "ダウンロード版の発売が決定",
+    "summary": "星をつないで旅する冒険RPG。\n初回特典は夜空を描いた地図です。",
+    "source": "月灯舎（サンプル）",
+    "url": "https://example.com/4",
+    "published": "2026-12-13T08:00:00+09:00"
+  },
+  {
+    "id": 5,
+    "game": 5,
+    "type": "アップデート",
+    "headline": "新コース「湾岸線」を追加",
+    "summary": "体験版で夜の海岸を走れます。\nタイムアタックにも対応しました。",
+    "source": "Orbit（サンプル）",
+    "url": "https://example.com/5",
+    "published": "2026-12-12T08:00:00+09:00"
+  },
+  {
+    "id": 6,
+    "game": 6,
+    "type": "セール",
+    "headline": "予約限定の割引を実施",
+    "summary": "予約期間中は通常価格から10％引き。\n特典の便箋も付属します。",
+    "source": "月灯舎（サンプル）",
+    "url": "https://example.com/6",
+    "published": "2026-12-11T08:00:00+09:00"
+  },
+  {
+    "id": 7,
+    "game": 7,
+    "type": "その他",
+    "headline": "制作日誌の第1回を公開",
+    "summary": "開発チームが舞台設定を紹介。\n空中都市の設計図も掲載しています。",
+    "source": "Orbit（サンプル）",
+    "url": "https://example.com/7",
+    "published": "2026-12-10T08:00:00+09:00"
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "title": "アズールレーン",
+    "genre": "シューティング",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "maker": "Yostar",
+    "price": null,
+    "online": true,
+    "official": "https://www.azurlane.jp/",
+    "release": null,
+    "precision": "未定",
+    "checkedAt": "2026-12-16T09:00:00+09:00",
+    "addedAt": "2026-12-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "id": 2,
+    "title": "ストリートファイター6",
+    "genre": "格闘",
+    "platforms": [
+      "PS5",
+      "PS4",
+      "PC",
+      "Xbox"
+    ],
+    "maker": "カプコン",
+    "price": null,
+    "online": true,
+    "official": "https://www.streetfighter.com/6/ja-jp/",
+    "release": null,
+    "precision": "未定",
+    "checkedAt": "2026-12-16T09:00:00+09:00",
+    "addedAt": "2026-12-02",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "id": 3,
+    "title": "アズールプロミリア",
+    "genre": "RPG",
+    "platforms": [
+      "PC",
+      "PS5"
+    ],
+    "maker": "Manjuu",
+    "price": null,
+    "online": true,
+    "official": "https://azurpromilia.com/",
+    "release": null,
+    "precision": "未定",
+    "checkedAt": "2026-12-16T09:00:00+09:00",
+    "addedAt": "2026-12-03",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "id": 4,
+    "title": "星渡りのリュカ",
+    "genre": "RPG",
+    "platforms": [
+      "Switch",
+      "PC"
+    ],
+    "maker": "月灯舎",
+    "price": 4800,
+    "online": true,
+    "official": "https://example.com/4",
+    "release": "2026-12-18",
+    "precision": "確定",
+    "checkedAt": "2026-12-16T09:00:00+09:00",
+    "addedAt": "2026-12-04",
+    "shops": {
+      "amazon": "https://example.com/4",
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "id": 5,
+    "title": "ネオンラリー",
+    "genre": "レース",
+    "platforms": [
+      "PC",
+      "PS5"
+    ],
+    "maker": "Orbit",
+    "price": 2400,
+    "online": true,
+    "official": "https://example.com/5",
+    "release": "2026-12-25",
+    "precision": "確定",
+    "checkedAt": "2026-12-16T09:00:00+09:00",
+    "addedAt": "2026-12-05",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "id": 6,
+    "title": "雲上の郵便局",
+    "genre": "RPG",
+    "platforms": [
+      "Switch"
+    ],
+    "maker": "月灯舎",
+    "price": 3200,
+    "online": false,
+    "official": "https://example.com/6",
+    "release": "2027-02",
+    "precision": "年月",
+    "checkedAt": "2026-12-16T09:00:00+09:00",
+    "addedAt": "2026-12-06",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "id": 7,
+    "title": "ミラージュ・ゼロ",
+    "genre": "格闘",
+    "platforms": [
+      "PC"
+    ],
+    "maker": "Orbit",
+    "price": null,
+    "online": true,
+    "official": "https://example.com/7",
+    "release": "2027",
+    "precision": "年内",
+    "checkedAt": "2026-12-16T09:00:00+09:00",
+    "addedAt": "2026-12-07",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  }
+]

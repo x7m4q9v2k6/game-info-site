@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "game": 1,
+    "name": "雪夜の港・交換所",
+    "type": "イベント終了",
+    "start": "2026-12-11T10:00:00+09:00",
+    "end": "2026-12-16T23:00:00+09:00",
+    "official": "https://www.azurlane.jp/"
+  },
+  {
+    "id": 2,
+    "game": 2,
+    "name": "冬のバランス調整",
+    "type": "アップデート",
+    "start": "2026-12-16T10:00:00+09:00",
+    "end": null,
+    "official": "https://www.streetfighter.com/6/ja-jp/"
+  },
+  {
+    "id": 3,
+    "game": 3,
+    "name": "星の草原 先行体験",
+    "type": "体験版",
+    "start": "2026-12-17T10:00:00+09:00",
+    "end": null,
+    "official": "https://azurpromilia.com/"
+  },
+  {
+    "id": 4,
+    "game": 4,
+    "name": "星渡りのリュカ",
+    "type": "発売",
+    "start": "2026-12-18T10:00:00+09:00",
+    "end": null,
+    "official": "https://example.com/4"
+  },
+  {
+    "id": 5,
+    "game": 2,
+    "name": "週末交流大会 受付",
+    "type": "イベント終了",
+    "start": "2026-12-14T10:00:00+09:00",
+    "end": "2026-12-19T23:00:00+09:00",
+    "official": "https://www.streetfighter.com/6/ja-jp/"
+  },
+  {
+    "id": 6,
+    "game": 5,
+    "name": "ダウンロード版",
+    "type": "予約開始",
+    "start": "2026-12-20T10:00:00+09:00",
+    "end": null,
+    "official": "https://example.com/5"
+  },
+  {
+    "id": 7,
+    "game": 5,
+    "name": "ネオンラリー",
+    "type": "発売",
+    "start": "2026-12-25T10:00:00+09:00",
+    "end": null,
+    "official": "https://example.com/5"
+  },
+  {
+    "id": 8,
+    "game": 6,
+    "name": "空の配達便",
+    "type": "体験版",
+    "start": "2026-12-28T10:00:00+09:00",
+    "end": null,
+    "official": "https://example.com/6"
+  },
+  {
+    "id": 9,
+    "game": 1,
+    "name": "新春ログイン祭",
+    "type": "イベント終了",
+    "start": "2026-12-30T10:00:00+09:00",
+    "end": "2027-01-04T23:00:00+09:00",
+    "official": "https://www.azurlane.jp/"
+  }
+]
