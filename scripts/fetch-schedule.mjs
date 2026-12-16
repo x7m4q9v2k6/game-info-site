@@ -36,6 +36,10 @@ const platforms = new Map([
   ['PC (Microsoft Windows)', 'PC'],
 ])
 
+const targetPlatforms = new Set([
+  'PS5', 'PS4', 'Switch 2', 'Switch', 'Xbox Series X|S', 'Xbox One', 'iOS', 'Android',
+])
+
 async function post(url, body, headers) {
   const res = await fetch(url, { method: 'POST', body, headers, signal: AbortSignal.timeout(30000) })
   if (!res.ok) throw Error(url + ' HTTP ' + res.status)
@@ -54,7 +58,7 @@ async function fetchDates(today) {
   for (let i = 0; i < 4; i++) {
     const from = start + i * interval
     const batch = await post('https://api.igdb.com/v4/release_dates', `
-      fields date, human, date_format.format, region, platform.name, game.id, game.name, game.url, game.game_type,
+      fields date, human, date_format.format, region, platform.name, game.id, game.name, game.url, game.game_type, game.hypes,
         game.genres.name, game.platforms.name, game.alternative_names.name, game.alternative_names.comment,
         game.involved_companies.company.name, game.involved_companies.developer, game.involved_companies.publisher;
       where date >= ${from} & date < ${from + interval};
@@ -81,22 +85,26 @@ function convert(rows, checkedAt) {
     const prev = selected.get(game.id)
     if (!prev || rank(row.region) < rank(prev.region)) selected.set(game.id, row)
   }
-  return [...selected.values()].map(({ game, date }) => {
+  const results = []
+  for (const { game, date } of selected.values()) {
+    const names = (game.platforms || []).map(p => platforms.get(p.name) || p.name)
+    if (!names.some(name => targetPlatforms.has(name)) && (game.hypes ?? 0) < 5) continue
     const title = game.alternative_names?.find(a => /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u.test(a.name))?.name || game.name
     const genre = game.genres?.[0]?.name
     const companies = game.involved_companies || []
     const company = role => companies.find(c => c[role] && c.company?.name)?.company.name
     if (!title?.trim() || new URL(game.url).protocol !== 'https:') throw Error('タイトルまたはURLが不正です')
-    return {
+    results.push({
       id: base + game.id, title, genre: genres.get(genre) || genre || 'その他',
-      platforms: (game.platforms || []).map(p => platforms.get(p.name) || p.name),
+      platforms: names,
       maker: company('publisher') || company('developer') || '不明',
       price: null, online: null, official: game.url,
       release: new Date(date * 1000).toISOString().slice(0, 10), precision: '確定',
       checkedAt, addedAt: checkedAt.slice(0, 10),
       shops: { amazon: null, rakuten: null, yahoo: null }
-    }
-  })
+    })
+  }
+  return { confirmedCount: selected.size, results }
 }
 
 function manual(file) {
@@ -128,8 +136,8 @@ const normalize = title => title.normalize('NFKC').replace(/\s/g, '')
 try {
   const checkedAt = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 19) + '+09:00'
   const rows = await fetchDates(checkedAt.slice(0, 10))
-  const results = convert(rows, checkedAt)
-  console.log(`API取得 ${rows.length}件、確定日として採用 ${results.length}件（ゲームID重複排除後）`)
+  const { confirmedCount, results } = convert(rows, checkedAt)
+  console.log(`API取得 ${rows.length}件、確定日として採用 ${confirmedCount}件（ゲームID重複排除後）、絞り込み後 ${results.length}件`)
   if (!results.length) throw Error('取得対象が0件のため更新しません')
   const games = manual('games.json')
   const events = manual('events.json')
