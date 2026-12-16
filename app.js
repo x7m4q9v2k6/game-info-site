@@ -1,7 +1,7 @@
 const main = document.querySelector('main')
 const tabs = ['ホーム','スケジュール','カレンダー','最新情報','フォロー中']
 const types = ['発売','予約開始','体験版','アップデート','イベント終了']
-const today = localStorage.getItem('gp-live') ? new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo'}).format(new Date()) : '2026-12-16'
+const today = new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo'}).format(new Date())
 const days = date => (Date.parse(date.slice(0,10))-Date.parse(today))/86400000
 const stamp = s => s.slice(0,16).replace('T',' ')
 const dateLabel = g => g.release ? g.release.replace('-','年').replace('-','月')+
@@ -9,7 +9,7 @@ const dateLabel = g => g.release ? g.release.replace('-','年').replace('-','月
 const money = g => g.price===null?'価格未定':g.price.toLocaleString('ja-JP')+'円'
 const list = (items,fn) => items.map(fn).join('') || '<p>該当する情報はありません</p>'
 const section = (title,body) => '<section><h2>'+title+'</h2>'+body+'</section>'
-const follows = new Set(JSON.parse(localStorage.getItem('gp-follow') || '[1,2,4]'))
+const follows = new Set(JSON.parse(localStorage.getItem('gp-follow') || '[1,2,3]'))
 const reads = new Set(JSON.parse(localStorage.getItem('gp-read') || '[]'))
 let games,events,news,q,page
 const game = id => games.find(g=>g.id===id)
@@ -66,10 +66,12 @@ function schedule(){
   items.sort(sort==='価格順'?(a,b)=>(a.price??Infinity)-(b.price??Infinity):
     sort==='新着順'?(a,b)=>b.addedAt.localeCompare(a.addedAt):byRelease)
   for(const g of items){
-    const key=g.precision==='確定'?dateLabel(g).replace(/月.*/,'月'):dateLabel(g)
+    const key=g.precision==='確定'&&days(g.release)<0?'発売済み・運営中':
+      g.precision==='確定'?dateLabel(g).replace(/月.*/,'月'):dateLabel(g)
     ;(groups[key]??=[]).push(g)
   }
-  const keys=Object.keys(groups).sort((a,b)=>Number(a==='発売日未定')-Number(b==='発売日未定'))
+  const lastGroups=['発売日未定','発売済み・運営中']
+  const keys=Object.keys(groups).sort((a,b)=>lastGroups.indexOf(a)-lastGroups.indexOf(b))
   return `<form><input type="search" name="keyword" placeholder="タイトル・メーカーを検索">
     ${select('genre','ジャンル',games.map(g=>g.genre))}
     ${select('platform','機種',games.flatMap(g=>g.platforms))}
@@ -154,11 +156,4 @@ Promise.all(['games','events','news'].map(name=>fetch('data/'+name+'.json').then
   main.textContent='読み込めませんでした。README の手順で HTTP サーバーを起動してください。'
   console.error(error)
 })
-const clock=document.querySelector('#clock')
-clock.textContent=localStorage.getItem('gp-live')?'現在日付 ⇄':'デモ日付 2026/12/16 ⇄'
-clock.title='デモ日付と現在日付を切り替え'
-clock.onclick=()=>{
-  if(localStorage.getItem('gp-live'))localStorage.removeItem('gp-live')
-  else localStorage.setItem('gp-live','1')
-  location.reload()
-}
+document.querySelector('#clock').textContent='今日 '+today.replaceAll('-','/')
