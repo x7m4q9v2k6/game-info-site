@@ -13,7 +13,7 @@ const follows = new Set(JSON.parse(localStorage.getItem('gp-follow') || '[1,2,3]
 const reads = new Set(JSON.parse(localStorage.getItem('gp-read') || '[]'))
 let games,events,news,q,page
 const game = id => games.find(g=>g.id===id)
-const link = id => `<a href="?game=${id}">${game(id).title}</a>`
+const link = id => `<a href="?game=${id}">${escapeHTML(game(id).title)}</a>`
 const button = id => `<button data-follow="${id}" aria-pressed="${follows.has(id)}">${follows.has(id)?'★ フォロー中':'☆ フォロー'}</button>`
 const unread = id => news.filter(n=>n.game===id&&!reads.has(n.id)).length
 const next = id => events.find(e=>e.game===id&&days(e.date)>=0)
@@ -22,14 +22,14 @@ function eventRow(e){
   const d=days(e.date)
   const end=e.type==='イベント終了'&&d>=0
   return `<article><div><small>${stamp(e.date).slice(5)}　</small>${badge(e.type)}
-    <h3>${e.name}</h3>${link(e.game)} · <a href="${e.official}">公式 ↗</a></div>
+    <h3>${escapeHTML(e.name)}</h3>${link(e.game)} · <a href="${escapeHTML(e.official)}">公式 ↗</a></div>
     ${end?`<b class="urgent">${d?'あと'+d+'日':'本日終了'}</b>`:''}</article>`
 }
 function card(g){
   const d=g.precision==='確定'?days(g.release):-1
   const upcoming=next(g.id)
   return `<article><div><small>${dateLabel(g)}　${d>=0?d?'あと'+d+'日':'本日発売':''}</small>
-    <h3>${link(g.id)}</h3>${g.platforms.join(' / ')} · ${money(g)}
+    <h3>${link(g.id)}</h3>${escapeHTML(g.platforms.join(' / '))} · ${money(g)}
     ${page===4?`<p>未読 ${unread(g.id)}件 · ${upcoming?stamp(upcoming.date).slice(0,10)+' '+upcoming.type:'予定なし'}</p>`:''}</div>${button(g.id)}</article>`
 }
 const escapeHTML = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -52,7 +52,7 @@ function home(){
 }
 const check=(k,label)=>`<label><input type="checkbox" name="${k}" ${q.has(k)?'checked':''}>${label}</label>`
 const only=()=>check('only','フォロー中のみ')
-const select=(k,label,values)=>`<select aria-label="${label}" name="${k}"><option value="">${label}</option>${[...new Set(values)].map(v=>`<option ${v===q.get(k)?'selected':''}>${v}</option>`).join('')}</select>`
+const select=(k,label,values)=>`<select aria-label="${label}" name="${k}"><option value="">${label}</option>${[...new Set(values)].map(v=>`<option ${v===q.get(k)?'selected':''}>${escapeHTML(v)}</option>`).join('')}</select>`
 const match=(k,v)=>!q.get(k)||q.get(k)===v
 const byRelease=(a,b)=>(a.release||'z').localeCompare(b.release||'z')
 const bucket=g=>g.price===null?'価格未定':g.price<3000?'3,000円未満':'3,000円以上'
@@ -61,7 +61,7 @@ function schedule(){
   const sort=q.get('sort')
   const items=games.filter(g=>
     (!q.has('only')||follows.has(g.id))&&match('genre',g.genre)&&match('maker',g.maker)&&
-    g.platforms.some(p=>match('platform',p))&&match('price',bucket(g))&&(match('period',g.precision)||q.get('period')===g.release?.slice(0,7))&&
+    (!q.get('platform')||g.platforms.includes(q.get('platform')))&&match('price',bucket(g))&&(match('period',g.precision)||q.get('period')===g.release?.slice(0,7))&&
     [g.title,g.genre,g.maker,...g.platforms].join(' ').toLowerCase().includes((q.get('keyword')||'').trim().toLowerCase()))
   items.sort(sort==='価格順'?(a,b)=>(a.price??Infinity)-(b.price??Infinity):
     sort==='新着順'?(a,b)=>b.addedAt.localeCompare(a.addedAt):byRelease)
@@ -93,7 +93,7 @@ function calendar(){
   while(start.toISOString().startsWith(month)){
     const day=start.toISOString().slice(0,10)
     const matches=entries.filter(e=>e.date.startsWith(day))
-    grid+=`<div class="${day===today?'today':''}">${start.getUTCDate()}${matches.map(e=>`<a href="#ev${e.id}">${badge(e.type)}<small>${e.name}</small></a>`).join('')}</div>`
+    grid+=`<div class="${day===today?'today':''}">${start.getUTCDate()}${matches.map(e=>`<a href="#ev${e.id}">${badge(e.type)}<small>${escapeHTML(e.name)}</small></a>`).join('')}</div>`
     start.setUTCDate(start.getUTCDate()+1)
   }
   return `<article><a href="?tab=2&month=${offset-1}">← 前月</a><b>${month}</b><a href="?tab=2&month=${offset+1}">次月 →</a></article>
@@ -107,8 +107,8 @@ function latest(){
 function detail(g){
   const shops=Object.entries(g.shops).filter(([,url])=>url).map(([k,url])=>
     `<a href="${url}" rel="sponsored noopener noreferrer" target="_blank">${{amazon:'Amazon',rakuten:'楽天',yahoo:'Yahoo!ショッピング'}[k]} ↗</a>`).join('　')
-  return `<h1>${g.title}</h1><section>${card(g)}<p>${g.genre} · ${g.maker} · オンライン${g.online?'対応':'非対応'}</p>
-    <a href="${g.official}">公式サイト ↗</a>　最終確認 ${stamp(g.checkedAt)}</section>
+  return `<h1>${escapeHTML(g.title)}</h1><section>${card(g)}<p>${escapeHTML(g.genre)} · ${escapeHTML(g.maker)} · オンライン${g.online===null?'不明':g.online?'対応':'非対応'}</p>
+    <a href="${escapeHTML(g.official)}">公式サイト ↗</a>　最終確認 ${stamp(g.checkedAt)}</section>
     ${section('購入リンク（PR）',shops||'購入リンクは準備中')}
     ${section('予定',list(events.filter(e=>e.game===g.id),eventRow))}
     ${section('最新情報',list(news.filter(n=>n.game===g.id),story))}`

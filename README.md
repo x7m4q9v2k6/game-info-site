@@ -42,3 +42,13 @@ JSON を fetch するため HTTP 経由で開いてください。停止は Ctrl
 2. 対応する events を追加します。イベント終了は end 必須で、他の予定は start を表示します。発売予定をカレンダーにも載せる場合は events にも追加します。
 3. HTML に展開するため、手元で確認したテキストだけを使い、HTML 特殊文字はエスケープし、URL は信頼できる HTTPS に限定してください。
 4. ヘッダーと README の確認日を更新し、一覧、出典、日付、リンクを確認します。
+
+## IGDB 発売予定の自動更新
+
+GitHub Actions の「Update release schedule」が毎日日本時間03時（UTC 18時）に実行されます。手動実行も可能です。[Twitch 開発者コンソール](https://dev.twitch.tv/console/apps) でアプリを作成し、Client ID と発行した Client Secret をリポジトリの Settings → Secrets and variables → Actions にそれぞれ `IGDB_CLIENT_ID`、`IGDB_CLIENT_SECRET` として登録してください。チャットやファイルには貼らないでください。未設定時は Actions はスキップし、同名の環境変数を使う `node scripts/fetch-schedule.mjs` の直接実行はエラーになります。
+
+日本時間の今日から120日後までの確定日を日付順に最大500件取得し、本編・リメイク・リマスターを作品別にまとめます。日本、全世界、その他の順に発売日を選ぶため、海外発売日を含みます。機種は作品全体の対応機種です。オンライン不明は null、リンク先は IGDB の作品ページです。
+
+games.json と events.json の ID 100000 未満は手動用として保持し、100000 以上を毎回置換します。ゲームと発売予定には同じ ID（100000 + IGDB のゲーム ID）を使います。NFKC 正規化と空白除去後に手動タイトルと一致する作品は追加しません。取得エラーや対象0件の場合は更新しません。
+
+[IGDB API の利用条件・提携案内](https://api-docs.igdb.com/#partnership) を確認してください。非商用利用は無料です。商用利用には提携が必要です。フッターの IGDB へのリンク付き出典表示を維持してください。
