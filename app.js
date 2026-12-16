@@ -9,8 +9,9 @@ const dateLabel = g => g.release ? g.release.replace('-','年').replace('-','月
 const money = g => g.price===null?'価格未定':g.price.toLocaleString('ja-JP')+'円'
 const list = (items,fn) => items.map(fn).join('') || '<p>該当する情報はありません</p>'
 const section = (title,body) => '<section><h2>'+title+'</h2>'+body+'</section>'
-const follows = new Set(JSON.parse(localStorage.getItem('gp-follow') || '[1,2,3]'))
-const reads = new Set(JSON.parse(localStorage.getItem('gp-read') || '[]'))
+const storageKeys = {follow:'gp-follow-v2',read:'gp-read'}
+const follows = new Set(JSON.parse(localStorage.getItem(storageKeys.follow) || '[]'))
+const reads = new Set(JSON.parse(localStorage.getItem(storageKeys.read) || '[]'))
 let games,events,news,q,page
 const game = id => games.find(g=>g.id===id)
 const link = id => `<a href="?game=${id}">${escapeHTML(game(id).title)}</a>`
@@ -141,7 +142,7 @@ main.onclick=e=>{
     if(!id)continue
     if(set.has(id))set.delete(id)
     else set.add(id)
-    localStorage.setItem('gp-'+key,JSON.stringify([...set]))
+    localStorage.setItem(storageKeys[key],JSON.stringify([...set]))
     render()
   }
 }
