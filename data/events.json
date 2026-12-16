@@ -108,33 +108,6 @@
     "official": "https://www.d3p.co.jp/edf_switch2/edf6/"
   },
   {
-    "id": 483456,
-    "game": 483456,
-    "name": "Hunter From Hell 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hunter-from-hell--1"
-  },
-  {
-    "id": 491329,
-    "game": 491329,
-    "name": "Demon With a Candy Crisis 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/demon-with-a-candy-crisis"
-  },
-  {
-    "id": 518573,
-    "game": 518573,
-    "name": "Hexwell 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hexwell"
-  },
-  {
     "id": 528997,
     "game": 528997,
     "name": "Haul Yeah! 発売",
@@ -153,15 +126,6 @@
     "official": "https://www.igdb.com/games/dancin-divas"
   },
   {
-    "id": 512652,
-    "game": 512652,
-    "name": "Last Rites 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/last-rites--3"
-  },
-  {
     "id": 530634,
     "game": 530634,
     "name": "Gloosh! 発売",
@@ -169,15 +133,6 @@
     "start": "2026-12-16T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/gloosh"
-  },
-  {
-    "id": 531115,
-    "game": 531115,
-    "name": "Dismal Night 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dismal-night"
   },
   {
     "id": 531377,
@@ -189,168 +144,6 @@
     "official": "https://www.igdb.com/games/roll-in-paradise"
   },
   {
-    "id": 398115,
-    "game": 398115,
-    "name": "Hoodies Squad: Alcoholypse 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hoodies-squad-alcoholypse"
-  },
-  {
-    "id": 527991,
-    "game": 527991,
-    "name": "Hardpack Rally 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hardpack-rally"
-  },
-  {
-    "id": 409309,
-    "game": 409309,
-    "name": "Fakutori 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fakutori"
-  },
-  {
-    "id": 471084,
-    "game": 471084,
-    "name": "Night at the Mall 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/night-at-the-mall"
-  },
-  {
-    "id": 428337,
-    "game": 428337,
-    "name": "Smile Thief 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/smile-thief"
-  },
-  {
-    "id": 516647,
-    "game": 516647,
-    "name": "Did You See That? 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/did-you-see-that"
-  },
-  {
-    "id": 517247,
-    "game": 517247,
-    "name": "Punching a Dirty Wizard 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/punching-a-dirty-wizard"
-  },
-  {
-    "id": 525610,
-    "game": 525610,
-    "name": "Recycle Rivals 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/recycle-rivals"
-  },
-  {
-    "id": 532496,
-    "game": 532496,
-    "name": "Neverwake 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/neverwake"
-  },
-  {
-    "id": 532985,
-    "game": 532985,
-    "name": "Oink & Coin 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/oink-and-coin"
-  },
-  {
-    "id": 533983,
-    "game": 533983,
-    "name": "Homeless 1999 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/homeless-1999"
-  },
-  {
-    "id": 534052,
-    "game": 534052,
-    "name": "50 Trillion Grains of Sand 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/50-trillion-grains-of-sand"
-  },
-  {
-    "id": 534811,
-    "game": 534811,
-    "name": "What Do You See, Nell? 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/what-do-you-see-nell"
-  },
-  {
-    "id": 534965,
-    "game": 534965,
-    "name": "Fear Not: Christmas Night 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fear-not-christmas-night"
-  },
-  {
-    "id": 535678,
-    "game": 535678,
-    "name": "Streets Ahead: City Builder 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/streets-ahead-city-builder"
-  },
-  {
-    "id": 485492,
-    "game": 485492,
-    "name": "Rudravati: Curse of Bhankilla 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/rudravati-curse-of-bhankilla"
-  },
-  {
-    "id": 535944,
-    "game": 535944,
-    "name": "Tontics: Gallery Heist 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/tontics-gallery-heist"
-  },
-  {
-    "id": 533154,
-    "game": 533154,
-    "name": "Project Sena 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/project-sena"
-  },
-  {
     "id": 516842,
     "game": 516842,
     "name": "PBA Pro Bowling 2027 発売",
@@ -358,33 +151,6 @@
     "start": "2026-12-17T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/pba-pro-bowling-2027"
-  },
-  {
-    "id": 519611,
-    "game": 519611,
-    "name": "Sakurairo Prism: Beyond the Bloom 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/sakurairo-prism-beyond-the-bloom"
-  },
-  {
-    "id": 525981,
-    "game": 525981,
-    "name": "Starwake 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/starwake"
-  },
-  {
-    "id": 503093,
-    "game": 503093,
-    "name": "Archivist: Tidy Up & Sort 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/archivist-tidy-up-and-sort"
   },
   {
     "id": 507733,
@@ -414,15 +180,6 @@
     "official": "https://www.igdb.com/games/aooni2"
   },
   {
-    "id": 530721,
-    "game": 530721,
-    "name": "Phantom Shapes 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/phantom-shapes"
-  },
-  {
     "id": 531487,
     "game": 531487,
     "name": "Wagon Keep 発売",
@@ -432,60 +189,6 @@
     "official": "https://www.igdb.com/games/wagon-keep"
   },
   {
-    "id": 531832,
-    "game": 531832,
-    "name": "Haul 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/haul"
-  },
-  {
-    "id": 490074,
-    "game": 490074,
-    "name": "The White Lamb: No Shelter 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-white-lamb-no-shelter"
-  },
-  {
-    "id": 506932,
-    "game": 506932,
-    "name": "School Owner Simulator 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/school-owner-simulator"
-  },
-  {
-    "id": 519913,
-    "game": 519913,
-    "name": "My Desktop Dwarf: Taskbar Forge 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/my-desktop-dwarf-taskbar-forge"
-  },
-  {
-    "id": 523809,
-    "game": 523809,
-    "name": "Aqua Factory Simulator 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/aqua-factory-simulator"
-  },
-  {
-    "id": 523952,
-    "game": 523952,
-    "name": "Islandry 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/islandry"
-  },
-  {
     "id": 438929,
     "game": 438929,
     "name": "Collectible Cars Shop Simulator 発売",
@@ -493,123 +196,6 @@
     "start": "2026-12-17T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/collectible-cars-shop-simulator"
-  },
-  {
-    "id": 531017,
-    "game": 531017,
-    "name": "White Line North: Dog Sled Racing 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/white-line-north-dog-sled-racing"
-  },
-  {
-    "id": 290870,
-    "game": 290870,
-    "name": "Revasion 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/revasion"
-  },
-  {
-    "id": 391779,
-    "game": 391779,
-    "name": "TinkerTale: Diorama Maker 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/tinkertale-diorama-maker"
-  },
-  {
-    "id": 411834,
-    "game": 411834,
-    "name": "Meat Engine 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/meat-engine"
-  },
-  {
-    "id": 490009,
-    "game": 490009,
-    "name": "SacriFrogos 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/sacrifrogos"
-  },
-  {
-    "id": 507724,
-    "game": 507724,
-    "name": "怪兽公主：集结！超超超生存大战略 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/kaiju-princess-super-survivor-showdown"
-  },
-  {
-    "id": 522305,
-    "game": 522305,
-    "name": "Archi Vista 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/archi-vista"
-  },
-  {
-    "id": 525030,
-    "game": 525030,
-    "name": "Adventure Reznara 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/adventure-reznara--1"
-  },
-  {
-    "id": 529193,
-    "game": 529193,
-    "name": "Dull Ache 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dull-ache--1"
-  },
-  {
-    "id": 532087,
-    "game": 532087,
-    "name": "Motherlode 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/motherlode"
-  },
-  {
-    "id": 532359,
-    "game": 532359,
-    "name": "Greed, the Dice Game 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/greed-the-dice-game"
-  },
-  {
-    "id": 532584,
-    "game": 532584,
-    "name": "The Misprint: One in a Million Words 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-misprint-one-in-a-million-words"
-  },
-  {
-    "id": 532650,
-    "game": 532650,
-    "name": "Rat Cleaning Crew 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/rat-cleaning-crew"
   },
   {
     "id": 226512,
@@ -639,24 +225,6 @@
     "official": "https://www.igdb.com/games/ame-nochi-hare-onna"
   },
   {
-    "id": 533396,
-    "game": 533396,
-    "name": "Auto Supply Simulator 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/auto-supply-simulator"
-  },
-  {
-    "id": 533628,
-    "game": 533628,
-    "name": "Territory Battle 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/territory-battle"
-  },
-  {
     "id": 533731,
     "game": 533731,
     "name": "Catch the Culprit: Detective Charlie & Revenger Sam 発売",
@@ -684,24 +252,6 @@
     "official": "https://www.igdb.com/games/quasimorph"
   },
   {
-    "id": 534357,
-    "game": 534357,
-    "name": "Big Bad Monkey 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/big-bad-monkey"
-  },
-  {
-    "id": 534397,
-    "game": 534397,
-    "name": "Glyphdrome 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/glyphdrome"
-  },
-  {
     "id": 442117,
     "game": 442117,
     "name": "Archa 発売",
@@ -709,87 +259,6 @@
     "start": "2026-12-17T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/archa"
-  },
-  {
-    "id": 533389,
-    "game": 533389,
-    "name": "Sikai Opérateur: Poste 17 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/sikai-operateur-poste-17"
-  },
-  {
-    "id": 535433,
-    "game": 535433,
-    "name": "Save the North Pole 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/save-the-north-pole"
-  },
-  {
-    "id": 528576,
-    "game": 528576,
-    "name": "Sort The Mart 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/sort-the-mart"
-  },
-  {
-    "id": 534994,
-    "game": 534994,
-    "name": "Gnome Cottage Cleanup! 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/gnome-cottage-cleanup"
-  },
-  {
-    "id": 498975,
-    "game": 498975,
-    "name": "Tekkai Jousai no Haika 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/tekkai-jousai-no-haika"
-  },
-  {
-    "id": 525453,
-    "game": 525453,
-    "name": "Tekkai Jousai no Haika: First Press Limited Edition 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/tekkai-jousai-no-haika-first-press-limited-edition"
-  },
-  {
-    "id": 527223,
-    "game": 527223,
-    "name": "一挥一抖: 一起收拾 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/swish-and-flick-tidy-up-together"
-  },
-  {
-    "id": 527374,
-    "game": 527374,
-    "name": "Dragon Up! Together 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dragon-up-together"
-  },
-  {
-    "id": 528396,
-    "game": 528396,
-    "name": "Time Survivor 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/time-survivor"
   },
   {
     "id": 477167,
@@ -810,123 +279,6 @@
     "official": "https://www.igdb.com/games/sugar-service"
   },
   {
-    "id": 470868,
-    "game": 470868,
-    "name": "Death & Taxes Multiplayer RPG 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/death-and-taxes-multiplayer-rpg"
-  },
-  {
-    "id": 485950,
-    "game": 485950,
-    "name": "Drunken Hog 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/drunken-hog"
-  },
-  {
-    "id": 490348,
-    "game": 490348,
-    "name": "The Industrial Council 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-industrial-council"
-  },
-  {
-    "id": 496033,
-    "game": 496033,
-    "name": "Dominoir 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dominoir"
-  },
-  {
-    "id": 524286,
-    "game": 524286,
-    "name": "Bloom & Dine 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/bloom-and-dine"
-  },
-  {
-    "id": 527348,
-    "game": 527348,
-    "name": "Rage Trip 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/rage-trip"
-  },
-  {
-    "id": 527653,
-    "game": 527653,
-    "name": "Galaxy Unwritten 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/galaxy-unwritten"
-  },
-  {
-    "id": 528735,
-    "game": 528735,
-    "name": "Mars Gardener 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/mars-gardener"
-  },
-  {
-    "id": 531616,
-    "game": 531616,
-    "name": "Blood Rails 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/blood-rails"
-  },
-  {
-    "id": 396464,
-    "game": 396464,
-    "name": "Tribal Towers: Siege of the Shifting Fortress 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/tribal-towers-siege-of-the-shifting-fortress"
-  },
-  {
-    "id": 323356,
-    "game": 323356,
-    "name": "Sincognito 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/sincognito"
-  },
-  {
-    "id": 507339,
-    "game": 507339,
-    "name": "Gunshot Arcade 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/gunshot-arcade"
-  },
-  {
-    "id": 478070,
-    "game": 478070,
-    "name": "Bio-Breaker 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/bio-breaker"
-  },
-  {
     "id": 507890,
     "game": 507890,
     "name": "Lich Lords 発売",
@@ -936,33 +288,6 @@
     "official": "https://www.igdb.com/games/lich-lords"
   },
   {
-    "id": 509588,
-    "game": 509588,
-    "name": "FD's Industry Tycoon 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fds-industry-tycoon"
-  },
-  {
-    "id": 523316,
-    "game": 523316,
-    "name": "The Divided 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-divided"
-  },
-  {
-    "id": 529797,
-    "game": 529797,
-    "name": "Sort in Silence 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/sort-in-silence"
-  },
-  {
     "id": 357821,
     "game": 357821,
     "name": "Dimensionals 発売",
@@ -970,51 +295,6 @@
     "start": "2026-12-18T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/dimensionals"
-  },
-  {
-    "id": 533142,
-    "game": 533142,
-    "name": "Space Cat Forever 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/space-cat-forever"
-  },
-  {
-    "id": 533216,
-    "game": 533216,
-    "name": "Thornguard: Chronicles of Thalvane 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/thornguard-chronicles-of-thalvane"
-  },
-  {
-    "id": 531305,
-    "game": 531305,
-    "name": "Cozy Holiday 2 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/cozy-holiday-2"
-  },
-  {
-    "id": 534033,
-    "game": 534033,
-    "name": "Le Guichet de nuit 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/le-guichet-de-nuit"
-  },
-  {
-    "id": 452735,
-    "game": 452735,
-    "name": "Ultakia 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/ultakia"
   },
   {
     "id": 525951,
@@ -1035,60 +315,6 @@
     "official": "https://www.igdb.com/games/the-preservation-district"
   },
   {
-    "id": 534863,
-    "game": 534863,
-    "name": "The New Year's School 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-new-years-school"
-  },
-  {
-    "id": 416667,
-    "game": 416667,
-    "name": "Yumezame no Kasetsu 発売",
-    "type": "発売",
-    "start": "2026-12-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/yumezame-no-kasetsu"
-  },
-  {
-    "id": 519281,
-    "game": 519281,
-    "name": "Scratch It! Lucky Cards 発売",
-    "type": "発売",
-    "start": "2026-12-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/scratch-it-lucky-cards"
-  },
-  {
-    "id": 534911,
-    "game": 534911,
-    "name": "Crack Toss! 発売",
-    "type": "発売",
-    "start": "2026-12-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/crack-toss"
-  },
-  {
-    "id": 531475,
-    "game": 531475,
-    "name": "Hold the Line 発売",
-    "type": "発売",
-    "start": "2026-12-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hold-the-line--3"
-  },
-  {
-    "id": 533733,
-    "game": 533733,
-    "name": "1,000,000 Zombies 発売",
-    "type": "発売",
-    "start": "2026-12-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/1000-000-zombies"
-  },
-  {
     "id": 531912,
     "game": 531912,
     "name": "Trinket! 発売",
@@ -1098,123 +324,6 @@
     "official": "https://www.igdb.com/games/trinket--1"
   },
   {
-    "id": 464883,
-    "game": 464883,
-    "name": "Donkey Jump: In the Loop 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/donkey-jump-in-the-loop"
-  },
-  {
-    "id": 469085,
-    "game": 469085,
-    "name": "The Dowsing 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-dowsing"
-  },
-  {
-    "id": 490067,
-    "game": 490067,
-    "name": "Oceanarium Fishing 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/oceanarium-fishing"
-  },
-  {
-    "id": 516287,
-    "game": 516287,
-    "name": "Rainbow Tower Defense 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/rainbow-tower-defense"
-  },
-  {
-    "id": 523249,
-    "game": 523249,
-    "name": "Homeguard 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/homeguard"
-  },
-  {
-    "id": 524934,
-    "game": 524934,
-    "name": "Kill or Be Killed 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/kill-or-be-killed--1"
-  },
-  {
-    "id": 446129,
-    "game": 446129,
-    "name": "Fishing Up 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fishing-up"
-  },
-  {
-    "id": 527825,
-    "game": 527825,
-    "name": "Cry Wolf 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/cry-wolf"
-  },
-  {
-    "id": 503542,
-    "game": 503542,
-    "name": "Spin Cycle 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/spin-cycle"
-  },
-  {
-    "id": 505524,
-    "game": 505524,
-    "name": "Textures Not Found 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/textures-not-found"
-  },
-  {
-    "id": 522316,
-    "game": 522316,
-    "name": "Highway Station Simulator 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/highway-station-simulator"
-  },
-  {
-    "id": 522586,
-    "game": 522586,
-    "name": "Legacy of Mind 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/legacy-of-mind"
-  },
-  {
-    "id": 522666,
-    "game": 522666,
-    "name": "Just Shovel It! 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/just-shovel-it"
-  },
-  {
     "id": 534196,
     "game": 534196,
     "name": "单人卡牌狼人：私立爆狼学园 発売",
@@ -1222,51 +331,6 @@
     "start": "2026-12-21T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/card-werewolf-buzzrow-academy"
-  },
-  {
-    "id": 534330,
-    "game": 534330,
-    "name": "Crooked Crumbs 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/crooked-crumbs"
-  },
-  {
-    "id": 534415,
-    "game": 534415,
-    "name": "Idle Hero Drummer 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/idle-hero-drummer"
-  },
-  {
-    "id": 534463,
-    "game": 534463,
-    "name": "The Blackiron Tithe 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-blackiron-tithe"
-  },
-  {
-    "id": 531444,
-    "game": 531444,
-    "name": "The Gloaming Hand 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-gloaming-hand"
-  },
-  {
-    "id": 534867,
-    "game": 534867,
-    "name": "Jelly Heads 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/jelly-heads"
   },
   {
     "id": 503209,
@@ -1287,69 +351,6 @@
     "official": "https://www.igdb.com/games/cast-n-chill"
   },
   {
-    "id": 453644,
-    "game": 453644,
-    "name": "DeckTerra 発売",
-    "type": "発売",
-    "start": "2026-12-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/deckterra"
-  },
-  {
-    "id": 524735,
-    "game": 524735,
-    "name": "Please, Tell Me Why? 発売",
-    "type": "発売",
-    "start": "2026-12-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/please-tell-me-why"
-  },
-  {
-    "id": 530942,
-    "game": 530942,
-    "name": "Lanternfall 発売",
-    "type": "発売",
-    "start": "2026-12-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/lanternfall--1"
-  },
-  {
-    "id": 419971,
-    "game": 419971,
-    "name": "Bubbits 発売",
-    "type": "発売",
-    "start": "2026-12-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/bubbits"
-  },
-  {
-    "id": 453382,
-    "game": 453382,
-    "name": "Farm of the Unseen 発売",
-    "type": "発売",
-    "start": "2026-12-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/farm-of-the-unseen"
-  },
-  {
-    "id": 456170,
-    "game": 456170,
-    "name": "Wildseed 発売",
-    "type": "発売",
-    "start": "2026-12-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/wildseed"
-  },
-  {
-    "id": 514029,
-    "game": 514029,
-    "name": "The Gastarbeiters 発売",
-    "type": "発売",
-    "start": "2026-12-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-gastarbeiters"
-  },
-  {
     "id": 234564,
     "game": 234564,
     "name": "Demon Turf 発売",
@@ -1357,24 +358,6 @@
     "start": "2026-12-22T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/demon-turf"
-  },
-  {
-    "id": 533301,
-    "game": 533301,
-    "name": "Go Deep 発売",
-    "type": "発売",
-    "start": "2026-12-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/go-deep"
-  },
-  {
-    "id": 534736,
-    "game": 534736,
-    "name": "Track Record: Music Career Tycoon 発売",
-    "type": "発売",
-    "start": "2026-12-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/track-record-music-career-tycoon"
   },
   {
     "id": 461798,
@@ -1386,177 +369,6 @@
     "official": "https://www.igdb.com/games/merge-match-march"
   },
   {
-    "id": 490601,
-    "game": 490601,
-    "name": "Fantasy Wars: Endless Heroes 発売",
-    "type": "発売",
-    "start": "2026-12-23T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fantasy-wars-endless-heroes"
-  },
-  {
-    "id": 499840,
-    "game": 499840,
-    "name": "Shake 発売",
-    "type": "発売",
-    "start": "2026-12-23T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/shake--2"
-  },
-  {
-    "id": 515876,
-    "game": 515876,
-    "name": "Silent Authority: Blood & Bourbon 発売",
-    "type": "発売",
-    "start": "2026-12-23T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/silent-authority-blood-and-bourbon"
-  },
-  {
-    "id": 527600,
-    "game": 527600,
-    "name": "F-2 Missions: Case One 発売",
-    "type": "発売",
-    "start": "2026-12-23T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/f-2-missions-case-one"
-  },
-  {
-    "id": 534139,
-    "game": 534139,
-    "name": "Shrimperman 発売",
-    "type": "発売",
-    "start": "2026-12-23T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/shrimperman"
-  },
-  {
-    "id": 534556,
-    "game": 534556,
-    "name": "Mugkeeper: Tidy Up the Grand Mug Hall! 発売",
-    "type": "発売",
-    "start": "2026-12-23T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/mugkeeper-tidy-up-the-grand-mug-hall"
-  },
-  {
-    "id": 535903,
-    "game": 535903,
-    "name": "The Bone Dancer's Bane 発売",
-    "type": "発売",
-    "start": "2026-12-23T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-bone-dancers-bane"
-  },
-  {
-    "id": 523887,
-    "game": 523887,
-    "name": "Sponge Bridges 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/sponge-bridges"
-  },
-  {
-    "id": 524442,
-    "game": 524442,
-    "name": "Gnom 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/gnom--1"
-  },
-  {
-    "id": 526554,
-    "game": 526554,
-    "name": "Rose Guns Days: Season 3 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/rose-guns-days-season-3--1"
-  },
-  {
-    "id": 512296,
-    "game": 512296,
-    "name": "Love D3ath Love 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/love-d3ath-love"
-  },
-  {
-    "id": 501493,
-    "game": 501493,
-    "name": "Dendron 64 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dendron-64"
-  },
-  {
-    "id": 532020,
-    "game": 532020,
-    "name": "The Echo of MeMe: For You Adrift in the Sea of Reveries 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-echo-of-meme-for-you-adrift-in-the-sea-of-reveries"
-  },
-  {
-    "id": 324612,
-    "game": 324612,
-    "name": "Hyper Drill 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hyper-drill"
-  },
-  {
-    "id": 474378,
-    "game": 474378,
-    "name": "The Mortal 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-mortal"
-  },
-  {
-    "id": 491163,
-    "game": 491163,
-    "name": "Loopr 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/loopr"
-  },
-  {
-    "id": 504150,
-    "game": 504150,
-    "name": "Bros of Bench 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/bros-of-bench"
-  },
-  {
-    "id": 511051,
-    "game": 511051,
-    "name": "驱邪师 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/exorcist--3"
-  },
-  {
-    "id": 512207,
-    "game": 512207,
-    "name": "No Return Address 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/no-return-address"
-  },
-  {
     "id": 469059,
     "game": 469059,
     "name": "Little Re-collector 発売",
@@ -1564,51 +376,6 @@
     "start": "2026-12-24T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/little-re-collector"
-  },
-  {
-    "id": 532269,
-    "game": 532269,
-    "name": "Bus Fever Party: The Original 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/bus-fever-party-the-original"
-  },
-  {
-    "id": 534030,
-    "game": 534030,
-    "name": "Rollout Rally 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/rollout-rally"
-  },
-  {
-    "id": 534328,
-    "game": 534328,
-    "name": "Mountain Mover 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/mountain-mover"
-  },
-  {
-    "id": 535557,
-    "game": 535557,
-    "name": "That Drawing Thing 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/that-drawing-thing"
-  },
-  {
-    "id": 535643,
-    "game": 535643,
-    "name": "Cathedral of Ash 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/cathedral-of-ash"
   },
   {
     "id": 494656,
@@ -1647,87 +414,6 @@
     "official": "https://www.igdb.com/games/power-racing-bundle-4"
   },
   {
-    "id": 518411,
-    "game": 518411,
-    "name": "Homerarete Nobiru SR Shoujo-tachi 2 発売",
-    "type": "発売",
-    "start": "2026-12-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/homerarete-nobiru-sr-shoujo-tachi-2"
-  },
-  {
-    "id": 523895,
-    "game": 523895,
-    "name": "Wishknot 発売",
-    "type": "発売",
-    "start": "2026-12-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/wishknot"
-  },
-  {
-    "id": 528526,
-    "game": 528526,
-    "name": "Makina 発売",
-    "type": "発売",
-    "start": "2026-12-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/makina"
-  },
-  {
-    "id": 529968,
-    "game": 529968,
-    "name": "The Hero's Legacy 発売",
-    "type": "発売",
-    "start": "2026-12-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-heros-legacy"
-  },
-  {
-    "id": 482554,
-    "game": 482554,
-    "name": "Cartomancy 発売",
-    "type": "発売",
-    "start": "2026-12-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/cartomancy"
-  },
-  {
-    "id": 508459,
-    "game": 508459,
-    "name": "Lawless Streets 発売",
-    "type": "発売",
-    "start": "2026-12-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/lawless-streets"
-  },
-  {
-    "id": 490560,
-    "game": 490560,
-    "name": "Asteroid Patrol 発売",
-    "type": "発売",
-    "start": "2026-12-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/asteroid-patrol"
-  },
-  {
-    "id": 501139,
-    "game": 501139,
-    "name": "Null 発売",
-    "type": "発売",
-    "start": "2026-12-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/null--3"
-  },
-  {
-    "id": 534691,
-    "game": 534691,
-    "name": "奏的逃脱之路 発売",
-    "type": "発売",
-    "start": "2026-12-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/kanade-escape"
-  },
-  {
     "id": 535448,
     "game": 535448,
     "name": "Iruvam 発売",
@@ -1735,15 +421,6 @@
     "start": "2026-12-25T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/iruvam"
-  },
-  {
-    "id": 535839,
-    "game": 535839,
-    "name": "Awon Online 発売",
-    "type": "発売",
-    "start": "2026-12-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/awon-online"
   },
   {
     "id": 475422,
@@ -1755,96 +432,6 @@
     "official": "https://www.igdb.com/games/heavy-duty--1"
   },
   {
-    "id": 529181,
-    "game": 529181,
-    "name": "Bound by Fate: Cursed Soulmates 発売",
-    "type": "発売",
-    "start": "2026-12-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/bound-by-fate-cursed-soulmates"
-  },
-  {
-    "id": 524458,
-    "game": 524458,
-    "name": "FishInc 発売",
-    "type": "発売",
-    "start": "2026-12-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fishinc"
-  },
-  {
-    "id": 500286,
-    "game": 500286,
-    "name": "Plobania 47/B 発売",
-    "type": "発売",
-    "start": "2026-12-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/plobania-47-slash-b"
-  },
-  {
-    "id": 523893,
-    "game": 523893,
-    "name": "森蒂·梅特里卡 発売",
-    "type": "発売",
-    "start": "2026-12-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/senti-metrica"
-  },
-  {
-    "id": 530890,
-    "game": 530890,
-    "name": "敲擊大戰 発売",
-    "type": "発売",
-    "start": "2026-12-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/tatakabu-do-hammer-and-helmet"
-  },
-  {
-    "id": 479423,
-    "game": 479423,
-    "name": "Talescape 発売",
-    "type": "発売",
-    "start": "2026-12-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/talescape"
-  },
-  {
-    "id": 512913,
-    "game": 512913,
-    "name": "Delivery Survivors 発売",
-    "type": "発売",
-    "start": "2026-12-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/delivery-survivors"
-  },
-  {
-    "id": 513044,
-    "game": 513044,
-    "name": "Overbooked 発売",
-    "type": "発売",
-    "start": "2026-12-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/overbooked"
-  },
-  {
-    "id": 515355,
-    "game": 515355,
-    "name": "Dustbloom 発売",
-    "type": "発売",
-    "start": "2026-12-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dustbloom"
-  },
-  {
-    "id": 515993,
-    "game": 515993,
-    "name": "Recycle Shop Eco 発売",
-    "type": "発売",
-    "start": "2026-12-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/recycle-shop-eco"
-  },
-  {
     "id": 412187,
     "game": 412187,
     "name": "Ghost Keeper 発売",
@@ -1852,33 +439,6 @@
     "start": "2026-12-29T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/ghost-keeper"
-  },
-  {
-    "id": 531804,
-    "game": 531804,
-    "name": "Till the Field 発売",
-    "type": "発売",
-    "start": "2026-12-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/till-the-field"
-  },
-  {
-    "id": 535429,
-    "game": 535429,
-    "name": "No More BzZz 発売",
-    "type": "発売",
-    "start": "2026-12-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/no-more-bzzz"
-  },
-  {
-    "id": 535782,
-    "game": 535782,
-    "name": "Don't Break It 発売",
-    "type": "発売",
-    "start": "2026-12-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dont-break-it"
   },
   {
     "id": 530628,
@@ -1890,78 +450,6 @@
     "official": "https://www.igdb.com/games/the-sons-of-bostan"
   },
   {
-    "id": 531998,
-    "game": 531998,
-    "name": "Border of Rain 発売",
-    "type": "発売",
-    "start": "2026-12-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/border-of-rain"
-  },
-  {
-    "id": 526901,
-    "game": 526901,
-    "name": "Crystal Surge 発売",
-    "type": "発売",
-    "start": "2026-12-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/crystal-surge"
-  },
-  {
-    "id": 443434,
-    "game": 443434,
-    "name": "DineInn 発売",
-    "type": "発売",
-    "start": "2026-12-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dineinn"
-  },
-  {
-    "id": 474159,
-    "game": 474159,
-    "name": "Train Cargo: Nightshift 発売",
-    "type": "発売",
-    "start": "2026-12-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/train-cargo-nightshift"
-  },
-  {
-    "id": 473276,
-    "game": 473276,
-    "name": "Tiara 発売",
-    "type": "発売",
-    "start": "2026-12-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/tiara"
-  },
-  {
-    "id": 507228,
-    "game": 507228,
-    "name": "Crown Control 発売",
-    "type": "発売",
-    "start": "2026-12-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/crown-control"
-  },
-  {
-    "id": 511218,
-    "game": 511218,
-    "name": "棋门遁甲 発売",
-    "type": "発売",
-    "start": "2026-12-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/chess-of-the-hidden-gates"
-  },
-  {
-    "id": 532408,
-    "game": 532408,
-    "name": "Birds Hunting 発売",
-    "type": "発売",
-    "start": "2026-12-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/birds-hunting"
-  },
-  {
     "id": 516362,
     "game": 516362,
     "name": "NonPlatonic Forms 発売",
@@ -1969,24 +457,6 @@
     "start": "2026-12-30T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/nonplatonic-forms"
-  },
-  {
-    "id": 533562,
-    "game": 533562,
-    "name": "Draw Race 発売",
-    "type": "発売",
-    "start": "2026-12-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/draw-race"
-  },
-  {
-    "id": 534833,
-    "game": 534833,
-    "name": "The Dead Front 発売",
-    "type": "発売",
-    "start": "2026-12-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-dead-front"
   },
   {
     "id": 425599,
@@ -2034,105 +504,6 @@
     "official": "https://www.igdb.com/games/fit-boxing-touken-ranbu-shutsujin-exercise-honmaru"
   },
   {
-    "id": 487354,
-    "game": 487354,
-    "name": "Echoes of Agony 発売",
-    "type": "発売",
-    "start": "2027-01-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/echoes-of-agony"
-  },
-  {
-    "id": 499951,
-    "game": 499951,
-    "name": "Required Synergy Workshop: Deja Damnation 発売",
-    "type": "発売",
-    "start": "2027-01-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/required-synergy-workshop-deja-damnation"
-  },
-  {
-    "id": 528899,
-    "game": 528899,
-    "name": "Greenbound 発売",
-    "type": "発売",
-    "start": "2027-01-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/greenbound"
-  },
-  {
-    "id": 449994,
-    "game": 449994,
-    "name": "Delving The Depths 発売",
-    "type": "発売",
-    "start": "2027-01-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/delving-the-depths"
-  },
-  {
-    "id": 531211,
-    "game": 531211,
-    "name": "Extracto Proviso 発売",
-    "type": "発売",
-    "start": "2027-01-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/extracto-proviso--1"
-  },
-  {
-    "id": 532498,
-    "game": 532498,
-    "name": "Railcannon Jasper 発売",
-    "type": "発売",
-    "start": "2027-01-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/railcannon-jasper"
-  },
-  {
-    "id": 532544,
-    "game": 532544,
-    "name": "Butt Out! 発売",
-    "type": "発売",
-    "start": "2027-01-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/butt-out"
-  },
-  {
-    "id": 531506,
-    "game": 531506,
-    "name": "Untangle the Internet 発売",
-    "type": "発売",
-    "start": "2027-01-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/untangle-the-internet"
-  },
-  {
-    "id": 533815,
-    "game": 533815,
-    "name": "Beadroom 発売",
-    "type": "発売",
-    "start": "2027-01-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/beadroom"
-  },
-  {
-    "id": 524247,
-    "game": 524247,
-    "name": "神游世界大战~行商X死亡游戏 発売",
-    "type": "発売",
-    "start": "2027-01-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/gods-game"
-  },
-  {
-    "id": 472413,
-    "game": 472413,
-    "name": "Sorrow: Rise of Divinity 発売",
-    "type": "発売",
-    "start": "2027-01-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/sorrow-rise-of-divinity"
-  },
-  {
     "id": 242941,
     "game": 242941,
     "name": "Potion Craft 発売",
@@ -2142,33 +513,6 @@
     "official": "https://www.igdb.com/games/potion-craft"
   },
   {
-    "id": 502434,
-    "game": 502434,
-    "name": "Cogito: Requiem 発売",
-    "type": "発売",
-    "start": "2027-01-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/cogito-requiem"
-  },
-  {
-    "id": 525046,
-    "game": 525046,
-    "name": "Third Bloc 発売",
-    "type": "発売",
-    "start": "2027-01-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/third-bloc"
-  },
-  {
-    "id": 501464,
-    "game": 501464,
-    "name": "Thornspell 発売",
-    "type": "発売",
-    "start": "2027-01-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/thornspell"
-  },
-  {
     "id": 469174,
     "game": 469174,
     "name": "Mr Toilet 発売",
@@ -2176,15 +520,6 @@
     "start": "2027-01-18T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/mr-toilet"
-  },
-  {
-    "id": 530850,
-    "game": 530850,
-    "name": "Witch, Gnomes, Faun and Others 発売",
-    "type": "発売",
-    "start": "2027-01-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/witch-gnomes-faun-and-others"
   },
   {
     "id": 500795,
@@ -2214,51 +549,6 @@
     "official": "https://www.igdb.com/games/dungeons-of-dreadrock"
   },
   {
-    "id": 518751,
-    "game": 518751,
-    "name": "Ironwake 発売",
-    "type": "発売",
-    "start": "2027-01-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/ironwake"
-  },
-  {
-    "id": 525925,
-    "game": 525925,
-    "name": "Eggstra Tidy 発売",
-    "type": "発売",
-    "start": "2027-01-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/eggstra-tidy"
-  },
-  {
-    "id": 359216,
-    "game": 359216,
-    "name": "Cook, Serve, Delicious: Remustard! 発売",
-    "type": "発売",
-    "start": "2027-01-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/cook-serve-delicious-remustard"
-  },
-  {
-    "id": 499378,
-    "game": 499378,
-    "name": "Hellforged 発売",
-    "type": "発売",
-    "start": "2027-01-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hellforged"
-  },
-  {
-    "id": 535763,
-    "game": 535763,
-    "name": "Lexip 発売",
-    "type": "発売",
-    "start": "2027-01-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/lexip"
-  },
-  {
     "id": 361146,
     "game": 361146,
     "name": "Titan Quest II 発売",
@@ -2266,24 +556,6 @@
     "start": "2027-01-19T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/titan-quest-ii"
-  },
-  {
-    "id": 520975,
-    "game": 520975,
-    "name": "Keycap Keycap! 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/keycap-keycap"
-  },
-  {
-    "id": 385950,
-    "game": 385950,
-    "name": "isekizima: Ruins and Tails Journey 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/isekizima-ruins-and-tails-journey"
   },
   {
     "id": 407263,
@@ -2295,24 +567,6 @@
     "official": "https://www.igdb.com/games/polyaris"
   },
   {
-    "id": 530225,
-    "game": 530225,
-    "name": "Ur Round 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/ur-round"
-  },
-  {
-    "id": 473092,
-    "game": 473092,
-    "name": "Teach My Little Sister How to Drive 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/teach-my-little-sister-how-to-drive"
-  },
-  {
     "id": 458396,
     "game": 458396,
     "name": "Shutter Story 発売",
@@ -2320,24 +574,6 @@
     "start": "2027-01-19T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/shutter-story"
-  },
-  {
-    "id": 531744,
-    "game": 531744,
-    "name": "Ragnarok Zero: Americas 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/ragnarok-zero-americas--1"
-  },
-  {
-    "id": 533204,
-    "game": 533204,
-    "name": "Dragon Gold 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dragon-gold"
   },
   {
     "id": 498522,
@@ -2367,15 +603,6 @@
     "official": "https://www.igdb.com/games/exaverse"
   },
   {
-    "id": 533757,
-    "game": 533757,
-    "name": "Last Lie 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/last-lie"
-  },
-  {
     "id": 447185,
     "game": 447185,
     "name": "Deep Pixel Melancholy 発売",
@@ -2383,15 +610,6 @@
     "start": "2027-01-19T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/deep-pixel-melancholy"
-  },
-  {
-    "id": 534227,
-    "game": 534227,
-    "name": "Sweet Roll Matching Simulator 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/sweet-roll-matching-simulator"
   },
   {
     "id": 289928,
@@ -2403,15 +621,6 @@
     "official": "https://www.igdb.com/games/burger-patrol"
   },
   {
-    "id": 465094,
-    "game": 465094,
-    "name": "Tiny Shop 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/tiny-shop--1"
-  },
-  {
     "id": 423072,
     "game": 423072,
     "name": "Songs of Rats 発売",
@@ -2419,33 +628,6 @@
     "start": "2027-01-19T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/songs-of-rats"
-  },
-  {
-    "id": 486766,
-    "game": 486766,
-    "name": "Plush Rangers 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/plush-rangers"
-  },
-  {
-    "id": 499858,
-    "game": 499858,
-    "name": "Murder Meet Cute 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/murder-meet-cute"
-  },
-  {
-    "id": 508988,
-    "game": 508988,
-    "name": "猫壳机动队 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/cats-in-the-shell"
   },
   {
     "id": 379615,
@@ -2457,33 +639,6 @@
     "official": "https://www.igdb.com/games/usual-june"
   },
   {
-    "id": 523614,
-    "game": 523614,
-    "name": "Zombillionaire 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/zombillionaire"
-  },
-  {
-    "id": 485700,
-    "game": 485700,
-    "name": "Demra: Rifts of War 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/demra-rifts-of-war"
-  },
-  {
-    "id": 422766,
-    "game": 422766,
-    "name": "Rottenroots 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/rottenroots"
-  },
-  {
     "id": 347780,
     "game": 347780,
     "name": "Portabellows 発売",
@@ -2491,42 +646,6 @@
     "start": "2027-01-20T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/portabellows"
-  },
-  {
-    "id": 444505,
-    "game": 444505,
-    "name": "You've Changed 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/youve-changed"
-  },
-  {
-    "id": 530544,
-    "game": 530544,
-    "name": "Fill the Sky 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fill-the-sky"
-  },
-  {
-    "id": 525366,
-    "game": 525366,
-    "name": "Wait, They Can Climb?! 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/wait-they-can-climb"
-  },
-  {
-    "id": 486505,
-    "game": 486505,
-    "name": "大侠立志传：侠道相逢 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/heros-adventure-another-tale"
   },
   {
     "id": 259299,
@@ -2547,15 +666,6 @@
     "official": "https://www.igdb.com/games/enter-the-chronosphere"
   },
   {
-    "id": 495886,
-    "game": 495886,
-    "name": "Chew Your Food 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/chew-your-food"
-  },
-  {
     "id": 392419,
     "game": 392419,
     "name": "Cat Secretary 発売",
@@ -2563,15 +673,6 @@
     "start": "2027-01-20T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/cat-secretary"
-  },
-  {
-    "id": 447491,
-    "game": 447491,
-    "name": "Stip 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/stip"
   },
   {
     "id": 511821,
@@ -2592,24 +693,6 @@
     "official": "https://www.igdb.com/games/devilconnection"
   },
   {
-    "id": 518389,
-    "game": 518389,
-    "name": "Smashteroids 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/smashteroids"
-  },
-  {
-    "id": 506220,
-    "game": 506220,
-    "name": "Dead Reckoner 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dead-reckoner"
-  },
-  {
     "id": 303520,
     "game": 303520,
     "name": "Calx 発売",
@@ -2617,15 +700,6 @@
     "start": "2027-01-21T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/calx"
-  },
-  {
-    "id": 521228,
-    "game": 521228,
-    "name": "Tide of the Depths 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/tide-of-the-depths"
   },
   {
     "id": 448330,
@@ -2655,15 +729,6 @@
     "official": "https://www.igdb.com/games/lelu"
   },
   {
-    "id": 511075,
-    "game": 511075,
-    "name": "Alien Archeologist 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/alien-archeologist"
-  },
-  {
     "id": 277742,
     "game": 277742,
     "name": "Crystals of Irm 発売",
@@ -2671,15 +736,6 @@
     "start": "2027-01-21T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/crystals-of-irm"
-  },
-  {
-    "id": 528229,
-    "game": 528229,
-    "name": "Somebody's Home: The Boarding House 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/somebodys-home-the-boarding-house"
   },
   {
     "id": 447825,
@@ -2727,24 +783,6 @@
     "official": "https://www.igdb.com/games/hark-the-ghoul"
   },
   {
-    "id": 532259,
-    "game": 532259,
-    "name": "Rally the Parties 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/rally-the-parties"
-  },
-  {
-    "id": 517744,
-    "game": 517744,
-    "name": "Next Objective 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/next-objective"
-  },
-  {
     "id": 213351,
     "game": 213351,
     "name": "Panzer Dragoon Zwei: Remake 発売",
@@ -2752,15 +790,6 @@
     "start": "2027-01-21T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/panzer-dragoon-zwei-remake"
-  },
-  {
-    "id": 287530,
-    "game": 287530,
-    "name": "Pry into the Void 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/pry-into-the-void"
   },
   {
     "id": 472335,
@@ -2781,15 +810,6 @@
     "official": "https://www.igdb.com/games/frostrail"
   },
   {
-    "id": 488342,
-    "game": 488342,
-    "name": "Shadowstone 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/shadowstone"
-  },
-  {
     "id": 515176,
     "game": 515176,
     "name": "Dungeons & Dragons: Long Rest Tavern 発売",
@@ -2797,15 +817,6 @@
     "start": "2027-01-21T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/dungeons-and-dragons-long-rest-tavern"
-  },
-  {
-    "id": 525352,
-    "game": 525352,
-    "name": "Brofish 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/brofish"
   },
   {
     "id": 466585,
@@ -2835,15 +846,6 @@
     "official": "https://www.igdb.com/games/beyond-enemy-lines-vietnam"
   },
   {
-    "id": 483302,
-    "game": 483302,
-    "name": "Vibe Punch 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/vibe-punch"
-  },
-  {
     "id": 419345,
     "game": 419345,
     "name": "Hawthorn 発売",
@@ -2851,15 +853,6 @@
     "start": "2027-01-21T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/hawthorn"
-  },
-  {
-    "id": 301715,
-    "game": 301715,
-    "name": "Shell Soldier 発売",
-    "type": "発売",
-    "start": "2027-01-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/shell-soldier"
   },
   {
     "id": 529398,
@@ -2880,33 +873,6 @@
     "official": "https://www.igdb.com/games/ant-colony-wild-forest"
   },
   {
-    "id": 445177,
-    "game": 445177,
-    "name": "UnderMire 発売",
-    "type": "発売",
-    "start": "2027-01-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/undermire"
-  },
-  {
-    "id": 466625,
-    "game": 466625,
-    "name": "Rehab Friday 発売",
-    "type": "発売",
-    "start": "2027-01-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/rehab-friday--1"
-  },
-  {
-    "id": 519160,
-    "game": 519160,
-    "name": "Found It!: Lost & Found Co. 発売",
-    "type": "発売",
-    "start": "2027-01-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/found-it-lost-and-found-co"
-  },
-  {
     "id": 438685,
     "game": 438685,
     "name": "列宁街小卖部 発売",
@@ -2923,78 +889,6 @@
     "start": "2027-01-22T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/janet-demornay-is-a-slumlord-and-a-witch"
-  },
-  {
-    "id": 534818,
-    "game": 534818,
-    "name": "One Eyed Ranger 発売",
-    "type": "発売",
-    "start": "2027-01-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/one-eyed-ranger"
-  },
-  {
-    "id": 520343,
-    "game": 520343,
-    "name": "Demon Slayer Rome 発売",
-    "type": "発売",
-    "start": "2027-01-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/demon-slayer-rome"
-  },
-  {
-    "id": 408593,
-    "game": 408593,
-    "name": "Art Shop Simulator 発売",
-    "type": "発売",
-    "start": "2027-01-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/art-shop-simulator"
-  },
-  {
-    "id": 522228,
-    "game": 522228,
-    "name": "Pup & Mole: Gold Rush 発売",
-    "type": "発売",
-    "start": "2027-01-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/pup-and-mole-gold-rush"
-  },
-  {
-    "id": 486474,
-    "game": 486474,
-    "name": "The Curator 発売",
-    "type": "発売",
-    "start": "2027-01-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-curator--2"
-  },
-  {
-    "id": 496123,
-    "game": 496123,
-    "name": "Oh Apollo! 発売",
-    "type": "発売",
-    "start": "2027-01-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/oh-apollo"
-  },
-  {
-    "id": 291817,
-    "game": 291817,
-    "name": "Ardenfall 発売",
-    "type": "発売",
-    "start": "2027-01-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/ardenfall"
-  },
-  {
-    "id": 531395,
-    "game": 531395,
-    "name": "Tidy Up the Chocolate Factory 発売",
-    "type": "発売",
-    "start": "2027-01-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/tidy-up-the-chocolate-factory"
   },
   {
     "id": 486816,
@@ -3024,60 +918,6 @@
     "official": "https://www.igdb.com/games/everything-is-crab"
   },
   {
-    "id": 487282,
-    "game": 487282,
-    "name": "Protect the Pit 発売",
-    "type": "発売",
-    "start": "2027-01-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/protect-the-pit"
-  },
-  {
-    "id": 520167,
-    "game": 520167,
-    "name": "Prismfall 発売",
-    "type": "発売",
-    "start": "2027-01-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/prismfall"
-  },
-  {
-    "id": 445793,
-    "game": 445793,
-    "name": "Trifolium: The Adventures of Gary Pretzelneck 発売",
-    "type": "発売",
-    "start": "2027-01-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/trifolium-the-adventures-of-gary-pretzelneck"
-  },
-  {
-    "id": 424572,
-    "game": 424572,
-    "name": "Sol Mates 発売",
-    "type": "発売",
-    "start": "2027-01-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/sol-mates"
-  },
-  {
-    "id": 531360,
-    "game": 531360,
-    "name": "Dino Age: Survive the Eras 発売",
-    "type": "発売",
-    "start": "2027-01-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dino-age-survive-the-eras"
-  },
-  {
-    "id": 510134,
-    "game": 510134,
-    "name": "Ghost Village Girl: The Village in a Cage 発売",
-    "type": "発売",
-    "start": "2027-01-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/ghost-village-girl-the-village-in-a-cage"
-  },
-  {
     "id": 439785,
     "game": 439785,
     "name": "Voivod: The Nuclear Warrior 発売",
@@ -3087,42 +927,6 @@
     "official": "https://www.igdb.com/games/voivod-the-nuclear-warrior"
   },
   {
-    "id": 533579,
-    "game": 533579,
-    "name": "Snow Yard 発売",
-    "type": "発売",
-    "start": "2027-01-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/snow-yard"
-  },
-  {
-    "id": 534407,
-    "game": 534407,
-    "name": "Andread 発売",
-    "type": "発売",
-    "start": "2027-01-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/andread"
-  },
-  {
-    "id": 383903,
-    "game": 383903,
-    "name": "Dungeon Automata 発売",
-    "type": "発売",
-    "start": "2027-01-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dungeon-automata--1"
-  },
-  {
-    "id": 500545,
-    "game": 500545,
-    "name": "Fallgrade 発売",
-    "type": "発売",
-    "start": "2027-01-27T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fallgrade"
-  },
-  {
     "id": 369682,
     "game": 369682,
     "name": "Prison of Husks 発売",
@@ -3130,24 +934,6 @@
     "start": "2027-01-27T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/prison-of-husks"
-  },
-  {
-    "id": 492057,
-    "game": 492057,
-    "name": "Macaronpolis 発売",
-    "type": "発売",
-    "start": "2027-01-27T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/macaronpolis"
-  },
-  {
-    "id": 529546,
-    "game": 529546,
-    "name": "Don't Stop The Pop! 発売",
-    "type": "発売",
-    "start": "2027-01-27T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dont-stop-the-pop"
   },
   {
     "id": 512682,
@@ -3166,15 +952,6 @@
     "start": "2027-01-27T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/formido"
-  },
-  {
-    "id": 511729,
-    "game": 511729,
-    "name": "Doukyuusei 2: Winter Heat 発売",
-    "type": "発売",
-    "start": "2027-01-27T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/doukyuusei-2-winter-heat"
   },
   {
     "id": 433047,
@@ -3294,15 +1071,6 @@
     "official": "https://www.igdb.com/games/aria-blue-i-natsuoto-wondergoo-original-limited-set"
   },
   {
-    "id": 523126,
-    "game": 523126,
-    "name": "Elemental Lands 発売",
-    "type": "発売",
-    "start": "2027-01-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/elemental-lands"
-  },
-  {
     "id": 167195,
     "game": 167195,
     "name": "Witchbrook 発売",
@@ -3321,15 +1089,6 @@
     "official": "https://www.igdb.com/games/virtual-encore"
   },
   {
-    "id": 527323,
-    "game": 527323,
-    "name": "Sun to Sun: Endure 発売",
-    "type": "発売",
-    "start": "2027-01-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/sun-to-sun-endure"
-  },
-  {
     "id": 349854,
     "game": 349854,
     "name": "Mirth Island 発売",
@@ -3337,24 +1096,6 @@
     "start": "2027-01-28T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/mirth-island"
-  },
-  {
-    "id": 519460,
-    "game": 519460,
-    "name": "Mr Mageboy 発売",
-    "type": "発売",
-    "start": "2027-01-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/mr-mageboy"
-  },
-  {
-    "id": 473171,
-    "game": 473171,
-    "name": "Galactic Space Guard 発売",
-    "type": "発売",
-    "start": "2027-01-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/galactic-space-guard"
   },
   {
     "id": 444655,
@@ -3375,15 +1116,6 @@
     "official": "https://www.igdb.com/games/harvest-cafe"
   },
   {
-    "id": 446684,
-    "game": 446684,
-    "name": "Cleaner Company 発売",
-    "type": "発売",
-    "start": "2027-01-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/cleaner-company"
-  },
-  {
     "id": 405677,
     "game": 405677,
     "name": "Monster Meals 発売",
@@ -3391,24 +1123,6 @@
     "start": "2027-01-28T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/monster-meals"
-  },
-  {
-    "id": 530140,
-    "game": 530140,
-    "name": "核心过载 発売",
-    "type": "発売",
-    "start": "2027-01-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/overcharge"
-  },
-  {
-    "id": 531164,
-    "game": 531164,
-    "name": "Heroes Frontiers 発売",
-    "type": "発売",
-    "start": "2027-01-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/heroes-frontiers"
   },
   {
     "id": 447123,
@@ -3429,15 +1143,6 @@
     "official": "https://www.igdb.com/games/seasons-of-books-and-keys"
   },
   {
-    "id": 504091,
-    "game": 504091,
-    "name": "来我的生日会吧! 発売",
-    "type": "発売",
-    "start": "2027-01-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/come-to-my-party"
-  },
-  {
     "id": 533115,
     "game": 533115,
     "name": "Sidehand 発売",
@@ -3447,42 +1152,6 @@
     "official": "https://www.igdb.com/games/sidehand"
   },
   {
-    "id": 533021,
-    "game": 533021,
-    "name": "How 2D Girl Ends Up in Siberia 発売",
-    "type": "発売",
-    "start": "2027-01-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/how-2d-girl-ends-up-in-siberia"
-  },
-  {
-    "id": 533508,
-    "game": 533508,
-    "name": "Oshi Knockout! 発売",
-    "type": "発売",
-    "start": "2027-01-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/oshi-knockout"
-  },
-  {
-    "id": 534405,
-    "game": 534405,
-    "name": "Fruitland 発売",
-    "type": "発売",
-    "start": "2027-01-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fruitland--1"
-  },
-  {
-    "id": 534612,
-    "game": 534612,
-    "name": "Solaru Idle 発売",
-    "type": "発売",
-    "start": "2027-01-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/solaru-idle"
-  },
-  {
     "id": 494675,
     "game": 494675,
     "name": "The 9th Dragon 発売",
@@ -3490,24 +1159,6 @@
     "start": "2027-01-28T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/the-9th-dragon"
-  },
-  {
-    "id": 468043,
-    "game": 468043,
-    "name": "Destiny Is Dice 発売",
-    "type": "発売",
-    "start": "2027-01-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/destiny-is-dice"
-  },
-  {
-    "id": 453295,
-    "game": 453295,
-    "name": "Stabjack 発売",
-    "type": "発売",
-    "start": "2027-01-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/stabjack"
   },
   {
     "id": 479242,
@@ -3528,60 +1179,6 @@
     "official": "https://www.igdb.com/games/tormentis"
   },
   {
-    "id": 478466,
-    "game": 478466,
-    "name": "Estella 発売",
-    "type": "発売",
-    "start": "2027-01-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/estella"
-  },
-  {
-    "id": 488921,
-    "game": 488921,
-    "name": "Remote Control 発売",
-    "type": "発売",
-    "start": "2027-01-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/remote-control--1"
-  },
-  {
-    "id": 534871,
-    "game": 534871,
-    "name": "Shut the Door 発売",
-    "type": "発売",
-    "start": "2027-01-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/shut-the-door"
-  },
-  {
-    "id": 485882,
-    "game": 485882,
-    "name": "Alien Agent X 発売",
-    "type": "発売",
-    "start": "2027-01-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/alien-agent-x"
-  },
-  {
-    "id": 523081,
-    "game": 523081,
-    "name": "Chick'n Slide 発売",
-    "type": "発売",
-    "start": "2027-01-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/chickn-slide"
-  },
-  {
-    "id": 450026,
-    "game": 450026,
-    "name": "Brain Hack Squad 発売",
-    "type": "発売",
-    "start": "2027-01-31T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/brain-hack-squad"
-  },
-  {
     "id": 528677,
     "game": 528677,
     "name": "Heal Me Faster 発売",
@@ -3589,42 +1186,6 @@
     "start": "2027-01-31T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/heal-me-faster"
-  },
-  {
-    "id": 529696,
-    "game": 529696,
-    "name": "To the Death 発売",
-    "type": "発売",
-    "start": "2027-01-31T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/to-the-death--1"
-  },
-  {
-    "id": 506376,
-    "game": 506376,
-    "name": "Alchemist 発売",
-    "type": "発売",
-    "start": "2027-02-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/alchemist--4"
-  },
-  {
-    "id": 444058,
-    "game": 444058,
-    "name": "Bonebuilder 発売",
-    "type": "発売",
-    "start": "2027-02-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/bonebuilder"
-  },
-  {
-    "id": 525527,
-    "game": 525527,
-    "name": "Wiltcards 発売",
-    "type": "発売",
-    "start": "2027-02-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/wiltcards"
   },
   {
     "id": 241408,
@@ -3636,24 +1197,6 @@
     "official": "https://www.igdb.com/games/zaos"
   },
   {
-    "id": 263965,
-    "game": 263965,
-    "name": "Poached: Hunt The Hunter 発売",
-    "type": "発売",
-    "start": "2027-02-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/poached-hunt-the-hunter"
-  },
-  {
-    "id": 525250,
-    "game": 525250,
-    "name": "Paradice Run Club 発売",
-    "type": "発売",
-    "start": "2027-02-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/paradice-run-club"
-  },
-  {
     "id": 486440,
     "game": 486440,
     "name": "Foxy Dumplings 発売",
@@ -3661,24 +1204,6 @@
     "start": "2027-02-01T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/foxy-dumplings"
-  },
-  {
-    "id": 533089,
-    "game": 533089,
-    "name": "Desk Hive 発売",
-    "type": "発売",
-    "start": "2027-02-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/desk-hive"
-  },
-  {
-    "id": 524637,
-    "game": 524637,
-    "name": "Deck & Defense 発売",
-    "type": "発売",
-    "start": "2027-02-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/deck-and-defense"
   },
   {
     "id": 445099,
@@ -3690,33 +1215,6 @@
     "official": "https://www.igdb.com/games/space-grunts-chrono-shard"
   },
   {
-    "id": 534354,
-    "game": 534354,
-    "name": "GimbapHouse 発売",
-    "type": "発売",
-    "start": "2027-02-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/gimbaphouse"
-  },
-  {
-    "id": 518047,
-    "game": 518047,
-    "name": "C3 Nightfall 発売",
-    "type": "発売",
-    "start": "2027-02-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/c3-nightfall"
-  },
-  {
-    "id": 446715,
-    "game": 446715,
-    "name": "Game Quest: The Backlog Battler 発売",
-    "type": "発売",
-    "start": "2027-02-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/game-quest-the-backlog-battler"
-  },
-  {
     "id": 514942,
     "game": 514942,
     "name": "Elta: Defy All Gods 発売",
@@ -3726,15 +1224,6 @@
     "official": "https://www.igdb.com/games/elta-defy-all-gods"
   },
   {
-    "id": 518378,
-    "game": 518378,
-    "name": "Rookie Raiders 発売",
-    "type": "発売",
-    "start": "2027-02-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/rookie-raiders"
-  },
-  {
     "id": 441407,
     "game": 441407,
     "name": "Tales of Tuscany 発売",
@@ -3742,141 +1231,6 @@
     "start": "2027-02-02T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/tales-of-tuscany"
-  },
-  {
-    "id": 527658,
-    "game": 527658,
-    "name": "Space Daram 発売",
-    "type": "発売",
-    "start": "2027-02-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/space-daram"
-  },
-  {
-    "id": 473167,
-    "game": 473167,
-    "name": "Gazar 発売",
-    "type": "発売",
-    "start": "2027-02-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/gazar"
-  },
-  {
-    "id": 503401,
-    "game": 503401,
-    "name": "23:61 発売",
-    "type": "発売",
-    "start": "2027-02-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/23-61"
-  },
-  {
-    "id": 377294,
-    "game": 377294,
-    "name": "Northanda Chronicles 発売",
-    "type": "発売",
-    "start": "2027-02-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/northanda-chronicles--1"
-  },
-  {
-    "id": 534693,
-    "game": 534693,
-    "name": "Shadebound 発売",
-    "type": "発売",
-    "start": "2027-02-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/shadebound"
-  },
-  {
-    "id": 535953,
-    "game": 535953,
-    "name": "鲜榨今日 発売",
-    "type": "発売",
-    "start": "2027-02-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/squeeze-the-day"
-  },
-  {
-    "id": 491475,
-    "game": 491475,
-    "name": "Shatterswarm 発売",
-    "type": "発売",
-    "start": "2027-02-03T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/shatterswarm"
-  },
-  {
-    "id": 505333,
-    "game": 505333,
-    "name": "Flock Off! 発売",
-    "type": "発売",
-    "start": "2027-02-03T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/flock-off"
-  },
-  {
-    "id": 523984,
-    "game": 523984,
-    "name": "11 pm 発売",
-    "type": "発売",
-    "start": "2027-02-03T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/11-pm"
-  },
-  {
-    "id": 523526,
-    "game": 523526,
-    "name": "Crystal Harvest: Apex Operator 発売",
-    "type": "発売",
-    "start": "2027-02-03T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/crystal-harvest-apex-operator"
-  },
-  {
-    "id": 531595,
-    "game": 531595,
-    "name": "Texas Oil Baron 発売",
-    "type": "発売",
-    "start": "2027-02-03T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/texas-oil-baron"
-  },
-  {
-    "id": 532244,
-    "game": 532244,
-    "name": "乱世无双：幸存者 発売",
-    "type": "発売",
-    "start": "2027-02-03T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/mega-squad-survivors"
-  },
-  {
-    "id": 532555,
-    "game": 532555,
-    "name": "Killsec 発売",
-    "type": "発売",
-    "start": "2027-02-03T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/killsec"
-  },
-  {
-    "id": 534142,
-    "game": 534142,
-    "name": "Catering Nightmare: Tip Tycoon 発売",
-    "type": "発売",
-    "start": "2027-02-03T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/catering-nightmare-tip-tycoon"
-  },
-  {
-    "id": 428936,
-    "game": 428936,
-    "name": "Vanguard Exiles 発売",
-    "type": "発売",
-    "start": "2027-02-04T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/vanguard-exiles"
   },
   {
     "id": 498225,
@@ -3924,42 +1278,6 @@
     "official": "https://www.igdb.com/games/metro-2039-deluxe-edition"
   },
   {
-    "id": 531648,
-    "game": 531648,
-    "name": "Don't Drain the Lake 発売",
-    "type": "発売",
-    "start": "2027-02-04T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dont-drain-the-lake"
-  },
-  {
-    "id": 503179,
-    "game": 503179,
-    "name": "Little Sheep Valley 発売",
-    "type": "発売",
-    "start": "2027-02-04T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/little-sheep-valley"
-  },
-  {
-    "id": 534170,
-    "game": 534170,
-    "name": "Lost Legends 発売",
-    "type": "発売",
-    "start": "2027-02-04T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/lost-legends"
-  },
-  {
-    "id": 534726,
-    "game": 534726,
-    "name": "Do NOT Drop It! 発売",
-    "type": "発売",
-    "start": "2027-02-04T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/do-not-drop-it"
-  },
-  {
     "id": 252446,
     "game": 252446,
     "name": "They Are Here: Alien Abduction Horror 発売",
@@ -3969,33 +1287,6 @@
     "official": "https://www.igdb.com/games/they-are-here-alien-abduction-horror"
   },
   {
-    "id": 422461,
-    "game": 422461,
-    "name": "Sagas of Lumin 発売",
-    "type": "発売",
-    "start": "2027-02-05T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/sagas-of-lumin"
-  },
-  {
-    "id": 524220,
-    "game": 524220,
-    "name": "Rainfusor 発売",
-    "type": "発売",
-    "start": "2027-02-05T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/rainfusor"
-  },
-  {
-    "id": 524056,
-    "game": 524056,
-    "name": "Backrooms Anomaly: Pools 発売",
-    "type": "発売",
-    "start": "2027-02-05T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/backrooms-anomaly-pools"
-  },
-  {
     "id": 297073,
     "game": 297073,
     "name": "Sopa: Tale of the Stolen Potato 発売",
@@ -4003,24 +1294,6 @@
     "start": "2027-02-05T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/sopa-tale-of-the-stolen-potato"
-  },
-  {
-    "id": 497402,
-    "game": 497402,
-    "name": "Last Pirates: Die Together 発売",
-    "type": "発売",
-    "start": "2027-02-05T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/last-pirates-die-together--1"
-  },
-  {
-    "id": 534819,
-    "game": 534819,
-    "name": "Nordic Sprint 発売",
-    "type": "発売",
-    "start": "2027-02-05T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/nordic-sprint"
   },
   {
     "id": 484353,
@@ -4041,15 +1314,6 @@
     "official": "https://www.igdb.com/games/paper-perjury"
   },
   {
-    "id": 503838,
-    "game": 503838,
-    "name": "Inherited Shadows 発売",
-    "type": "発売",
-    "start": "2027-02-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/inherited-shadows"
-  },
-  {
     "id": 532415,
     "game": 532415,
     "name": "Grainlock: New Rift 発売",
@@ -4057,33 +1321,6 @@
     "start": "2027-02-15T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/grainlock-new-rift"
-  },
-  {
-    "id": 340657,
-    "game": 340657,
-    "name": "Midnight Horde 発売",
-    "type": "発売",
-    "start": "2027-02-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/midnight-horde"
-  },
-  {
-    "id": 506170,
-    "game": 506170,
-    "name": "BrushHammer Miniature Painter 発売",
-    "type": "発売",
-    "start": "2027-02-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/brushhammer-miniature-painter"
-  },
-  {
-    "id": 534692,
-    "game": 534692,
-    "name": "Parrying Man 発売",
-    "type": "発売",
-    "start": "2027-02-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/parrying-man"
   },
   {
     "id": 517178,
@@ -4095,15 +1332,6 @@
     "official": "https://www.igdb.com/games/yu-gi-oh-tag-force-gx"
   },
   {
-    "id": 529872,
-    "game": 529872,
-    "name": "If You Die, You Die! 発売",
-    "type": "発売",
-    "start": "2027-02-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/if-you-die-you-die"
-  },
-  {
     "id": 176880,
     "game": 176880,
     "name": "Witchfire 発売",
@@ -4113,42 +1341,6 @@
     "official": "https://www.igdb.com/games/witchfire"
   },
   {
-    "id": 510042,
-    "game": 510042,
-    "name": "Hearts Gone Black 発売",
-    "type": "発売",
-    "start": "2027-02-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hearts-gone-black"
-  },
-  {
-    "id": 534942,
-    "game": 534942,
-    "name": "The Long Mine 発売",
-    "type": "発売",
-    "start": "2027-02-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-long-mine"
-  },
-  {
-    "id": 316966,
-    "game": 316966,
-    "name": "Orc Warchief: Strategy City Builder 発売",
-    "type": "発売",
-    "start": "2027-02-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/orc-warchief-strategy-city-builder"
-  },
-  {
-    "id": 489959,
-    "game": 489959,
-    "name": "Crimson Realms: Relics of the Forgotten World 発売",
-    "type": "発売",
-    "start": "2027-02-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/crimson-realms-relics-of-the-forgotten-world"
-  },
-  {
     "id": 504707,
     "game": 504707,
     "name": "Among Us Story: On Guard 発売",
@@ -4156,15 +1348,6 @@
     "start": "2027-02-17T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/among-us-story-on-guard"
-  },
-  {
-    "id": 532942,
-    "game": 532942,
-    "name": "Idol Office 発売",
-    "type": "発売",
-    "start": "2027-02-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/idol-office"
   },
   {
     "id": 487496,
@@ -4239,15 +1422,6 @@
     "official": "https://www.igdb.com/games/persona-4-revival-digital-premium-edition"
   },
   {
-    "id": 490838,
-    "game": 490838,
-    "name": "Cleaning Raccrew 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/cleaning-raccrew"
-  },
-  {
     "id": 449047,
     "game": 449047,
     "name": "Mr Magpie's Harmless Card Game 発売",
@@ -4264,15 +1438,6 @@
     "start": "2027-02-18T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/death-park-2"
-  },
-  {
-    "id": 258636,
-    "game": 258636,
-    "name": "Tales of War 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/tales-of-war"
   },
   {
     "id": 534304,
@@ -4300,33 +1465,6 @@
     "start": "2027-02-19T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/the-road-of-dust-and-sorrow"
-  },
-  {
-    "id": 472397,
-    "game": 472397,
-    "name": "Yuna and the Spirit Forest 発売",
-    "type": "発売",
-    "start": "2027-02-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/yuna-and-the-spirit-forest"
-  },
-  {
-    "id": 434862,
-    "game": 434862,
-    "name": "天使機構執行部魂救済課 発売",
-    "type": "発売",
-    "start": "2027-02-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/angelic-agency-soul-salvation-unit"
-  },
-  {
-    "id": 533171,
-    "game": 533171,
-    "name": "Scrap the Giant 発売",
-    "type": "発売",
-    "start": "2027-02-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/scrap-the-giant"
   },
   {
     "id": 511355,
@@ -4491,69 +1629,6 @@
     "official": "https://www.igdb.com/games/d-dot-c-5-da-capo-5-future-link-complete-limited-edition"
   },
   {
-    "id": 451562,
-    "game": 451562,
-    "name": "Coven: All Powerful 発売",
-    "type": "発売",
-    "start": "2027-02-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/coven-all-powerful"
-  },
-  {
-    "id": 214115,
-    "game": 214115,
-    "name": "Blossoming Yandere 発売",
-    "type": "発売",
-    "start": "2027-02-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/blossoming-yandere"
-  },
-  {
-    "id": 520584,
-    "game": 520584,
-    "name": "Ballseye 発売",
-    "type": "発売",
-    "start": "2027-02-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/ballseye"
-  },
-  {
-    "id": 523824,
-    "game": 523824,
-    "name": "Flearun! 発売",
-    "type": "発売",
-    "start": "2027-02-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/flearun"
-  },
-  {
-    "id": 522532,
-    "game": 522532,
-    "name": "Breakremental 発売",
-    "type": "発売",
-    "start": "2027-03-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/breakremental"
-  },
-  {
-    "id": 525360,
-    "game": 525360,
-    "name": "Bocage 発売",
-    "type": "発売",
-    "start": "2027-03-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/bocage"
-  },
-  {
-    "id": 525450,
-    "game": 525450,
-    "name": "Fathoms 発売",
-    "type": "発売",
-    "start": "2027-03-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fathoms--2"
-  },
-  {
     "id": 243071,
     "game": 243071,
     "name": "アイプラ 発売",
@@ -4561,15 +1636,6 @@
     "start": "2027-03-01T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/idoly-pride"
-  },
-  {
-    "id": 527096,
-    "game": 527096,
-    "name": "Lycans 2 発売",
-    "type": "発売",
-    "start": "2027-03-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/lycans-2"
   },
   {
     "id": 303595,
@@ -4581,87 +1647,6 @@
     "official": "https://www.igdb.com/games/megs-monster"
   },
   {
-    "id": 501293,
-    "game": 501293,
-    "name": "Caliban 発売",
-    "type": "発売",
-    "start": "2027-03-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/caliban"
-  },
-  {
-    "id": 531252,
-    "game": 531252,
-    "name": "Foamgrave 発売",
-    "type": "発売",
-    "start": "2027-03-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/foamgrave"
-  },
-  {
-    "id": 533092,
-    "game": 533092,
-    "name": "KnighTD 発売",
-    "type": "発売",
-    "start": "2027-03-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/knightd"
-  },
-  {
-    "id": 532276,
-    "game": 532276,
-    "name": "Hexstead 発売",
-    "type": "発売",
-    "start": "2027-03-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hexstead"
-  },
-  {
-    "id": 518443,
-    "game": 518443,
-    "name": "Fox Arcana 発売",
-    "type": "発売",
-    "start": "2027-03-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fox-arcana"
-  },
-  {
-    "id": 528389,
-    "game": 528389,
-    "name": "Dustwire 発売",
-    "type": "発売",
-    "start": "2027-03-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dustwire"
-  },
-  {
-    "id": 524029,
-    "game": 524029,
-    "name": "Wavertree Mountain 発売",
-    "type": "発売",
-    "start": "2027-03-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/wavertree-mountain"
-  },
-  {
-    "id": 530321,
-    "game": 530321,
-    "name": "Catch Me Wooo! 発売",
-    "type": "発売",
-    "start": "2027-03-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/catch-me-wooo"
-  },
-  {
-    "id": 531716,
-    "game": 531716,
-    "name": "Oh No, Meteor! 発売",
-    "type": "発売",
-    "start": "2027-03-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/oh-no-meteor"
-  },
-  {
     "id": 235993,
     "game": 235993,
     "name": "State of Decay 3 発売",
@@ -4671,15 +1656,6 @@
     "official": "https://www.igdb.com/games/state-of-decay-3"
   },
   {
-    "id": 534103,
-    "game": 534103,
-    "name": "House of Debt 発売",
-    "type": "発売",
-    "start": "2027-03-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/house-of-debt"
-  },
-  {
     "id": 447840,
     "game": 447840,
     "name": "A Heavy Morning 発売",
@@ -4687,51 +1663,6 @@
     "start": "2027-03-02T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/a-heavy-morning"
-  },
-  {
-    "id": 534904,
-    "game": 534904,
-    "name": "Illness 発売",
-    "type": "発売",
-    "start": "2027-03-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/illness--1"
-  },
-  {
-    "id": 535585,
-    "game": 535585,
-    "name": "Vacuum Everything! 発売",
-    "type": "発売",
-    "start": "2027-03-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/vacuum-everything"
-  },
-  {
-    "id": 530891,
-    "game": 530891,
-    "name": "Broke2Blocks: Crypto Mining Simulator 発売",
-    "type": "発売",
-    "start": "2027-03-03T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/broke2blocks-crypto-mining-simulator"
-  },
-  {
-    "id": 522498,
-    "game": 522498,
-    "name": "SetPoint Volleyball 発売",
-    "type": "発売",
-    "start": "2027-03-03T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/setpoint-volleyball"
-  },
-  {
-    "id": 483844,
-    "game": 483844,
-    "name": "The Granny Detective Society 発売",
-    "type": "発売",
-    "start": "2027-03-03T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-granny-detective-society"
   },
   {
     "id": 448268,
@@ -4750,15 +1681,6 @@
     "start": "2027-03-03T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/clutch--1"
-  },
-  {
-    "id": 535022,
-    "game": 535022,
-    "name": "Welcome to Gary's Warehouse 発売",
-    "type": "発売",
-    "start": "2027-03-03T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/welcome-to-garys-warehouse"
   },
   {
     "id": 504741,
@@ -4797,15 +1719,6 @@
     "official": "https://www.igdb.com/games/wo-long-2-wings-of-ember"
   },
   {
-    "id": 521698,
-    "game": 521698,
-    "name": "Keep Making Games 発売",
-    "type": "発売",
-    "start": "2027-03-04T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/keep-making-games"
-  },
-  {
     "id": 366712,
     "game": 366712,
     "name": "クレヨンしんちゃん『炭の町のシロ』 発売",
@@ -4833,33 +1746,6 @@
     "official": "https://www.igdb.com/games/next-the-portopia-serial-murder-case"
   },
   {
-    "id": 524577,
-    "game": 524577,
-    "name": "OmniMart Tycoon 発売",
-    "type": "発売",
-    "start": "2027-03-04T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/omnimart-tycoon"
-  },
-  {
-    "id": 528480,
-    "game": 528480,
-    "name": "Rus: Source 発売",
-    "type": "発売",
-    "start": "2027-03-04T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/rus-source"
-  },
-  {
-    "id": 508676,
-    "game": 508676,
-    "name": "Megabait 発売",
-    "type": "発売",
-    "start": "2027-03-04T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/megabait"
-  },
-  {
     "id": 489910,
     "game": 489910,
     "name": "Living Dead Outbreak 発売",
@@ -4867,15 +1753,6 @@
     "start": "2027-03-04T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/living-dead-outbreak"
-  },
-  {
-    "id": 530992,
-    "game": 530992,
-    "name": "FYOF: I Swear I Didn't Download That 発売",
-    "type": "発売",
-    "start": "2027-03-04T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fyof-i-swear-i-didnt-download-that"
   },
   {
     "id": 517186,
@@ -4905,15 +1782,6 @@
     "official": "https://www.igdb.com/games/cassette-beasts-2002"
   },
   {
-    "id": 533477,
-    "game": 533477,
-    "name": "Zero Gumbit 発売",
-    "type": "発売",
-    "start": "2027-03-04T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/zero-gumbit"
-  },
-  {
     "id": 379617,
     "game": 379617,
     "name": "Windblown 発売",
@@ -4932,123 +1800,6 @@
     "official": "https://www.igdb.com/games/gundam-rogue-orbit"
   },
   {
-    "id": 517062,
-    "game": 517062,
-    "name": "Byte Bistro 発売",
-    "type": "発売",
-    "start": "2027-03-05T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/byte-bistro"
-  },
-  {
-    "id": 520203,
-    "game": 520203,
-    "name": "Barbe-Yeux 発売",
-    "type": "発売",
-    "start": "2027-03-05T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/barbe-yeux"
-  },
-  {
-    "id": 476003,
-    "game": 476003,
-    "name": "Tales of Eldoria 発売",
-    "type": "発売",
-    "start": "2027-03-05T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/tales-of-eldoria"
-  },
-  {
-    "id": 524888,
-    "game": 524888,
-    "name": "Paladin HC 発売",
-    "type": "発売",
-    "start": "2027-03-05T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/paladin-hc"
-  },
-  {
-    "id": 530239,
-    "game": 530239,
-    "name": "Kicked Out 発売",
-    "type": "発売",
-    "start": "2027-03-05T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/kicked-out"
-  },
-  {
-    "id": 528751,
-    "game": 528751,
-    "name": "末日上班族：放置生存RPG 発売",
-    "type": "発売",
-    "start": "2027-03-05T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/last-salaryman-survival-idle-rpg"
-  },
-  {
-    "id": 534175,
-    "game": 534175,
-    "name": "Friends With Benefits 発売",
-    "type": "発売",
-    "start": "2027-03-05T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/friends-with-benefits"
-  },
-  {
-    "id": 534435,
-    "game": 534435,
-    "name": "Spell Me Softly 発売",
-    "type": "発売",
-    "start": "2027-03-05T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/spell-me-softly"
-  },
-  {
-    "id": 525824,
-    "game": 525824,
-    "name": "Draft Eleven 発売",
-    "type": "発売",
-    "start": "2027-03-05T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/draft-eleven"
-  },
-  {
-    "id": 521910,
-    "game": 521910,
-    "name": "Neon Hustle 発売",
-    "type": "発売",
-    "start": "2027-03-06T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/neon-hustle"
-  },
-  {
-    "id": 529454,
-    "game": 529454,
-    "name": "Sanctuary of Small Things 発売",
-    "type": "発売",
-    "start": "2027-03-07T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/sanctuary-of-small-things"
-  },
-  {
-    "id": 505179,
-    "game": 505179,
-    "name": "Backrooms: The Savior 発売",
-    "type": "発売",
-    "start": "2027-03-08T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/backrooms-the-savior"
-  },
-  {
-    "id": 521174,
-    "game": 521174,
-    "name": "Balls to the Walls 発売",
-    "type": "発売",
-    "start": "2027-03-08T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/balls-to-the-walls"
-  },
-  {
     "id": 405031,
     "game": 405031,
     "name": "Petal Runner 発売",
@@ -5058,15 +1809,6 @@
     "official": "https://www.igdb.com/games/petal-runner"
   },
   {
-    "id": 527082,
-    "game": 527082,
-    "name": "I Wanna Be a Supernova 発売",
-    "type": "発売",
-    "start": "2027-03-08T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/i-wanna-be-a-supernova"
-  },
-  {
     "id": 457272,
     "game": 457272,
     "name": "Frieda is Changing 発売",
@@ -5074,24 +1816,6 @@
     "start": "2027-03-08T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/frieda-is-changing"
-  },
-  {
-    "id": 529549,
-    "game": 529549,
-    "name": "Give or Take: Pawn Shop 発売",
-    "type": "発売",
-    "start": "2027-03-08T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/give-or-take-pawn-shop"
-  },
-  {
-    "id": 531643,
-    "game": 531643,
-    "name": "AEX: AFK Exos Heroes 発売",
-    "type": "発売",
-    "start": "2027-03-08T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/aex-afk-exos-heroes"
   },
   {
     "id": 534780,
@@ -5112,33 +1836,6 @@
     "official": "https://www.igdb.com/games/grave-seasons"
   },
   {
-    "id": 522420,
-    "game": 522420,
-    "name": "Tower of Annihilation: Welcome to Hell 発売",
-    "type": "発売",
-    "start": "2027-03-09T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/tower-of-annihilation-welcome-to-hell"
-  },
-  {
-    "id": 534189,
-    "game": 534189,
-    "name": "Dead Copies 発売",
-    "type": "発売",
-    "start": "2027-03-09T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dead-copies"
-  },
-  {
-    "id": 534437,
-    "game": 534437,
-    "name": "The Sitting Immortal 発売",
-    "type": "発売",
-    "start": "2027-03-09T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-sitting-immortal"
-  },
-  {
     "id": 455613,
     "game": 455613,
     "name": "Trainwatch 発売",
@@ -5155,33 +1852,6 @@
     "start": "2027-03-10T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/shadow-of-the-road"
-  },
-  {
-    "id": 529552,
-    "game": 529552,
-    "name": "Slime to Me 発売",
-    "type": "発売",
-    "start": "2027-03-10T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/slime-to-me"
-  },
-  {
-    "id": 523084,
-    "game": 523084,
-    "name": "Skewered Up! 発売",
-    "type": "発売",
-    "start": "2027-03-10T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/skewered-up"
-  },
-  {
-    "id": 534456,
-    "game": 534456,
-    "name": "Fursuit Maker 発売",
-    "type": "発売",
-    "start": "2027-03-10T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fursuit-maker"
   },
   {
     "id": 460552,
@@ -5238,51 +1908,6 @@
     "official": "https://www.igdb.com/games/my-arms-are-longer-now"
   },
   {
-    "id": 527799,
-    "game": 527799,
-    "name": "Iron Curtain Call 発売",
-    "type": "発売",
-    "start": "2027-03-11T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/iron-curtain-call"
-  },
-  {
-    "id": 529314,
-    "game": 529314,
-    "name": "Hellevator X 発売",
-    "type": "発売",
-    "start": "2027-03-11T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hellevator-x"
-  },
-  {
-    "id": 530019,
-    "game": 530019,
-    "name": "Escape My Family 発売",
-    "type": "発売",
-    "start": "2027-03-11T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/escape-my-family"
-  },
-  {
-    "id": 530798,
-    "game": 530798,
-    "name": "Snowdrop Lane 発売",
-    "type": "発売",
-    "start": "2027-03-11T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/snowdrop-lane"
-  },
-  {
-    "id": 530441,
-    "game": 530441,
-    "name": "Incremon 発売",
-    "type": "発売",
-    "start": "2027-03-11T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/incremon"
-  },
-  {
     "id": 501496,
     "game": 501496,
     "name": "The Talos Principle III 発売",
@@ -5290,15 +1915,6 @@
     "start": "2027-03-11T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/the-talos-principle-iii"
-  },
-  {
-    "id": 534392,
-    "game": 534392,
-    "name": "Surface Breach 発売",
-    "type": "発売",
-    "start": "2027-03-11T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/surface-breach"
   },
   {
     "id": 514355,
@@ -5310,24 +1926,6 @@
     "official": "https://www.igdb.com/games/nautus"
   },
   {
-    "id": 522711,
-    "game": 522711,
-    "name": "My Cozi Shop: Craft & Sell 発売",
-    "type": "発売",
-    "start": "2027-03-12T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/my-cozi-shop-craft-and-sell"
-  },
-  {
-    "id": 529835,
-    "game": 529835,
-    "name": "HearthMoon 発売",
-    "type": "発売",
-    "start": "2027-03-12T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hearthmoon"
-  },
-  {
     "id": 505470,
     "game": 505470,
     "name": "Nobunaga's Ambition: Hishou 発売",
@@ -5337,51 +1935,6 @@
     "official": "https://www.igdb.com/games/nobunagas-ambition-hishou"
   },
   {
-    "id": 535964,
-    "game": 535964,
-    "name": "Hostile Work Environment 発売",
-    "type": "発売",
-    "start": "2027-03-12T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hostile-work-environment"
-  },
-  {
-    "id": 526071,
-    "game": 526071,
-    "name": "Luna Plena 発売",
-    "type": "発売",
-    "start": "2027-03-14T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/luna-plena"
-  },
-  {
-    "id": 205490,
-    "game": 205490,
-    "name": "Altiros 発売",
-    "type": "発売",
-    "start": "2027-03-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/altiros--1"
-  },
-  {
-    "id": 526992,
-    "game": 526992,
-    "name": "ClusterForce 発売",
-    "type": "発売",
-    "start": "2027-03-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/clusterforce"
-  },
-  {
-    "id": 449664,
-    "game": 449664,
-    "name": "Ash and Flame 発売",
-    "type": "発売",
-    "start": "2027-03-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/ash-and-flame"
-  },
-  {
     "id": 517238,
     "game": 517238,
     "name": "Tremble of Towers 発売",
@@ -5389,15 +1942,6 @@
     "start": "2027-03-16T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/tremble-of-towers"
-  },
-  {
-    "id": 521367,
-    "game": 521367,
-    "name": "Decommission Protocol 発売",
-    "type": "発売",
-    "start": "2027-03-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/decommission-protocol"
   },
   {
     "id": 514961,
@@ -5445,42 +1989,6 @@
     "official": "https://www.igdb.com/games/the-duskbloods"
   },
   {
-    "id": 515295,
-    "game": 515295,
-    "name": "Bon Voyage 発売",
-    "type": "発売",
-    "start": "2027-03-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/bon-voyage--1"
-  },
-  {
-    "id": 532111,
-    "game": 532111,
-    "name": "Cartastrophe 発売",
-    "type": "発売",
-    "start": "2027-03-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/cartastrophe--1"
-  },
-  {
-    "id": 524007,
-    "game": 524007,
-    "name": "Rex Summons a Meteor 発売",
-    "type": "発売",
-    "start": "2027-03-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/rex-summons-a-meteor"
-  },
-  {
-    "id": 522822,
-    "game": 522822,
-    "name": "Fold'Em 発売",
-    "type": "発売",
-    "start": "2027-03-23T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/foldem"
-  },
-  {
     "id": 494666,
     "game": 494666,
     "name": "ReVamp 発売",
@@ -5524,15 +2032,6 @@
     "start": "2027-03-25T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/baptiste"
-  },
-  {
-    "id": 531013,
-    "game": 531013,
-    "name": "Minagoroshi: The Risen Avenger 発売",
-    "type": "発売",
-    "start": "2027-03-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/minagoroshi-the-risen-avenger"
   },
   {
     "id": 508386,
@@ -5596,77 +2095,5 @@
     "start": "2027-03-25T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/mr-records"
-  },
-  {
-    "id": 531104,
-    "game": 531104,
-    "name": "Smash Hit 発売",
-    "type": "発売",
-    "start": "2027-03-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/smash-hit--1"
-  },
-  {
-    "id": 533069,
-    "game": 533069,
-    "name": "花鐘カナデ＊グラム Chapter:5EX 発売",
-    "type": "発売",
-    "start": "2027-03-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hanagane-kanade-gram-chapter-5-ex"
-  },
-  {
-    "id": 532802,
-    "game": 532802,
-    "name": "Neostalker 発売",
-    "type": "発売",
-    "start": "2027-03-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/neostalker"
-  },
-  {
-    "id": 529455,
-    "game": 529455,
-    "name": "Randventure 発売",
-    "type": "発売",
-    "start": "2027-03-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/randventure"
-  },
-  {
-    "id": 534431,
-    "game": 534431,
-    "name": "Against the War 発売",
-    "type": "発売",
-    "start": "2027-03-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/against-the-war"
-  },
-  {
-    "id": 497827,
-    "game": 497827,
-    "name": "M.A.Y.A 発売",
-    "type": "発売",
-    "start": "2027-03-31T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/maya--1"
-  },
-  {
-    "id": 477123,
-    "game": 477123,
-    "name": "8-bitBot 発売",
-    "type": "発売",
-    "start": "2027-03-31T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/8-bitbot"
-  },
-  {
-    "id": 521555,
-    "game": 521555,
-    "name": "Stick Wars: The Laneborn 発売",
-    "type": "発売",
-    "start": "2027-03-31T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/stick-wars-the-laneborn"
   }
 ]
