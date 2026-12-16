@@ -32,16 +32,17 @@ function card(g){
     <h3>${link(g.id)}</h3>${g.platforms.join(' / ')} · ${money(g)}
     ${page===4?`<p>未読 ${unread(g.id)}件 · ${upcoming?stamp(upcoming.date).slice(0,10)+' '+upcoming.type:'予定なし'}</p>`:''}</div>${button(g.id)}</article>`
 }
+const escapeHTML = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 function story(n){
-  return `<article><div>${badge(n.type)} ${link(n.game)}
-    <h3>${n.headline}</h3><p>${n.summary}</p>
-    <small>${stamp(n.published)} · <a href="${n.url}">${n.source} ↗</a></small></div>
+  return `<article><div>${badge(n.type)} ${game(n.game)?link(n.game):''}
+    <h3>${escapeHTML(n.headline)}</h3><p>${escapeHTML(n.summary)}</p>
+    <small>${stamp(n.published)} · <a href="${escapeHTML(n.url)}">${n.source} ↗</a></small></div>
     <button data-read="${n.id}" aria-pressed="${reads.has(n.id)}">${reads.has(n.id)?'既読':'既読にする'}</button></article>`
 }
 function home(){
   const sunday = (7-new Date(today).getUTCDay())%7
   const week=events.filter(e=>days(e.date)>=0&&days(e.date)<=sunday)
-  const feed=news.filter(n=>follows.has(n.game)&&!reads.has(n.id))
+  const feed=news.filter(n=>(n.game!==null&&follows.has(n.game))&&!reads.has(n.id))
   return `<div class="banner"><small>MY GAME LOG　 /　 ${today.replaceAll('-','.')}</small>
     <h1>ゲームダッシュボード</h1>フォロー中 ${follows.size} 件　 ·　 未読ニュース ${feed.length} 件</div>
     <div class="columns"><div>${section('今日の予定',list(week.filter(e=>!days(e.date)),eventRow))}
@@ -99,7 +100,7 @@ function calendar(){
 }
 function latest(){
   return `<form>${select('type','すべての種類',news.map(n=>n.type))}${only()}${check('unread','未読のみ')}</form>
-    <section>${list(news.filter(n=>match('type',n.type)&&(!q.has('only')||follows.has(n.game))&&(!q.has('unread')||!reads.has(n.id))),story)}</section>`
+    <section>${list(news.filter(n=>match('type',n.type)&&(!q.has('only')||(n.game!==null&&follows.has(n.game)))&&(!q.has('unread')||!reads.has(n.id))),story)}</section>`
 }
 function detail(g){
   const shops=Object.entries(g.shops).filter(([,url])=>url).map(([k,url])=>
@@ -133,7 +134,8 @@ main.onchange=e=>{if(e.target.name!=='keyword')filter(e.target.form)}
 main.onsubmit=e=>{e.preventDefault();filter(e.target)}
 main.onclick=e=>{
   for(const [key,set] of [['follow',follows],['read',reads]]){
-    const id=Number(e.target.dataset[key])
+    const value=e.target.dataset[key]
+    const id=key==='read'&&value?.startsWith('rss-')?value:Number(value)
     if(!id)continue
     if(set.has(id))set.delete(id)
     else set.add(id)

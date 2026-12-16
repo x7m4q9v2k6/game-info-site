@@ -1,72 +1,602 @@
 [
   {
-    "id": 1,
-    "game": 1,
+    "id": "rss-977c04fd68c0025758ce725ef52c52bfc37ed6797624fed80b655249c6a22855",
+    "game": 2,
     "type": "イベント・ガチャ",
-    "headline": "冬の港で限定任務がスタート",
-    "summary": "毎日更新される任務で雪の結晶を集めよう。\n交換所には冬の家具が登場します。",
-    "source": "Yostar（サンプル）",
-    "url": "https://www.azurlane.jp/",
+    "headline": "「ストリートファイター6」×「名探偵プリキュア！」という異色のコラボ，開催告知トレイラーを公開。全4話のフルボイスストーリーを12月17日から順次配信",
+    "summary": "カプコンは本日，「ストリートファイター6」とTVアニメ「名探偵プリキュア！」のコラボイベント開催告知トレイラーを公開した。12月17日から，全4話のフルボイスストーリーを約10日おきに1話ずつ配信する予定だ。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/635/G063504/20261216026/",
+    "published": "2026-12-16T15:59:44+09:00"
+  },
+  {
+    "id": "rss-a1e04bd99a8029fdb113b5951d4e07ed81e2c046473a1dafaf00fdd43cefaae7",
+    "game": null,
+    "type": "その他",
+    "headline": "「リズム天国」シリーズの楽曲6曲がサブスク解禁。「か〜もね！」の合いの手でおなじみのあの曲も",
+    "summary": "作曲家のつんく♂氏が代表取締役社長を務めるTNXは本日（2026年12月16日），創立20周年を記念したサブスク解禁企画の第3弾として，12月18日より計198曲のストリーミング配信を開始すると発表した。このうち，6曲は「リズム天国」シリ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/132/G013280/20261216023/",
+    "published": "2026-12-16T15:42:16+09:00"
+  },
+  {
+    "id": "rss-ee32c5a3c2b057bb79b4a4af80a21ee24010157d6c5ab7f101e31d1e64b255e6",
+    "game": null,
+    "type": "発売",
+    "headline": "窓辺の小さな菓子工房でかわいいクッキー缶を作る。のんびり遊べるゲーム「Crumb ＆ Ribbon」，体験版をSteamで公開",
+    "summary": "PetiteFleurStudioは本日，PC用ソフト「Crumb＆Ribbon」の体験版をSteamで公開した。本作は，窓辺の小さな菓子工房で，かわいいクッキー缶を作る，のんびり遊べるゲームだ。正式版のリリース日は2027年1月13日。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/067/G106756/20261216025/",
+    "published": "2026-12-16T15:39:07+09:00"
+  },
+  {
+    "id": "rss-ef77c3f3e557f852126d1b67d997a6d484efc1ec185ec62a2511cad914a19b88",
+    "game": null,
+    "type": "セール",
+    "headline": "「EGGコンソール ウィンターセール 2026」が本日スタート。「夢幻の心臓III」「レイドック2 LAST ATTACK」など11作品が25％オフに",
+    "summary": "D4エンタープライズは本日，Switch向けレトロゲーム復刻シリーズ「EGGコンソール」のウィンターセールを開始した。2027年1月11日まで，「夢幻の心臓III」「ディープダンジョン魔洞戦記」「レイドック2LASTATTACK」など11…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/973/G097391/20261216024/",
+    "published": "2026-12-16T15:36:43+09:00"
+  },
+  {
+    "id": "rss-56a4fdb39790659a9c905e21dd108080507612f8384494fd998b2fffb9fdfb78",
+    "game": null,
+    "type": "発売",
+    "headline": "スマホを振って遊ぶパーティゲーム「SHAKE ME ALICE!」，Steamで本日発売。「不思議の国のアリス」の世界で，かけっこや激流下りに挑む",
+    "summary": "あそびばくろうさぎは本日，PCゲーム「SHAKEMEALICE!」をSteamで発売した。本作は，スマホを振ったり傾けたりして操作する1〜4人用のパーティゲームだ。スマホはブラウザからゲームに接続するだけでコントローラになり，専用のアプリ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/067/G106750/20261216019/",
+    "published": "2026-12-16T14:58:00+09:00"
+  },
+  {
+    "id": "rss-f294cdea1734a214fc5bc6674f2607ec90f2abb54af03652f537e24c691bd06d",
+    "game": null,
+    "type": "発売",
+    "headline": "ハンマーやドリルで壁を破壊し，謎の空間からの脱出を目指す「壁を壊すゲーム」，体験版をSteamで配信開始",
+    "summary": "PoldenPublishingは本日，EVLLGamesが開発する「壁を壊すゲーム」の体験版をSteamで配信開始した。扉のない部屋に閉じ込められたプレイヤーが，壁の破壊と道具の強化を繰り返しながら，謎の空間からの脱出を目指すインクリメ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/067/G106752/20261216021/",
+    "published": "2026-12-16T14:53:29+09:00"
+  },
+  {
+    "id": "rss-1a544b25e35cbdd4acba291df728f0b5a990b2ddb405b6c4a6998bf5f87eb016",
+    "game": null,
+    "type": "その他",
+    "headline": "「Garry's Mod」後継作のサンドボックスゲーム「s&box」が無料化。Steamワークショップ対応でより遊びやすく",
+    "summary": "FacepunchStudiosは本日（2026年12月16日），Steamで配信中の「s&box」を無料化した。本作は，「Garry'sMod」を生んだGarryNewman氏が手掛けるサンドボックスゲームだ。無料化に合わせて大型アップ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/062/G106239/20261216020/",
+    "published": "2026-12-16T14:45:53+09:00"
+  },
+  {
+    "id": "rss-81642a8786f0a6cc7d3a221b2a60a0530268fa654e8ee62738f69c8af41bb706",
+    "game": null,
+    "type": "発売",
+    "headline": "ANYCOLORの新プロジェクト「SHICS」に所属する4人組バーチャルボーイズグループ「SKI:PHIX（スキフィックス）」がデビュー",
+    "summary": "ANYCOLORの新プロジェクト「SHICS」より，4人組バーチャルボーイズグループ「SKI:PHIX（スキフィックス）」が2026年12月15日にデビューした。1stシングル「EverlightChaser」は2027年4月21日に発売…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/067/G106744/20261216014/",
+    "published": "2026-12-16T14:33:47+09:00"
+  },
+  {
+    "id": "rss-e3074db087d03e0f65689e06c907d77801137661eb95f0ac46618c1da14c8408",
+    "game": null,
+    "type": "その他",
+    "headline": "ものまねタレントのコロッケさんが初ゲーム実況。「カプコンTV!!特別編」で「バイオハザード RE:2」などに挑む",
+    "summary": "カプコンは，同社の公式番組「カプコンTV!!特別編」を本日（2026年12月16日）20:00にプレミア公開する。番組では，ものまねタレントのコロッケさんが初めてのゲーム実況に挑む。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/040/G104094/20261216017/",
+    "published": "2026-12-16T14:28:16+09:00"
+  },
+  {
+    "id": "rss-a1052a9215f6bb63420837076cd9a4fffce862887c63e9ae5cefd93bf25bcff5",
+    "game": null,
+    "type": "セール",
+    "headline": "麦わらの一味と海上レストランを経営する「ONE PIECE 海のごちそうレストラン」，PC / Switch2 / Switch版が初セールで20％オフ",
+    "summary": "バンダイナムコエンターテインメントは，経営シミュレーションゲーム「ONEPIECE海のごちそうレストラン」のPC/Switch2/Switch向けダウンロード版の初セールを開始した。麦わらの一味とともに海上レストランを経営する本作を，20…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/015/G101562/20261216018/",
+    "published": "2026-12-16T14:26:10+09:00"
+  },
+  {
+    "id": "rss-40c947cfc7d1b6557ed6d58df5158e5316860fbc2bb2034513a9da785f038df6",
+    "game": null,
+    "type": "発売",
+    "headline": "敵にも味方にもなり得る3人の主要キャラクター。ケン・レヴィン氏の新作FPS「Judas」の最新トレイラーを開発者が解説",
+    "summary": "GhostStoryGamesは，2027年発売予定の新作FPS「Judas」の開発ログ第3弾を公開した。最新トレイラーをもとに，プレイヤーの行動によって3人の主要キャラクターが敵にも味方にもなり，戦闘や物語を左右する「VillainyS…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/673/G067381/20261216015/",
+    "published": "2026-12-16T13:33:10+09:00"
+  },
+  {
+    "id": "rss-687441e323f8c52fba59deff2d2973eaea5b0614a4703c535da05f51a6e45ca8",
+    "game": null,
+    "type": "その他",
+    "headline": "「ペルソナ4 リバイバル」，稲羽市で出会う4人と1匹のキャラクターを紹介。主人公たちが衣装を替えて戦う映像の第1弾も公開",
+    "summary": "アトラスは本日，「ペルソナ4リバイバル」（PC/PS5/XBOXSeriesX|S/Switch2）の第7弾となる新情報を公開した。今回は，稲羽市で主人公が出会う4人と1匹のキャラクターに加え，「クエスト」と「コスチューム」が紹介されてい…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/918/G091829/20261216013/",
+    "published": "2026-12-16T13:26:51+09:00"
+  },
+  {
+    "id": "rss-badd7e927ddd0c09d2e7605f7d20ce44a253f4de25d0a72c1dd281d2fd12e371",
+    "game": null,
+    "type": "その他",
+    "headline": "モンスター料理を振る舞うアクションRPG「Monster Cuisine：狩って、捌いて、いただきます。」，第2回プレイテストを実施",
+    "summary": "TeamMachiavelliは，日本語対応のPCゲーム「MonsterCuisine：狩って、捌いて、いただきます。」の第2回プレイテストを本日から実施する。本作は，伝説のモンスターを狩り，手に入れた素材で料理して，ファンタジー酒場で客…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/040/G104048/20261216011/",
+    "published": "2026-12-16T13:20:01+09:00"
+  },
+  {
+    "id": "rss-11a78dcc5b7f496e5544ee3eeca54802a8445bf9ba3ac773511e27e3a788820e",
+    "game": null,
+    "type": "その他",
+    "headline": "スネージナヤはテイワットで最後に公開される国だけど“今後，旅人はより広大な世界を冒険”する？ 「原神」開発チームから気になる回答をもらった［インタビュー］",
+    "summary": "本日，HoYoverseがサービス中のオープンワールドRPG「原神」でVer.7.3「彼女が愛する世界」が実装された。これまでさまざまな国を巡ってきた旅人の冒険も，最後の地スネージナヤで，その物語のクライマックスを迎える。この節目に合わせ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/486/G048621/20261215033/",
+    "published": "2026-12-16T13:00:00+09:00"
+  },
+  {
+    "id": "rss-96df1344aae0f02ff026fa07367e3c73b461e2e6f58930ad6f4073dc5706ec07",
+    "game": null,
+    "type": "その他",
+    "headline": "原点を受け継ぎつつ新たな進化を遂げたMMORPG「World of Warcraft: Forever」のフリートライアルが公開。レベル10まで無料でプレイ可能に",
+    "summary": "BlizzardEntertainmentは，MMORPG「WorldofWarcraft:Forever」のフリートライアルを提供している。2004年のオリジナル版をベースに新たな冒険を描く本作を，サブスクリプションに加入することなく，…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/042/G104263/20261216012/",
+    "published": "2026-12-16T12:54:36+09:00"
+  },
+  {
+    "id": "rss-525ea5c5b8d4a0bba68e66346bfc88c49136849ca1d7dd66aa9d76babc27c66f",
+    "game": null,
+    "type": "発売",
+    "headline": "カプコンの完全新規IP「プラグマタ」，全世界販売本数が300万本を突破。発売から約8か月での達成となる",
+    "summary": "カプコンは本日，完全新規IP「プラグマタ」の全世界販売本数が300万本を突破したと発表した。本作は，射撃とハッキングパズルを融合させたSFアクションアドベンチャーゲームだ。発売から約8か月での達成となる。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/512/G051239/20261216010/",
+    "published": "2026-12-16T12:41:46+09:00"
+  },
+  {
+    "id": "rss-24b745b1ddc4dc90a0aae6e83d14cb27bba721ba92d2ea5092ae03104a08fe92",
+    "game": null,
+    "type": "発売",
+    "headline": "恋人と別れてしまう現実をより良い方向へと改変する。マルチエンディング形式の恋愛ADV「ユメザメの仮説」，12月18日23：00に発売",
+    "summary": "サークル「さめさめサメーション」は本日，PC用ソフト「ユメザメの仮説」を12月18日23：00に発売すると発表した。本作は，あなたの力で過去を変えるマルチエンディング形式の恋愛アドベンチャーゲームだ。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/833/G083396/20261216004/",
+    "published": "2026-12-16T12:25:29+09:00"
+  },
+  {
+    "id": "rss-e43d6ce987857babd03dbcbf4a25b261a364888cce65d8567d9f2a3ef3d628f9",
+    "game": null,
+    "type": "その他",
+    "headline": "「THE KING OF FIGHTERS 2003」などNEOGEOの名作8本を収録。EVERCADE用カートリッジ「NEOGEO Arcade 5」が予約受付を開始",
+    "summary": "BlazeEntertainmentは，EVERCADE用カートリッジ「NEOGEOArcade5」の予約受付を開始した。「THEKINGOFFIGHTERS2003」や「メタルスラッグX」などNEOGEOのアーケードゲーム8本を収録した…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/999/G999903/20261216008/",
+    "published": "2026-12-16T12:10:09+09:00"
+  },
+  {
+    "id": "rss-a58abb6cae42fbc9ac36ed81f43ed6be372a4c760d9d4b8c2b19390b0245bd4c",
+    "game": null,
+    "type": "その他",
+    "headline": "ゲームフリーク新作「雨のちハレ女」先行体験。天気を見て，街を巡って，戦って，洗濯して――1週間で感じた，日常の延長で楽しめる親しみやすさ",
+    "summary": "ゲームフリークが2026年12月17日に配信を開始する「雨のちハレ女」は，天気と洗濯がテーマのスマートフォン向けゲームだ。天気予報を見るくらいの感覚で1週間ほど遊んでみたら，気がつけば日々の楽しみに。気軽に遊び始められて，遊ぶほどに面白く…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/042/G104241/20261208001/",
+    "published": "2026-12-16T12:00:00+09:00"
+  },
+  {
+    "id": "rss-9e9ec2342cef69b48e0560648771fbafc783ae9568a861c148f833b06457ff2a",
+    "game": null,
+    "type": "発売",
+    "headline": "水彩画のような世界を2人で駆け巡り，迷子のネコを救出する協力型パルクールアクション「Whisk」，2027年2月18日に発売決定",
+    "summary": "松竹ゲームズは本日，DoubleDuskが開発する2人協力型のパルクールアクションゲーム「Whisk」を2027年2月18日に発売すると発表した。日本語音声の収録も決定している。PCと家庭用ゲーム機での同日発売だ。全対応機種でクロスプレイ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/058/G105872/20261215041/",
+    "published": "2026-12-16T12:00:00+09:00"
+  },
+  {
+    "id": "rss-bb1d6bb54d7360392e147c8d596305e7859311cde6dcd7326f1379469a648956",
+    "game": null,
+    "type": "その他",
+    "headline": "ゲームボーイアドバンスでレイトレーシングに挑戦。3Dグラフィックスを作る「小さな遊び場」，「Frullino3D」がクラウドファンディング中",
+    "summary": "ゲームボーイアドバンス用の3Dグラフィックス制作ツール「Frullino3D」が，Kickstarterでクラウドファンディング中だ。3D空間にさまざまな物体を配置し，光源や表面の質感を設定して，レイトレーシングによる描画を楽しめる。支援…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/999/G999903/20261216007/",
+    "published": "2026-12-16T11:33:01+09:00"
+  },
+  {
+    "id": "rss-94a48f37e5dfbebe173e47266929aa48836e7c414b474b90d4ead2ef0f61cea5",
+    "game": null,
+    "type": "発売",
+    "headline": "砂の城を作るサンドボックスゲーム「Sandcastle」，Steamで本日発売。堀の角度や壁の厚みを工夫して，打ち寄せる波から城を守ろう",
+    "summary": "FutureFriendsGamesは本日，BubblebirdStudioが開発したPCゲーム「Sandcastle」をSteamで発売した。本作は，南国のビーチで砂の城を作るサンドボックスゲームだ。制限時間やスコアはなく，プレイヤーは…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/028/G102896/20261216006/",
+    "published": "2026-12-16T11:22:29+09:00"
+  },
+  {
+    "id": "rss-a33b48bdbd888bc8b0d5f23389f60dd298d0f87a69c68028050ae9120bc8d067",
+    "game": null,
+    "type": "その他",
+    "headline": "パズルで調達した素材からカクテルを作る，GBカラー用新作「Cocktail Match」がクラウドファンディング中。戦略性の高い3マッチパズル",
+    "summary": "ゲームボーイカラー用新作「CocktailMatch」のクラウドファンディングがKickstarterで行われている。パズルで素材を集め，カクテルを作る作品だが，レシピの要求数を超えるとゲームオーバーになる。連鎖を起こせばいいとは限らない…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/999/G999903/20261216005/",
+    "published": "2026-12-16T11:03:52+09:00"
+  },
+  {
+    "id": "rss-4addeed31f45284216c65de38ea8a395d86ffa52b1406e1e0030e82b025517fb",
+    "game": null,
+    "type": "発売",
+    "headline": "重量約1.58kgでGeForce RTX 50搭載の薄型軽量ゲーミングノートPC「G TUNE W5」がマウスコンピューターから",
+    "summary": "2026年12月16日，マウスコンピューターは，公称本体重量約1.58kgと軽量なゲーミングノートPC「GTUNEW5」シリーズを発売した。ゲーミングノートPCでは最軽量クラスの製品でありながら，GPUにGeForceRTX5070または…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/026/G002654/20261215039/",
+    "published": "2026-12-16T11:00:00+09:00"
+  },
+  {
+    "id": "rss-a1d19fb64ab88838b2fa1277612f95dbd76951a391d4dcfb364e27f3652ba8c6",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "ゲームは作れる。では，どう届けるか。ベテラン開発者とパブリッシャが“AI時代のゲーム開発”を考えた「インディーゲームの出口戦略会議」",
+    "summary": "AIで開発は速くなっても，開発期間は短くならない？ 塩川洋介氏，西健一氏，水谷俊次氏，森川幸人氏が，それぞれの経験を持ち寄り，これからのゲームの作り方や売り方を語り合ったトークイベント「インディーゲームの出口戦略会議」をレポートしよう。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/024/G102448/20261204006/",
+    "published": "2026-12-16T10:00:00+09:00"
+  },
+  {
+    "id": "rss-9736354e07c3f1113f9a19363cbc83e782a7c658317b8d6e384e741b1400d75a",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "「黒い砂漠」の最新ロードマップが“2026カルフェオン宴会”で公開。覚醒エージェントや新装備，ドラゴン調教などが発表されたイベントをレポート",
+    "summary": "PearlAbyssは12月12日，韓国・水原にてMMORPG「黒い砂漠」のコンテンツ発表会「2026カルフェオン宴会」を開催した。新覚醒クラス「覚醒エージェント」や新装備「聖遺物」，新規搭乗物「ペリカ」，そして「ドラゴン調教」まで，イベ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/183/G018339/20261215045/",
+    "published": "2026-12-16T09:00:00+09:00"
+  },
+  {
+    "id": "rss-c0d781e8fd2aadc74c4ed09aba35f654ae21c36aca35176f849dac42145393e7",
+    "game": null,
+    "type": "アップデート",
+    "headline": "「リネージュ」大規模アップデート“THE LASTAVARD”の構想や，新クラス“Moonshadow”の日本実装時期などを韓国開発陣に聞いた［インタビュー］",
+    "summary": "PC向けMMORPG「リネージュ」の韓国開発担当者に合同インタビューを実施した。30周年に向けた大規模アップデート「THELASTAVARD」の構想をはじめ，新クラス「Moonshadow」の日本実装時期や1人用ダンジョン「征服者の尖塔」…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/001/G000189/20261208060/",
     "published": "2026-12-16T08:00:00+09:00"
   },
   {
-    "id": 2,
-    "game": 2,
-    "type": "大会",
-    "headline": "週末の交流大会、参加受付中",
-    "summary": "初心者向けの部門も用意されています。\n試合形式は先に2勝した選手の勝ちです。",
-    "source": "カプコン（サンプル）",
-    "url": "https://www.streetfighter.com/6/ja-jp/",
-    "published": "2026-12-15T08:00:00+09:00"
-  },
-  {
-    "id": 3,
-    "game": 3,
+    "id": "rss-ebea65b296f8397a114e6039bde72577b77eb198c043d2668f0c9e74735cf88d",
+    "game": null,
     "type": "その他",
-    "headline": "新しい星霊の紹介映像を公開",
-    "summary": "草原で暮らす小さな星霊が登場。\n冒険を助ける能力も紹介されています。",
-    "source": "Manjuu（サンプル）",
-    "url": "https://azurpromilia.com/",
-    "published": "2026-12-14T08:00:00+09:00"
+    "headline": "女の子との距離がガチで近い。甘酸っぱいデート要素満載で，ドキッと悶える。3Dバイク美少女RPG「チェイシング・カレイドライダー」［プレイレポ］",
+    "summary": "新作RPG「チェイシング・カレイドライダー」の期間限定テスト「ドキドキテスト」が2026年12月17日に始まる。最新ビルドを一足早くプレイし，距離の近いデートやASMR，バイクで駆けるカードバトルの手触りをレポートしよう。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/014/G101490/20261215037/",
+    "published": "2026-12-16T07:30:00+09:00"
   },
   {
-    "id": 4,
-    "game": 4,
+    "id": "rss-fb6fca0a6c96b84b5339ff46f11d81866e748d4ec78eccf5e883bd4c3fa78821",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "「うた☆プリ」シャニライがSwitchに。76曲を収録，推しのURは選んで交換，2019年までのイベントストーリーもチケットで好きな話から［プレイレポ］",
+    "summary": "2023年にサービスを終了した「シャニライ」がSwitchで帰ってくる。12月17日発売の「うたの☆プリンスさまっ♪ShiningLiveforNintendoSwitch」では，推しのURを撮影に頼らず選んで交換できる。その遊び心地をプ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/749/G074957/20261130023/",
+    "published": "2026-12-16T07:00:00+09:00"
+  },
+  {
+    "id": "rss-c728e6a1304a0584236b53c1f6f35ccf4a3337d075929789bebd89297134e15e",
+    "game": null,
+    "type": "その他",
+    "headline": "「Halo: Campaign Evolved」，最大4人プレイの協力型PvE「Firefight」を本日実装。仲間と残機を共有し，全15ウェーブを生き延びろ",
+    "summary": "HaloStudiosは本日（2026年12月16日），FPS「Halo:CampaignEvolved」に，最大4人で遊べる協力型PvEモード「Firefight」を実装した。仲間と残機を共有して敵の波状攻撃をしのぐ「Firefight…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/956/G095668/20261216002/",
+    "published": "2026-12-16T03:27:47+09:00"
+  },
+  {
+    "id": "rss-6e4a832888b3909f71ab7a60dd3ed5f9ad132a44f045ed76428a8e5476d5677c",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "「Vampire Survivors」，5周年を前にSteamワークショップに対応。「VA-11 Hall-A」のジルや「エルシャダイ」のイーノックたちが参戦！",
+    "summary": "poncleは2026年12月15日，ローグライトアクション「VampireSurvivors」のアーリーアクセス開始5周年を記念して，Steamでコラボイベントをスタートした。本作がSteamワークショップに対応し，「エルシャダイ」のイ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/618/G061824/20261216001/",
+    "published": "2026-12-16T01:22:12+09:00"
+  },
+  {
+    "id": "rss-6861be4793c97c96acb206bd2ddf9a3e907b2d91ebd5205d8b14d47bd1f7cf96",
+    "game": null,
     "type": "発売",
-    "headline": "ダウンロード版の発売が決定",
-    "summary": "星をつないで旅する冒険RPG。\n初回特典は夜空を描いた地図です。",
-    "source": "月灯舎（サンプル）",
-    "url": "https://example.com/4",
-    "published": "2026-12-13T08:00:00+09:00"
+    "headline": "「メトロイド ラヴェナス Direct 2027.1.7」，2027年1月7日23：00に配信予定。約15分にわたって2Dメトロイド最新作の情報をお届け",
+    "summary": "任天堂は本日，情報番組「メトロイドラヴェナスDirect2027.1.7」を2027年1月7日23：00に配信すると発表した。番組では，1月28日発売予定の「メトロイドラヴェナス」について約15分にわたって紹介する。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/041/G104106/20261215046/",
+    "published": "2026-12-15T23:17:03+09:00"
   },
   {
-    "id": 5,
-    "game": 5,
-    "type": "アップデート",
-    "headline": "新コース「湾岸線」を追加",
-    "summary": "体験版で夜の海岸を走れます。\nタイムアタックにも対応しました。",
-    "source": "Orbit（サンプル）",
-    "url": "https://example.com/5",
-    "published": "2026-12-12T08:00:00+09:00"
+    "id": "rss-7cf5974b506924f6647188e1caf7838ed15d2c1d8d0db092e85088c7200b316c",
+    "game": null,
+    "type": "発売",
+    "headline": "「Path of Exile 2」の同時接続プレイヤーが95万8000人に到達。正式リリースから数日で同接100万人に迫る勢いへ",
+    "summary": "GrindingGearGamesは2026年12月14日，アクションRPG「PathofExile2」の同時接続プレイヤー数が95万8000人に達したと発表した。本作は，2013年にリリースされた「PathofExile」の続編だ。20…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/486/G048642/20261215044/",
+    "published": "2026-12-15T21:14:04+09:00"
   },
   {
-    "id": 6,
-    "game": 6,
-    "type": "セール",
-    "headline": "予約限定の割引を実施",
-    "summary": "予約期間中は通常価格から10％引き。\n特典の便箋も付属します。",
-    "source": "月灯舎（サンプル）",
-    "url": "https://example.com/6",
-    "published": "2026-12-11T08:00:00+09:00"
+    "id": "rss-681a9a5082590da0e9d9e6306859f3e96c9193f5d07fa069f3711cded5b1b751",
+    "game": null,
+    "type": "発売",
+    "headline": "ティアー表を作るパーティゲーム「みんなでダンダンティアー！」，Steam版を本日発売。主催者が購入すれば，ほかに最大111人が無料で参加できる",
+    "summary": "Qdanは本日，「みんなでダンダンティアー！」のSteam版を発売した。本作は，お題に沿って言葉や画像をS，A，Bなどのランクに分け，みんなで1枚のティアー表を作るパーティゲームだ。メインモードでは，仲間の答えを手がかりに，その人の画面に…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/067/G106734/20261215040/",
+    "published": "2026-12-15T20:38:30+09:00"
   },
   {
-    "id": 7,
-    "game": 7,
+    "id": "rss-bc24c0f5a16de0af586ee47681cd99fe234768c1cac74352de90411db592f2e9",
+    "game": null,
     "type": "その他",
-    "headline": "制作日誌の第1回を公開",
-    "summary": "開発チームが舞台設定を紹介。\n空中都市の設計図も掲載しています。",
-    "source": "Orbit（サンプル）",
-    "url": "https://example.com/7",
-    "published": "2026-12-10T08:00:00+09:00"
+    "headline": "「圧倒的に好評」の砲撃支援シミュレーション「IRON NEST」，北アフリカを舞台にした新たな拡張コンテンツを発表。2027年3月に配信予定",
+    "summary": "インディー開発者のNickTalmers氏とDominikLatos氏は本日，砲撃支援シミュレーション「IRONNEST:HeavyTurretSimulator」の拡張コンテンツ「NorthAfricanCampaign」を発表した。2…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/017/G101791/20261215038/",
+    "published": "2026-12-15T20:04:01+09:00"
+  },
+  {
+    "id": "rss-fbc2b1acf5ca37715677a6b6597aac00c0bda4328fe8ea3bd17c2b36a77037fa",
+    "game": null,
+    "type": "アップデート",
+    "headline": "公式情報番組「日本一ソフトウェア UNTITLED//Lite」，12月17日20：00から配信。発表済み作品の続報や，アプデ＆DLC情報などが紹介される",
+    "summary": "日本一ソフトウェアは本日（2026年12月15日），情報番組「日本一ソフトウェアUNTITLED//Lite」を，公式YouTubeチャンネル「日本一チャンネル」で12月17日20：00から配信すると発表した。発表済みタイトルの続報が中心…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/999/G999905/20261212010/",
+    "published": "2026-12-15T20:00:00+09:00"
+  },
+  {
+    "id": "rss-a16c127cab7ddef8af2c606cbc97b5c92cf15bef90f516e4a599476fcb11603e",
+    "game": null,
+    "type": "その他",
+    "headline": "鬼殺隊と鬼に分かれて戦う「鬼滅の刃 血風剣戟モバイル」，2027年春に配信。ゲームの概要や事前登録など最新情報も公開に",
+    "summary": "アニプレックスは2026年12月15日，アニメ「鬼滅の刃」として初のスマホ向けゲームアプリ「鬼滅の刃血風剣戟モバイル」を来春配信すると発表した。今回の情報解禁に伴い，ゲームの概要や「クローズドネットワークテスト」の開催，事前登録なども明ら…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/067/G106732/20261215034/",
+    "published": "2026-12-15T19:45:00+09:00"
+  },
+  {
+    "id": "rss-292250311b14492901f503f7f90276c8fe74cb3801624761d6f01400e06834e9",
+    "game": null,
+    "type": "その他",
+    "headline": "「STRANGER THAN HEAVEN」，城田 優さんらキャスト陣のインタビュー映像第1弾を公開",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/865/G086590/20261215035/",
+    "published": "2026-12-15T19:35:01+09:00"
+  },
+  {
+    "id": "rss-cf02ac6f942f5b7783b57ec64c809adc4a95781ac79541585a51c78f2812a0ce",
+    "game": null,
+    "type": "発売",
+    "headline": "スマホ向けマージパズル「初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge」，本日リリース。星々の「オト」を取り戻す旅へ",
+    "summary": "クリプトン・フューチャー・メディアは本日，スマートフォンアプリ「初音ミクぐらふぃコレクションなぞの音楽すい星Re:Merge」をリリースした。本作は，初音ミクたちが星々を巡るマージパズルだ。プレイヤーは盤面で同じ絵柄のピースを重ね，惑星の…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/026/G102652/20261215028/",
+    "published": "2026-12-15T19:23:41+09:00"
+  },
+  {
+    "id": "rss-1c1ffe7c45717861c050096c5037f1fb0e25dcb55e71a1bce0ed8fb011de9584",
+    "game": null,
+    "type": "その他",
+    "headline": "「Moonlighter 2: The Endless Vault」，ショップ経営情報を公開",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/863/G086399/20261215031/",
+    "published": "2026-12-15T19:16:34+09:00"
+  },
+  {
+    "id": "rss-42048091299ac78c24ff4611817bb4544c6cd974a8bcb3b25111676051349550",
+    "game": null,
+    "type": "発売",
+    "headline": "3COINS，12月19日発売予定の新作ボードゲーム全16種の発売を中止。既存作品との類似性の指摘を受けて",
+    "summary": "パルは本日（2026年12月15日），雑貨ブランド「3COINS」の新作ボードゲームシリーズ全16種の発売中止を発表した。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/991/G999106/20261215029/",
+    "published": "2026-12-15T18:56:05+09:00"
+  },
+  {
+    "id": "rss-a093e2e7b1588beeba0e158443c0cf888fb89493d5bae10a6bf7f70695ba07ec",
+    "game": null,
+    "type": "その他",
+    "headline": "世界が終焉を迎えようとしているなか，地獄が空になるまで罪人を裁き続ける。審判シム「地獄不空」，配信中の体験版が日本語表示に対応",
+    "summary": "Steamで配信中の審判シム「地獄不空」の無料体験版が本日，日本語表示に対応した。本作では，石像に閉じ込められた冥府の裁定者となり，罪人たちを尋問して，その罪に見合った刑を下す。罪人は一度処刑されても，罪を償いきるまで何度でも裁定者の前に…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/061/G106100/20261215025/",
+    "published": "2026-12-15T18:37:56+09:00"
+  },
+  {
+    "id": "rss-85aa04d7bfe53aec02adf7908e41d504cf314512d9628778ba0f8b654e8fb5cb",
+    "game": null,
+    "type": "その他",
+    "headline": "スマホ向けドリフトレースゲーム「ドリフトスピリッツ」，2027年2月15日をもってサービス終了。有償通貨は本日で販売終了",
+    "summary": "バンダイナムコエンターテインメントは本日，スマートフォン向けドリフトレースゲーム「ドリフトスピリッツ」のサービスを2027年2月15日に終了すると発表した。これに伴い，有償アプリ専用通貨「GOLD」の販売は本日をもって終了した。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/238/G023898/20261215027/",
+    "published": "2026-12-15T18:32:20+09:00"
+  },
+  {
+    "id": "rss-4e9a89dd774389090e6fed4db9fe9e9b7c69ebeb997207fa80d33712df7edfc8",
+    "game": null,
+    "type": "その他",
+    "headline": "音楽ゲーム「jubeat U'nit」，本日から全国で順次稼働。120fps出力に対応した新筐体「jubeat LIGHT CUBE MODEL」が登場",
+    "summary": "コナミアーケードゲームスは本日，全国のアミューズメント施設で「jubeatU'nit」の正式稼働を順次開始した。本作は，4×4に並んだ16枚のパネルを曲に合わせてタッチする音楽ゲーム「jubeat」シリーズの最新作だ。新筐体「jubeat…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/054/G105425/20261215026/",
+    "published": "2026-12-15T18:10:26+09:00"
+  },
+  {
+    "id": "rss-12d5b121158714b51ca64e8fcbc3c1e57b4df6fc80b655095f96cd3a3cc5ee9e",
+    "game": null,
+    "type": "その他",
+    "headline": "「Forza Horizon 6」，沖縄を舞台とするDLC“Racers Paradise”を実際のゲームプレイとともに紹介する開発者動画を公開",
+    "summary": "PlaygroundGamesは本日（2026年12月15日），XBOXGameStudiosが販売するレースゲーム「ForzaHorizon6」の最新動画「DevTalk:WelcometoOkinawa-RacersParadiseE…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/948/G094864/20261215023/",
+    "published": "2026-12-15T17:23:24+09:00"
+  },
+  {
+    "id": "rss-cd11b650668680ecb33d35dbef982e39048875cb9af7c071d1023ad242dd5ff2",
+    "game": null,
+    "type": "発売",
+    "headline": "ターン制RPG「桃源暗鬼 Crimson Inferno」，スマホ/PC向けに本日リリース。鬼の血を引く一ノ瀬四季の戦いを3Dで描く",
+    "summary": "Com2uSJapanは本日，新作タイトル「桃源暗鬼CrimsonInferno」（iOS/Android/PC）をリリースした。本作は，TVアニメ「桃源暗鬼」をもとにしたターン制RPGだ。メインストーリーでは，鬼の血を引く主人公「一ノ瀬…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/893/G089379/20261215022/",
+    "published": "2026-12-15T17:03:27+09:00"
+  },
+  {
+    "id": "rss-7351b21badc41043febb99d7ade11eeb5597e5f2975536a093dca7c2d9fcdf99",
+    "game": null,
+    "type": "発売",
+    "headline": "中古車の仕入れから修理，販売までを手掛ける経営シム「Flip City」，日本語版トレイラーを公開。2027年1月29日にSteamで発売予定",
+    "summary": "スペインのDRGamesは，中古車販売店経営シミュレーション「FlipCity」の日本語版トレイラーを公開した。2027年1月29日にSteamで発売予定だ。専用の診断機器を使った車両の状態確認から価格交渉，修理，販売までを自ら行える。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/067/G106731/20261215021/",
+    "published": "2026-12-15T16:38:54+09:00"
+  },
+  {
+    "id": "rss-8c8b489113f3db9444f936cc053efc99df56a3286ef610775d370143eba16f59",
+    "game": null,
+    "type": "発売",
+    "headline": "2025年の世界ゲームコンテンツ市場の規模や成長率，主要国・地域の市場動向をまとめた「CESAゲーム産業レポート2026」が本日発売",
+    "summary": "CESAは本日，国内外のゲーム産業の動向をまとめた「CESAゲーム産業レポート2026」を発売した。2025年の世界ゲームコンテンツ市場の規模や成長率に加え，ブラジルとメキシコのゲーム市場に関する独自調査の結果を174ページにわたって収録…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/991/G999112/20261215020/",
+    "published": "2026-12-15T16:37:45+09:00"
+  },
+  {
+    "id": "rss-a09d75ee3a4ca47ac1bbe8d9d8970d9ad8a8d0d7dbd13222a87fc74351869e27",
+    "game": null,
+    "type": "その他",
+    "headline": "木材の調達から家具の配置までを楽しめるログハウス建築シム「ログハウスビルダーズ」が発表に。最大4人での協力プレイに対応",
+    "summary": "PoldenPublishingは本日，ProjectZimaが手掛けるPC向けログハウス建築シミュレーション「ログハウスビルダーズ」を発表した。最大4人でのオンライン協力プレイに対応しており，プレイヤーはカナダの大自然を舞台に，木の伐採…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/067/G106730/20261215019/",
+    "published": "2026-12-15T15:30:49+09:00"
+  },
+  {
+    "id": "rss-147da3e72e3feafb013032e8e0eb9884c8ea2a1462cc7ede43bde2c184fbf270",
+    "game": null,
+    "type": "アップデート",
+    "headline": "コージーサバイバル「Outbound（アウトバウンド）」，36人のキャラクターを追加する無料アプデを配信",
+    "summary": "セガは本日（2026年12月15日），SquareGladeGamesが開発するコージーサバイバル「Outbound（アウトバウンド）」について，無料アップデート「MeettheLocals」の配信を開始した。ハイカーやキャンパーなど36…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/775/G077553/20261215006/",
+    "published": "2026-12-15T15:08:50+09:00"
+  },
+  {
+    "id": "rss-8546d03164d7fc0fa855b83851c564e129f721f72c4333358077340488011110",
+    "game": null,
+    "type": "発売",
+    "headline": "病原体になって免疫細胞と戦うローグライクSTG「Pathogenic」，スマホ版を発売。敵から奪った細胞小器官を移植して進化する",
+    "summary": "SlugDiscoは12月14日，AberrantLabsが開発した「Pathogenic」のスマホ版（iOS/Android）を発売した。本作は，人体に侵入した病原体を操り，免疫細胞の大群と戦うローグライクシューティングゲームだ。特徴は…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/067/G106728/20261215017/",
+    "published": "2026-12-15T15:03:43+09:00"
+  },
+  {
+    "id": "rss-24a93ce1b9e304cf188c6ce0fe15dd404c121c208323a8921c1a1c110f821bb7",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "「白銀の城」，東京都内でリリース記念イベントを順次開催。秋葉原の100店舗とコラボした謎解きラリーや大型ビジョンでの映像放映も実施",
+    "summary": "Elementaは本日，ミステリーアクションRPG「白銀の城」のリリースを記念した東京都内での広告展開やイベントの詳細を発表した。秋葉原の100店舗とコラボした謎解きラリーのほか，池袋，渋谷，秋葉原でのポップアップイベントなどが順次開催さ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/908/G090896/20261214038/",
+    "published": "2026-12-15T15:00:00+09:00"
+  },
+  {
+    "id": "rss-dfa671d8bf064d3015c0c21d4f4f64a748d250d5f71f044585d24af45486c8f2",
+    "game": null,
+    "type": "その他",
+    "headline": "ゲームの面白さを“一文と短い動画”で伝えるには。2作品続けて100万インプレッションを記録した個人ゲーム開発者の試み",
+    "summary": "個人ゲーム開発者の作っちゃうおじさんが制作した短編3Dホラーゲーム2作品のXでの告知投稿が，いずれも100万を超えるインプレッションを記録した。実はこれらの作品は，開発中の新作の面白さを伝えるための“訓練”として制作されたものだという。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/067/G106727/20261215012/",
+    "published": "2026-12-15T14:55:46+09:00"
+  },
+  {
+    "id": "rss-7193a61171a53d2dec5a3351500a492a804782e9bf74ee25242c5248e7c24670",
+    "game": null,
+    "type": "発売",
+    "headline": "20年以上絶版となっていた「Half-Life」シリーズの開発資料集「Half-Life 2: Raising the Bar」が2027年6月15日に増補改訂版として再販決定",
+    "summary": "Valveは本日（2026年12月15日），「Half-Life」シリーズの誕生秘話を収録した資料集「Half-Life2:RaisingtheBar」の増補改訂版を2027年6月15日に発売すると発表した。本書は，2004年に刊行されそ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/008/G000811/20261215018/",
+    "published": "2026-12-15T14:54:15+09:00"
+  },
+  {
+    "id": "rss-8d7622086f1b1d71d6f7d69ae24dd2f86e5a25581bee3e70a45e58b9128952c0",
+    "game": null,
+    "type": "発売",
+    "headline": "人類はついに猛吹雪をエネルギー源に。都市サバイバル「Frostpunk 2」の最後の大型DLC「サージ」が配信開始",
+    "summary": "11bitstudiosは，都市建設型サバイバルシム「Frostpunk2」の最後の大型DLC「サージ」の配信を開始した。凍り付いた北米大陸を舞台に，発明家ニコラ・テスラが残した技術を活用して送電網を構築し，人類を苦しめてきた猛吹雪さえも…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/589/G058901/20261215016/",
+    "published": "2026-12-15T14:34:35+09:00"
+  },
+  {
+    "id": "rss-9f71e3eaae02771058dce208f739638f248d1925f31278f80b6cd9b3a7098239",
+    "game": null,
+    "type": "その他",
+    "headline": "無料配布中のゲームを取り逃さないように！ Epic Games Store，Steamなどを横断し，対象タイトルを自動で追加するブラウザ拡張機能「Free Game Claimer」",
+    "summary": "spin311氏は，複数のPCゲームストアを横断して無料配布中のタイトルを探し，ライブラリに自動で追加するブラウザ拡張機能「FreeGameClaimer」を公開している。EpicGamesStoreやSteam，GOG.comなどに対応…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/491/G049103/20261215015/",
+    "published": "2026-12-15T14:15:47+09:00"
+  },
+  {
+    "id": "rss-b6727cdb9dfdf0e33998ff96386b1e2ebd40173ede0cb43cb0ce7c5462f4e6b6",
+    "game": null,
+    "type": "発売",
+    "headline": "集中支援×少女育成ゲーム「Fenestra: my focus, her future」，2027年1月7日に発売",
+    "summary": "STAYRESIDENTは本日（2026年12月15日），PCゲーム「Fenestra:myfocus,herfuture」を2027年1月7日に発売すると発表した。本作は，PCに住み着いた少女フェネストラと一緒に作業する「集中支援×プリ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/038/G103847/20261215009/",
+    "published": "2026-12-15T14:11:27+09:00"
+  },
+  {
+    "id": "rss-78eeba968493a4736df2a1a335fd783ddc05e7200f502be9c92d85fa8679de14",
+    "game": null,
+    "type": "発売",
+    "headline": "第四境界の謎解きゲーム「Ds試験Archive」，PC/スマホ向けに本日発売。平均正解率9.9％だった「採用試験」の問題に，最大4人で挑める",
+    "summary": "第四境界は本日，PC/スマートフォン向けブラウザゲーム「Ds試験Archive」を発売した。本作は，第四境界の採用試験と銘打って2024年にインターネット上で実施された謎解きゲーム「Ds試験」の問題に挑む作品だ。試験には3万人以上が参加し…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/067/G106726/20261215011/",
+    "published": "2026-12-15T13:49:10+09:00"
+  },
+  {
+    "id": "rss-16238a83a85d5b4dd48f5cc7c34f7e5b106c430052cf47487b8c83315e485149",
+    "game": null,
+    "type": "その他",
+    "headline": "iPhone，iPad，Macで広がるゲーム体験。日中韓の12タイトルが集結した「Apple Gaming Showcase」レポート",
+    "summary": "Appleは2026年12月10日，メディア向けのゲームショーケース「AppleGamingShowcase」を開催した。日本，中国，韓国から12タイトルのゲームやアプリが集結。iPhoneDuoならではの遊び方やMacへの対応など，Ap…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/999/G999904/20261215005/",
+    "published": "2026-12-15T13:30:00+09:00"
+  },
+  {
+    "id": "rss-c5f00e0993ae7850239d52f28ca0e79034177423d0031245613272750770ac55",
+    "game": null,
+    "type": "アップデート",
+    "headline": "すべての塔ボスが冒険の仲間に！ 「パルワールド」，バージョン1.1アップデート“Side by Side”が本日配信開始",
+    "summary": "ポケットペアは本日（2026年12月15日），モンスター育成オープンワールドサバイバルクラフトゲーム「Palworld/パルワールド」のバージョン1.1アップデート「パルワールド：SidebySide」を配信した。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/574/G057444/20261215008/",
+    "published": "2026-12-15T13:22:47+09:00"
   }
 ]
