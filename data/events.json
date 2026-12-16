@@ -108,42 +108,6 @@
     "official": "https://www.d3p.co.jp/edf_switch2/edf6/"
   },
   {
-    "id": 528997,
-    "game": 528997,
-    "name": "Haul Yeah! 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/haul-yeah"
-  },
-  {
-    "id": 303961,
-    "game": 303961,
-    "name": "Dancin' Divas 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dancin-divas"
-  },
-  {
-    "id": 530634,
-    "game": 530634,
-    "name": "Gloosh! 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/gloosh"
-  },
-  {
-    "id": 531377,
-    "game": 531377,
-    "name": "Roll in Paradise 発売",
-    "type": "発売",
-    "start": "2026-12-16T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/roll-in-paradise"
-  },
-  {
     "id": 516842,
     "game": 516842,
     "name": "PBA Pro Bowling 2027 発売",
@@ -315,6 +279,24 @@
     "official": "https://www.igdb.com/games/the-preservation-district"
   },
   {
+    "id": 373641,
+    "game": 373641,
+    "name": "机动战队VS 発売",
+    "type": "発売",
+    "start": "2026-12-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/iron-saga-vs"
+  },
+  {
+    "id": 243122,
+    "game": 243122,
+    "name": "Race Condition 発売",
+    "type": "発売",
+    "start": "2026-12-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/race-condition"
+  },
+  {
     "id": 531912,
     "game": 531912,
     "name": "Trinket! 発売",
@@ -367,6 +349,15 @@
     "start": "2026-12-23T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/merge-match-march"
+  },
+  {
+    "id": 485698,
+    "game": 485698,
+    "name": "Warhounds 発売",
+    "type": "発売",
+    "start": "2026-12-23T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/warhounds"
   },
   {
     "id": 469059,
@@ -432,6 +423,15 @@
     "official": "https://www.igdb.com/games/heavy-duty--1"
   },
   {
+    "id": 183520,
+    "game": 183520,
+    "name": "Captain Nemo 発売",
+    "type": "発売",
+    "start": "2026-12-28T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/captain-nemo"
+  },
+  {
     "id": 412187,
     "game": 412187,
     "name": "Ghost Keeper 発売",
@@ -457,51 +457,6 @@
     "start": "2026-12-30T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/nonplatonic-forms"
-  },
-  {
-    "id": 425599,
-    "game": 425599,
-    "name": "Stranger Than Heaven 発売",
-    "type": "発売",
-    "start": "2027-01-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/stranger-than-heaven"
-  },
-  {
-    "id": 505261,
-    "game": 505261,
-    "name": "Stranger Than Heaven: Collector's Edition 発売",
-    "type": "発売",
-    "start": "2027-01-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/stranger-than-heaven-collectors-edition"
-  },
-  {
-    "id": 481208,
-    "game": 481208,
-    "name": "TankRat 発売",
-    "type": "発売",
-    "start": "2027-01-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/tankrat"
-  },
-  {
-    "id": 362712,
-    "game": 362712,
-    "name": "代号：无限大 発売",
-    "type": "発売",
-    "start": "2027-01-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/ananta"
-  },
-  {
-    "id": 517191,
-    "game": 517191,
-    "name": "Fit Boxing: Touken Ranbu - Shutsujin! Exercise Honmaru 発売",
-    "type": "発売",
-    "start": "2027-01-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fit-boxing-touken-ranbu-shutsujin-exercise-honmaru"
   },
   {
     "id": 242941,
@@ -673,6 +628,15 @@
     "start": "2027-01-20T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/cat-secretary"
+  },
+  {
+    "id": 509112,
+    "game": 509112,
+    "name": "Penguin Lifter 発売",
+    "type": "発売",
+    "start": "2027-01-20T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/penguin-lifter"
   },
   {
     "id": 511821,
@@ -1026,15 +990,6 @@
     "official": "https://www.igdb.com/games/metroid-ravenous"
   },
   {
-    "id": 517312,
-    "game": 517312,
-    "name": "Aria Blue I: Natsuoto 発売",
-    "type": "発売",
-    "start": "2027-01-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/aria-blue-i-natsuoto"
-  },
-  {
     "id": 518230,
     "game": 518230,
     "name": "Metroid Ravenous: Special Edition 発売",
@@ -1051,24 +1006,6 @@
     "start": "2027-01-28T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/fate-slash-extra-record-animate-limited-set"
-  },
-  {
-    "id": 519921,
-    "game": 519921,
-    "name": "Aria Blue I: Natsuoto - Famitsu DX Pack 発売",
-    "type": "発売",
-    "start": "2027-01-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/aria-blue-i-natsuoto-famitsu-dx-pack"
-  },
-  {
-    "id": 519922,
-    "game": 519922,
-    "name": "Aria Blue I: Natsuoto - WonderGOO Original Limited Set 発売",
-    "type": "発売",
-    "start": "2027-01-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/aria-blue-i-natsuoto-wondergoo-original-limited-set"
   },
   {
     "id": 167195,
@@ -1159,6 +1096,24 @@
     "start": "2027-01-28T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/the-9th-dragon"
+  },
+  {
+    "id": 515444,
+    "game": 515444,
+    "name": "Diss Diss Discussion 発売",
+    "type": "発売",
+    "start": "2027-01-28T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/diss-diss-discussion"
+  },
+  {
+    "id": 514459,
+    "game": 514459,
+    "name": "Ever After Again: A Stories Adventure 発売",
+    "type": "発売",
+    "start": "2027-01-28T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/ever-after-again-a-stories-adventure"
   },
   {
     "id": 479242,
@@ -1296,13 +1251,40 @@
     "official": "https://www.igdb.com/games/sopa-tale-of-the-stolen-potato"
   },
   {
-    "id": 484353,
-    "game": 484353,
-    "name": "Wake Up 発売",
+    "id": 227894,
+    "game": 227894,
+    "name": "Wild Life 発売",
     "type": "発売",
-    "start": "2027-02-14T00:00:00+09:00",
+    "start": "2027-02-08T00:00:00+09:00",
     "end": null,
-    "official": "https://www.igdb.com/games/wake-up--5"
+    "official": "https://www.igdb.com/games/wild-life"
+  },
+  {
+    "id": 391446,
+    "game": 391446,
+    "name": "Outward 2 発売",
+    "type": "発売",
+    "start": "2027-02-08T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/outward-2"
+  },
+  {
+    "id": 505146,
+    "game": 505146,
+    "name": "Wardens of Avalon 発売",
+    "type": "発売",
+    "start": "2027-02-09T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/wardens-of-avalon"
+  },
+  {
+    "id": 511819,
+    "game": 511819,
+    "name": "Rideshare \"Stimulator\" 発売",
+    "type": "発売",
+    "start": "2027-02-09T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/rideshare-stimulator"
   },
   {
     "id": 362865,
@@ -1629,6 +1611,33 @@
     "official": "https://www.igdb.com/games/d-dot-c-5-da-capo-5-future-link-complete-limited-edition"
   },
   {
+    "id": 517312,
+    "game": 517312,
+    "name": "Aria Blue I: Natsuoto 発売",
+    "type": "発売",
+    "start": "2027-02-25T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/aria-blue-i-natsuoto"
+  },
+  {
+    "id": 519921,
+    "game": 519921,
+    "name": "Aria Blue I: Natsuoto - Famitsu DX Pack 発売",
+    "type": "発売",
+    "start": "2027-02-25T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/aria-blue-i-natsuoto-famitsu-dx-pack"
+  },
+  {
+    "id": 519922,
+    "game": 519922,
+    "name": "Aria Blue I: Natsuoto - WonderGOO Original Limited Set 発売",
+    "type": "発売",
+    "start": "2027-02-25T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/aria-blue-i-natsuoto-wondergoo-original-limited-set"
+  },
+  {
     "id": 243071,
     "game": 243071,
     "name": "アイプラ 発売",
@@ -1863,6 +1872,15 @@
     "official": "https://www.igdb.com/games/ghost-haunting--1"
   },
   {
+    "id": 330366,
+    "game": 330366,
+    "name": "勇闯死人谷：暗黑之日 発売",
+    "type": "発売",
+    "start": "2027-03-10T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/into-the-dead-our-darkest-days"
+  },
+  {
     "id": 461840,
     "game": 461840,
     "name": "Road Kings 発売",
@@ -1987,15 +2005,6 @@
     "start": "2027-03-18T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/the-duskbloods"
-  },
-  {
-    "id": 494666,
-    "game": 494666,
-    "name": "ReVamp 発売",
-    "type": "発売",
-    "start": "2027-03-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/revamp"
   },
   {
     "id": 487070,
