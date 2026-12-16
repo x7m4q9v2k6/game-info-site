@@ -49,24 +49,34 @@ async function fetchDates(today) {
     new URLSearchParams({ client_id, client_secret, grant_type: 'client_credentials' }))
   if (!token?.access_token) throw Error('Twitch認証に失敗しました')
   const start = Date.parse(today) / 1000
-  return post('https://api.igdb.com/v4/release_dates', `
-    fields date, region, platform.name, game.id, game.name, game.url, game.category,
-      game.genres.name, game.platforms.name, game.alternative_names.name, game.alternative_names.comment,
-      game.involved_companies.company.name, game.involved_companies.developer, game.involved_companies.publisher;
-    where date >= ${start} & date < ${start + 121 * 86400} & category = 0;
-    sort date asc;
-    limit 500;`, { 'Client-ID': client_id, Authorization: 'Bearer ' + token.access_token })
+  const interval = 30 * 86400
+  const rows = []
+  for (let i = 0; i < 4; i++) {
+    const from = start + i * interval
+    const batch = await post('https://api.igdb.com/v4/release_dates', `
+      fields date, human, date_format.format, region, platform.name, game.id, game.name, game.url, game.game_type,
+        game.genres.name, game.platforms.name, game.alternative_names.name, game.alternative_names.comment,
+        game.involved_companies.company.name, game.involved_companies.developer, game.involved_companies.publisher;
+      where date >= ${from} & date < ${from + interval};
+      sort date asc;
+      limit 500;`, { 'Client-ID': client_id, Authorization: 'Bearer ' + token.access_token })
+    if (!Array.isArray(batch)) throw Error('発売予定の形式が不正です')
+    rows.push(...batch)
+  }
+  return rows
 }
 
+const humanDate = /^(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (?:0?[1-9]|[12]\d|3[01]), \d{4}$/i
 const rank = region => region === 5 ? 0 : region === 8 ? 1 : 2
 function convert(rows, checkedAt) {
-  if (!Array.isArray(rows)) throw Error('発売予定の形式が不正です')
   const selected = new Map()
   for (const row of rows) {
     const { game, date } = row
-    if (!Number.isSafeInteger(game.id) || game.id <= 0 || !Number.isInteger(date) ||
-        !Number.isInteger(game.category)) throw Error('発売予定の必須項目が不正です')
-    if (![0, 8, 9].includes(game.category)) continue
+    if (!row.date_format?.format?.includes('DD') && !humanDate.test(row.human)) continue
+    if (![0, 8, 9].includes(game?.game_type ?? 0)) continue
+    if (!Number.isSafeInteger(game?.id) || game.id <= 0 || !Number.isInteger(date)) {
+      throw Error('発売予定の必須項目が不正です')
+    }
     // 同じ優先度なら日付昇順の先頭を残す
     const prev = selected.get(game.id)
     if (!prev || rank(row.region) < rank(prev.region)) selected.set(game.id, row)
@@ -117,7 +127,9 @@ function save(games, events) {
 const normalize = title => title.normalize('NFKC').replace(/\s/g, '')
 try {
   const checkedAt = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 19) + '+09:00'
-  const results = convert(await fetchDates(checkedAt.slice(0, 10)), checkedAt)
+  const rows = await fetchDates(checkedAt.slice(0, 10))
+  const results = convert(rows, checkedAt)
+  console.log(`API取得 ${rows.length}件、確定日として採用 ${results.length}件（ゲームID重複排除後）`)
   if (!results.length) throw Error('取得対象が0件のため更新しません')
   const games = manual('games.json')
   const events = manual('events.json')
