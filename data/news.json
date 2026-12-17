@@ -1,5 +1,235 @@
 [
   {
+    "id": "rss-590ad81cff28a08a2eb9d88fa5c58a8cca0b1e5d25f4440dd9586ed17951ab3f",
+    "game": null,
+    "type": "発売",
+    "headline": "10年以上発売が延期されていた期待作がいよいよリリース。「Squadron 42」，2027年6月30日に発売決定",
+    "summary": "CloudImperiumGamesは本日（2026年12月17日），開発中の新作タイトル「Squadron42」の発売日が2027年6月30日に決定したことを明かした。なお，時差により日本時間では7月1日のリリースになる見込みだ。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/332/G033241/20261217054/",
+    "published": "2026-12-17T21:29:34+09:00"
+  },
+  {
+    "id": "rss-a19051bb2f409821e4a460349f3b803148295ee58b7d5f7b3fa275deec0f932e",
+    "game": null,
+    "type": "発売",
+    "headline": "「決して自分のもとを去らない妻」を作ろうとする男と，新型に置き換えられることに抵抗するアンドロイドの妻。サイコホラーADV「Warranty on Love」発表，2027年に発売予定",
+    "summary": "1tempobro氏は本日，PC向けサイコホラーADV「WarrantyonLove」を発表した。妻と娘に去られた博士が，決して自分のもとを離れない理想の妻を求めて，アンドロイドのアップデートを繰り返す。アンドロイドの妻との夫婦生活は，や…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/068/G106824/20261217049/",
+    "published": "2026-12-17T21:21:31+09:00"
+  },
+  {
+    "id": "rss-2d17ad9b5c9d70592310a7c113b997bbe298e1c09004e4b91e0311081362d02f",
+    "game": null,
+    "type": "その他",
+    "headline": "「GUNDAM ROGUE ORBIT」体験会が2027年1月16日から全国5都市で開催へ。「GUNDAM-Con2027」ではガンダムヘリックスのコックピットを展示",
+    "summary": "バンダイナムコエンターテインメントは本日（2026年12月17日），「GUNDAMROGUEORBIT」の体験会を2027年1月16日から全国5都市で開催すると発表した。さらに，1月9日にスタートする「GUNDAM-Con2027SIDE…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/013/G101360/20261217052/",
+    "published": "2026-12-17T21:11:43+09:00"
+  },
+  {
+    "id": "rss-1da8de6a50bcf468d59a46c9e1a64da47d90bbad26b5dee8d2036e16dbd9d6d8",
+    "game": null,
+    "type": "その他",
+    "headline": "App Storeの2026年国内ゲームランキングが公開。iPhone，iPadともに無料ゲームは「ブロックブラスト」，有料ゲームは「Minecraft」が首位",
+    "summary": "Appleは，2026年の国内AppStoreにおけるアプリとゲームのダウンロードランキングを公開した。iPhone，iPadともに無料ゲームは「ブロックブラスト」，有料ゲームは「Minecraft」が首位となった。無料アプリではAIアシ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/982/G098245/20261217051/",
+    "published": "2026-12-17T20:43:07+09:00"
+  },
+  {
+    "id": "rss-c887ba89927f3caabb9b2542e494b79b8109f29dac6234219a7bd4786bfae036",
+    "game": null,
+    "type": "その他",
+    "headline": "あらゆるテクノロジーが停止した極寒の世界を生き延びるサバイバルACT「Blackfrost: The Long Dark II」，約20分間のゲームプレイ映像を公開",
+    "summary": "HinterlandStudioは本日（2026年12月17日），開発中の新作タイトル「Blackfrost:TheLongDarkII」のゲームプレイトレイラーを公開した。本作は，極寒の雪山で厳しい自然に耐えながら生き残るサバイバルアド…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/865/G086586/20261217050/",
+    "published": "2026-12-17T20:31:06+09:00"
+  },
+  {
+    "id": "rss-5e24e313be067cf4b4f9feaaaac1f208ee9875cbc15db05cb7258ce401a60822",
+    "game": null,
+    "type": "発売",
+    "headline": "スタイリッシュ・ガンアクション「GUNGRAVE G.O.R.E: BLOOD HEAT」，2027年3月25日に発売",
+    "summary": "セガは，IGGYMOBが開発するアクションゲーム「GUNGRAVEG.O.R.E:BLOODHEAT」を2027年3月25日に発売すると発表した。本作は，2022年11月に発売された「GUNGRAVEG.O.R.E」のビジュアルとレベルデ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/948/G094848/20261217048/",
+    "published": "2026-12-17T20:08:00+09:00"
+  },
+  {
+    "id": "rss-908725f123ca4c7342eb75b87c99cebf10e3446f7ebc12d57fe401198929c71a",
+    "game": null,
+    "type": "その他",
+    "headline": "わしゃがなTVの最新動画では，アニメ「TIGER ＆ BUNNY」や「神撃のバハムート」などを手掛けたさとうけいいち監督とのトークをお届け",
+    "summary": "本日，声優の中村悠一さんと，フリーライターのマフィア梶田さんによるWeb番組「わしゃがなTV」の最新動画が公開された。今回は，アニメ監督などとして活躍している，さとうけいいち監督をゲストに迎えてのトークをお届けします。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/991/G999103/20261217017/",
+    "published": "2026-12-17T20:00:00+09:00"
+  },
+  {
+    "id": "rss-f110eafac12ad232ee0f82da52bf6d75fb3e04d77bc5b4a178ca5e2e5eb43bce",
+    "game": null,
+    "type": "発売",
+    "headline": "スマホ版「溶鉄のマルフーシャ」，本日配信開始。兵士として招集された少女を操作して，国の防衛に努める",
+    "summary": "アクティブゲーミングメディアは本日，スマホ版「溶鉄のマルフーシャ」の配信を開始した。本作は，イラストレーターのhinyari9氏が個人で開発し，2021年8月にSteamで発売したハイテンポシューティングゲームだ。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/068/G106819/20261217042/",
+    "published": "2026-12-17T19:50:20+09:00"
+  },
+  {
+    "id": "rss-386fde3ad8a6f1a90b19e6d32c93acbe46fa4c90f963e39814cba5d34639a4f9",
+    "game": null,
+    "type": "発売",
+    "headline": "宇宙と地上，2人の主人公の視点から探査機を巡る謎に迫るSFサスペンスADV「EGGコンソール サイオブレード PC-8801mkIISR」本日配信",
+    "summary": "D4エンタープライズは本日，「EGGコンソールサイオブレードPC-8801mkIISR」をSwitch向けに配信開始した。1988年にT&ESOFTが発売したSFサスペンスADV「サイオブレード」の復刻版で，宇宙と地上，2人の主人公の視点…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/068/G106823/20261217047/",
+    "published": "2026-12-17T19:40:19+09:00"
+  },
+  {
+    "id": "rss-dfa9670df78880b24a0fbe3d55f6e6c71b3271db0c5e570c1d599093f437c64b",
+    "game": null,
+    "type": "その他",
+    "headline": "古代スラヴ人の世界観をダークファンタジーとして再構築。バレエ剣戟アクション「エッジ・オブ・テールズ Tsarevna」，3つの世界を紹介する新トレイラーを公開",
+    "summary": "WattStudioは本日，バレエ剣戟アクション「エッジ・オブ・テールズTsarevna」の新トレイラーを公開した。映像では，古代スラヴ人の世界観をもとに再構築した人間界，天上界，冥界の3つの世界を紹介している。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/922/G092201/20261217045/",
+    "published": "2026-12-17T19:37:38+09:00"
+  },
+  {
+    "id": "rss-19ac18fb68d4442cad0f4222ab0c2206f64be94a05f66d98112d02b09072ae33",
+    "game": null,
+    "type": "セール",
+    "headline": "「Gothic 1 Remake」の販売本数が100万本を突破。Steamにて40％オフになるセールを実施中",
+    "summary": "THQNordicは本日（2026年12月17日），アクションRPG「Gothic1Remake」の販売本数が100万本を突破したことを明かした。本作は，2001年に発売された「Gothic」をリメイクした作品だ。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/492/G049207/20261217046/",
+    "published": "2026-12-17T19:21:05+09:00"
+  },
+  {
+    "id": "rss-5967cf5ee25cab3265efc1b3b86295b1c06c37b1cf345065046c9daab58b45a8",
+    "game": null,
+    "type": "アップデート",
+    "headline": "「サカつく2027」，Ver.3.0アップデートでFCバルセロナを実装",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/915/G091522/20261217043/",
+    "published": "2026-12-17T18:56:31+09:00"
+  },
+  {
+    "id": "rss-0a8b3b2bebd6c44208c9b42449faee82180a125d754f57c4633e6ec0c34db94b",
+    "game": null,
+    "type": "大会",
+    "headline": "RobloxのFPS「RIVALS」，国・地域対抗の公式国際eスポーツ大会に初採用。賞金総額は25万ドル",
+    "summary": "EsportsFoundationとRobloxは，戦略的パートナーシップを締結したと発表した。2027年11月に初開催される国・地域対抗のeスポーツ大会「EsportsNationsCup」にFPS「RIVALS」が採用される。賞金総額…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/612/G061218/20261217038/",
+    "published": "2026-12-17T18:55:10+09:00"
+  },
+  {
+    "id": "rss-9210893dafcca2bb0d46daba06e2a04f93fd94d4572ddddd345f580e14d90490",
+    "game": null,
+    "type": "その他",
+    "headline": "「サドンアタック：ゼロポイント」，最大16人で戦う「ヴァンパイアモード」を実装",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/013/G101316/20261217040/",
+    "published": "2026-12-17T18:42:48+09:00"
+  },
+  {
+    "id": "rss-00261418f11084d947e157b4da29abb0f2adbd239d2d5355e7671708647eeea0",
+    "game": null,
+    "type": "その他",
+    "headline": "「異世界のんびり農家 ドリーミーライフ」，G123で正式サービスを開始",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/939/G093966/20261217039/",
+    "published": "2026-12-17T18:39:56+09:00"
+  },
+  {
+    "id": "rss-fbc2c2dec1d829f73f5f482a12e094116d6cb4980dcb3df67904e4c6930e4fad",
+    "game": null,
+    "type": "発売",
+    "headline": "「アーケードアーカイブス2 XX MISSION」，Switch2版を本日配信。機体を強化し，強力な対空攻撃や広範囲の対地攻撃で敵を撃破せよ",
+    "summary": "ハムスターは本日，「アーケードアーカイブス2XXMISSION」のSwitch2版を配信した。対空攻撃と対地攻撃を駆使して航空機や艦隊と戦う，1986年にUPLが発売したシューティングゲームの復刻版だ。クリアまでの時間を競うタイムアタック…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/063/G106310/20261217037/",
+    "published": "2026-12-17T18:22:15+09:00"
+  },
+  {
+    "id": "rss-eeb4aede312802b326824789ccf80b26e6d8eb96dcca55bc43175f9d1064ccec",
+    "game": null,
+    "type": "発売",
+    "headline": "俳句を詠みながら日本各地を旅するADV「OKU」，2027年にSteamとGoogle Playで同時発売。Google Play版はPCとAndroidで進行状況を引き継ぎ可能",
+    "summary": "松竹ゲームズは本日，俳句アドベンチャーゲーム「OKU」を2027年にSteamとGooglePlayで同時発売すると発表した。GooglePlay版は一度の購入でAndroid端末と対応するWindowsPCの両方で遊べるうえ，ゲームの進…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/939/G093968/20261217031/",
+    "published": "2026-12-17T18:00:00+09:00"
+  },
+  {
+    "id": "rss-65cda9c49ae31ea6c44bf0bc589f77ee2b6ec4a967bd7c915740ceeef196cfe0",
+    "game": null,
+    "type": "発売",
+    "headline": "AI兵士が自身で判断し，状況に応じた行動を取るミリタリーRTS「Defilade」，Steamで早期アクセスを開始",
+    "summary": "RBGamesは2026年12月15日，新作タイトル「Defilade」の早期アクセス版をSteamでリリースした。本作は，現代を舞台に，西側，東側，反乱軍の3つの勢力が，塹壕戦から市街戦，砂漠地帯での戦闘まで，さまざまな戦場で激しい戦い…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/068/G106817/20261217035/",
+    "published": "2026-12-17T17:55:12+09:00"
+  },
+  {
+    "id": "rss-43f2c267bbf690a0154cb388bca0cbb7949c6dfb47a9b9cb65673c01dec8ee8d",
+    "game": null,
+    "type": "発売",
+    "headline": "人間をゾンビに変えていくアクションゲーム「THE FIRST ZOMBIE」，PC/Switch向けに本日発売。「水ダウ」の藤井健太郎氏がプロデュース",
+    "summary": "Phoenixxは本日，新作タイトル「THEFIRSTZOMBIE」（PC/Switch）を発売した。本作は，テレビ番組「水曜日のダウンタウン」を手がける藤井健太郎氏がプロデュースしたアクションゲームだ。プレイヤーは，目が覚めるとゾンビに…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/043/G104316/20261217034/",
+    "published": "2026-12-17T17:53:08+09:00"
+  },
+  {
+    "id": "rss-116710240ce0cf906ead7be2cf338d9d9a4aa2310dfcbfa0c3c5e63ff519a998",
+    "game": null,
+    "type": "その他",
+    "headline": "「餓狼伝説 City of the Wolves」，「鉄拳8」の麗奈が本日参戦。大張正己氏が監督を務めるアニメーショントレイラーを公開",
+    "summary": "SNKは本日，「餓狼伝説CityoftheWolves」のDLCキャラクターとして，「鉄拳8」の麗奈の配信を開始した。参戦を記念して，劇場版「餓狼伝説」の監督を務めた大張正己氏が手掛けた，ロック・ハワードと麗奈の物語を描くアニメーショント…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/649/G064915/20261217026/",
+    "published": "2026-12-17T17:00:00+09:00"
+  },
+  {
+    "id": "rss-dad868c91d46c233acb746a3901ebb347940dd2c1c6e8d26459bb15b643fa429",
+    "game": 2,
+    "type": "その他",
+    "headline": "「はり差し」「はず押し」「猫だまし」と聖飢魔IIが歌い上げる。「ストリートファイター6」“メカ本田”テーマ曲「押忍 -Os-」のMV公開",
+    "summary": "カプコンは本日，「ストリートファイター6」に登場するエドモンド本田の新コスチューム「メカ本田」のテーマ曲「押忍-Os-」のMVを公開した。聖飢魔IIが書き下ろした楽曲で，作詞を担当するのはボーカルのデーモン閣下である。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/635/G063504/20261217030/",
+    "published": "2026-12-17T16:56:13+09:00"
+  },
+  {
+    "id": "rss-f9c5ab8fd5f6334c3a496f4200d3b035edc2f72dac8b675f0e6f46ef13483dd6",
+    "game": null,
+    "type": "発売",
+    "headline": "横5K解像度の40型モデルなどウルトラワイドディスプレイ計2製品がJAPANNEXTから発売",
+    "summary": "2026年12月17日，JAPANNEXTは，アスペクト比21：9の湾曲型液晶パネルを採用したウルトラワイドディスプレイ「JN-X5K40」と「JN-VC34G144UQ-HS」を発売した。税込のメーカー想定売価は，順に11万9980円，…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/999/G999902/20261217032/",
+    "published": "2026-12-17T16:44:43+09:00"
+  },
+  {
+    "id": "rss-a36644a2edbd2141fa1da0063120bd1195c962a40b0b87df585972f8e3f657f1",
+    "game": null,
+    "type": "発売",
+    "headline": "草原で風船を100万個割っていく。一人称視点のリラックス系インクリメンタルゲーム「One More Pop」，Steamで配信開始",
+    "summary": "KOZYEZは本日，PC用ソフト「OneMorePop」の配信をSteamで開始した。本作は，陽だまりの草原で100万個の風船を割っていく一人称視点のリラックス系インクリメンタルゲームだ。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/067/G106799/20261217027/",
+    "published": "2026-12-17T15:54:44+09:00"
+  },
+  {
     "id": "rss-0c728f364bf6d21c833da4bcbc980e236d2328f8e991a62fa0d3d087aa52bbe8",
     "game": null,
     "type": "アップデート",
@@ -368,235 +598,5 @@
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/476/G047609/20261216046/",
     "published": "2026-12-16T19:48:31+09:00"
-  },
-  {
-    "id": "rss-ed882dea53f7819eb599d32adcc862d1d9be33616d96055081f54909f88bf788",
-    "game": null,
-    "type": "その他",
-    "headline": "「NGS ver.2」，緊急クエスト「深遠に甦りし巨なる躯」を追加",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/521/G052100/20261216045/",
-    "published": "2026-12-16T19:43:27+09:00"
-  },
-  {
-    "id": "rss-aefb5511306c514350ab729beef60e9d94348d7fd4d871d472556566726af561",
-    "game": null,
-    "type": "その他",
-    "headline": "「プロセカ」，「キュートなカノジョ」セカイver.のフルサイズ2DMVを公開",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/476/G047609/20261216044/",
-    "published": "2026-12-16T19:37:31+09:00"
-  },
-  {
-    "id": "rss-aaf65f2ed46bfbb9c46741dc85f50f51a566640fb5ca4e477f72333be806efb6",
-    "game": null,
-    "type": "その他",
-    "headline": "兵士の押し合いや戦線に突破口が生じる様子を再現する戦闘システムを開発中。「Total War: MEDIEVAL III」の最新開発者映像が公開",
-    "summary": "CreativeAssemblyは，開発中の歴史ストラテジー「TotalWar:MEDIEVALIII」の最新情報を公開した。兵士一人ひとりの質量や速度に基づいて衝突を計算し，兵士の押し合いや，戦線に突破口が生じる様子を再現する戦闘システ…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/966/G096662/20261216039/",
-    "published": "2026-12-16T19:34:16+09:00"
-  },
-  {
-    "id": "rss-8c4b04049acddffa4891a2fe950729e261ebba3b7b9f024852ee334896bb956d",
-    "game": null,
-    "type": "その他",
-    "headline": "「STRANGER THAN HEAVEN」，ディーン・フジオカさんらキャスト陣のインタビュー映像を公開",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/865/G086590/20261216043/",
-    "published": "2026-12-16T19:24:51+09:00"
-  },
-  {
-    "id": "rss-38d2a71d8a83e8a9d25abe8423eb90e68183ae5ad20bb08af2855658d088b1a1",
-    "game": null,
-    "type": "その他",
-    "headline": "「英傑大戦 古幻相剋の八象」，新バージョンVer.3.6.0の稼働を開始",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/574/G057428/20261216042/",
-    "published": "2026-12-16T19:21:01+09:00"
-  },
-  {
-    "id": "rss-503047f0b54836c02ee54fc1b62e8e0f387825ace2ea79f6f8bc2bfb5706c255",
-    "game": null,
-    "type": "その他",
-    "headline": "「サカつくRTW」， “SKILL SELECTION SCOUT”を開催",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/402/G040221/20261216040/",
-    "published": "2026-12-16T19:20:37+09:00"
-  },
-  {
-    "id": "rss-fbe970145ea3dcc72fdafd979935cb8a8303239f0dd009197eafc19c58bccb10",
-    "game": null,
-    "type": "イベント・ガチャ",
-    "headline": "「Honor of Kings」，アニメ「羅小黒戦記」とのコラボを開始",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/799/G079964/20261216041/",
-    "published": "2026-12-16T19:17:11+09:00"
-  },
-  {
-    "id": "rss-a5de58adcd6a587636a3ea237e9033ab19ec3c833b788ab5ba5b6b97930c0f02",
-    "game": null,
-    "type": "発売",
-    "headline": "「REANIMAL」，追加ストーリー第2章“Red Flags”が配信開始。廃墟となったオフィスビルを探索し，新たな脅威から生き延びよう",
-    "summary": "THQNordicは本日（2026年12月15日），「REANIMAL」の追加ストーリー第2章「RedFlags」の配信を開始した。本作は，「リトルナイトメア」シリーズの1作目と2作目を手掛けたTarsierStudiosのホラーアドベン…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/830/G083028/20261216037/",
-    "published": "2026-12-16T19:02:05+09:00"
-  },
-  {
-    "id": "rss-4fa92aa39b8eb831ddd7273aac1059d019ef2453fbe265fcd51a697274792ed2",
-    "game": null,
-    "type": "イベント・ガチャ",
-    "headline": "猫又となって江戸の町で自由な暮らしを楽しむADV「コンソールアーカイブス 猫侍」，12月17日配信。150種類を超えるイベントを収録",
-    "summary": "ハムスターは本日，「コンソールアーカイブス猫侍」を2026年12月17日に配信すると発表した。本作は，1999年にヒューマンが発売したアドベンチャーゲーム「猫侍」の復刻版だ。プレイヤーは剣客集団を離れた猫又となり，さまざまなキャラクターと…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/067/G106775/20261216034/",
-    "published": "2026-12-16T19:00:00+09:00"
-  },
-  {
-    "id": "rss-11c414f84319622d13ed22889933f653ec0e13cfd57691a613f5bb23190f3692",
-    "game": null,
-    "type": "発売",
-    "headline": "横スクロールのゾンビサバイバル「イントゥ・ザ・デッド：ダーケスト・デイズ」，Switch2/PS5版の発売日が2027年3月12日に決定",
-    "summary": "スパイク・チュンソフトは本日，「イントゥ・ザ・デッド：ダーケスト・デイズ」（Switch2/PS5）の発売日が2027年3月12日に決定したと発表した。本作は，ゾンビであふれかえった街からの脱出を目指す，横スクロールのサバイバルゲームだ。…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/034/G103463/20261216035/",
-    "published": "2026-12-16T18:47:50+09:00"
-  },
-  {
-    "id": "rss-d07c736416c1c139d2fa4bf8678899472f68714a70616cb06727cc0658fc1dda",
-    "game": null,
-    "type": "発売",
-    "headline": "路頭に迷わないように，東欧出身の少女はアイドルとしての成功を目指す。アイドル文化の裏側や歪んだ人間関係を描くサイコホラー「エヴィ・アルバ」発表，アナウンストレイラーを公開",
-    "summary": "カナダの個人開発者DenisMorozov氏は本日，PC向けサイコホラー「エヴィ・アルバ」を発表した。日本へ逃れてきた東欧出身の少女が，生計を立てるためにアイドルとしての成功を目指す。2027年5月13日に発売予定だ。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/067/G106782/20261216033/",
-    "published": "2026-12-16T18:17:50+09:00"
-  },
-  {
-    "id": "rss-3d6b7828b80325ccb6db2b27aa088c551545eb9813f2a7f4feac9ec97896984c",
-    "game": null,
-    "type": "発売",
-    "headline": "タイヤ型の自機を操り，敵が待ち受けるコースを突破せよ。「アーケードアーカイブス2 ラジカルラジアル」，12月17日に配信",
-    "summary": "ハムスターは本日，「アーケードアーカイブス2ラジカルラジアル」を2026年12月17日に配信すると発表した。「ラジカルラジアル」は，1983年にニチブツが発売したアクションシューティングゲームだ。タイヤ型の自機を操り，敵が待ち受けるコース…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/067/G106771/20261216031/",
-    "published": "2026-12-16T18:00:00+09:00"
-  },
-  {
-    "id": "rss-9aa895158c5c8e2fc18e884821c49726f1d36523f63926641c30d9ec9e8c85ac",
-    "game": null,
-    "type": "その他",
-    "headline": "エージェンティックAIの普及でCPU需要が急増。Intelが語る2026年のCPUとGPUの役割分担",
-    "summary": "2026年12月16日，Intelは，報道関係者向けの事業説明会を開催した。説明会では，同社の2026年を振り返るとともに，AIの進化に伴う市場環境の変化や，2027年に向けた製品展開などを説明した。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/067/G106784/20261216032/",
-    "published": "2026-12-16T17:19:31+09:00"
-  },
-  {
-    "id": "rss-92eaac6380180b894090721c2d2edec54a122371018a9d5eee595951fe9111c4",
-    "game": null,
-    "type": "発売",
-    "headline": "1人が買えば4人まで一緒に遊べる。協力型パズルADV「You're Nuts! - ユー・アー・ナッツ！」，配信開始",
-    "summary": "EPGamesは本日（2026年12月16日），新作タイトル「You'reNuts!-ユー・アー・ナッツ！」をリリースした。本作は，廃工場の奥深くにある出口を探し出すため，パズルでロックされた扉を開けながら進んでいく最大4人協力型のパズル…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/067/G106745/20261216030/",
-    "published": "2026-12-16T17:14:39+09:00"
-  },
-  {
-    "id": "rss-00af15f27d2609787dc5acbcaa82938c07d789474fd68d0762e4f30834c53cc1",
-    "game": null,
-    "type": "発売",
-    "headline": "藤真拓哉氏がキャラクターデザインを手掛ける学園群像劇ADV「ディスディスディスカッション」，2027年1月28日に発売決定",
-    "summary": "ブシロードとフロントウイングラボは本日，学園群像劇ADV「ディスディスディスカッション」を2027年1月28日に発売すると発表した。価格は3800円（税込）。本作がマスターアップを迎えたことや，エンディングテーマがやないも。さんの「青い風…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/047/G104774/20261215030/",
-    "published": "2026-12-16T17:00:00+09:00"
-  },
-  {
-    "id": "rss-a9968ca26033ce75298d3449f3a0c879ee627a131d4311597dd9c4cd80cc544e",
-    "game": null,
-    "type": "発売",
-    "headline": "1994年にナムコが発売したレースゲーム「リッジレーサー2」，アケアカで12月17日に配信。アケアカ2版は最大4人プレイに対応",
-    "summary": "ハムスターは本日，「アーケードアーカイブス2リッジレーサー2」と「アーケードアーカイブスリッジレーサー2」を2026年12月17日に配信すると発表した。1994年にナムコが発売したレースゲームで，前作から車の性能が向上し，夕暮れや夜の演出…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/067/G106765/20261216027/",
-    "published": "2026-12-16T17:00:00+09:00"
-  },
-  {
-    "id": "rss-298bcd0773b8cee931a8e48c95259bc14a5c2fcfab63356ecb8cc9d003067bdd",
-    "game": null,
-    "type": "その他",
-    "headline": "「東京コミコン2026」レポート。10周年を迎えた会場では「スター・ウォーズ」が大人気。ゲーム関連ブースの出展も",
-    "summary": "「東京コミコン2026」が2026年12月11日から13日まで幕張メッセで開催された。10周年を迎えた今回，「スター・ウォーズ」をはじめとする映画や漫画，ゲーム関連の展示・出展で賑わった会場の模様をお届けする。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/991/G999110/20261216016/",
-    "published": "2026-12-16T17:00:00+09:00"
-  },
-  {
-    "id": "rss-977c04fd68c0025758ce725ef52c52bfc37ed6797624fed80b655249c6a22855",
-    "game": 2,
-    "type": "イベント・ガチャ",
-    "headline": "「ストリートファイター6」×「名探偵プリキュア！」という異色のコラボ，開催告知トレイラーを公開。全4話のフルボイスストーリーを12月17日から順次配信",
-    "summary": "カプコンは本日，「ストリートファイター6」とTVアニメ「名探偵プリキュア！」のコラボイベント開催告知トレイラーを公開した。12月17日から，全4話のフルボイスストーリーを約10日おきに1話ずつ配信する予定だ。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/635/G063504/20261216026/",
-    "published": "2026-12-16T15:59:44+09:00"
-  },
-  {
-    "id": "rss-a1e04bd99a8029fdb113b5951d4e07ed81e2c046473a1dafaf00fdd43cefaae7",
-    "game": null,
-    "type": "その他",
-    "headline": "「リズム天国」シリーズの楽曲6曲がサブスク解禁。「か〜もね！」の合いの手でおなじみのあの曲も",
-    "summary": "作曲家のつんく♂氏が代表取締役社長を務めるTNXは本日（2026年12月16日），創立20周年を記念したサブスク解禁企画の第3弾として，12月18日より計198曲のストリーミング配信を開始すると発表した。このうち，6曲は「リズム天国」シリ…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/132/G013280/20261216023/",
-    "published": "2026-12-16T15:42:16+09:00"
-  },
-  {
-    "id": "rss-ee32c5a3c2b057bb79b4a4af80a21ee24010157d6c5ab7f101e31d1e64b255e6",
-    "game": null,
-    "type": "発売",
-    "headline": "窓辺の小さな菓子工房でかわいいクッキー缶を作る。のんびり遊べるゲーム「Crumb ＆ Ribbon」，体験版をSteamで公開",
-    "summary": "PetiteFleurStudioは本日，PC用ソフト「Crumb＆Ribbon」の体験版をSteamで公開した。本作は，窓辺の小さな菓子工房で，かわいいクッキー缶を作る，のんびり遊べるゲームだ。正式版のリリース日は2027年1月13日。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/067/G106756/20261216025/",
-    "published": "2026-12-16T15:39:07+09:00"
-  },
-  {
-    "id": "rss-ef77c3f3e557f852126d1b67d997a6d484efc1ec185ec62a2511cad914a19b88",
-    "game": null,
-    "type": "セール",
-    "headline": "「EGGコンソール ウィンターセール 2026」が本日スタート。「夢幻の心臓III」「レイドック2 LAST ATTACK」など11作品が25％オフに",
-    "summary": "D4エンタープライズは本日，Switch向けレトロゲーム復刻シリーズ「EGGコンソール」のウィンターセールを開始した。2027年1月11日まで，「夢幻の心臓III」「ディープダンジョン魔洞戦記」「レイドック2LASTATTACK」など11…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/973/G097391/20261216024/",
-    "published": "2026-12-16T15:36:43+09:00"
-  },
-  {
-    "id": "rss-56a4fdb39790659a9c905e21dd108080507612f8384494fd998b2fffb9fdfb78",
-    "game": null,
-    "type": "発売",
-    "headline": "スマホを振って遊ぶパーティゲーム「SHAKE ME ALICE!」，Steamで本日発売。「不思議の国のアリス」の世界で，かけっこや激流下りに挑む",
-    "summary": "あそびばくろうさぎは本日，PCゲーム「SHAKEMEALICE!」をSteamで発売した。本作は，スマホを振ったり傾けたりして操作する1〜4人用のパーティゲームだ。スマホはブラウザからゲームに接続するだけでコントローラになり，専用のアプリ…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/067/G106750/20261216019/",
-    "published": "2026-12-16T14:58:00+09:00"
-  },
-  {
-    "id": "rss-f294cdea1734a214fc5bc6674f2607ec90f2abb54af03652f537e24c691bd06d",
-    "game": null,
-    "type": "発売",
-    "headline": "ハンマーやドリルで壁を破壊し，謎の空間からの脱出を目指す「壁を壊すゲーム」，体験版をSteamで配信開始",
-    "summary": "PoldenPublishingは本日，EVLLGamesが開発する「壁を壊すゲーム」の体験版をSteamで配信開始した。扉のない部屋に閉じ込められたプレイヤーが，壁の破壊と道具の強化を繰り返しながら，謎の空間からの脱出を目指すインクリメ…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/067/G106752/20261216021/",
-    "published": "2026-12-16T14:53:29+09:00"
   }
 ]
