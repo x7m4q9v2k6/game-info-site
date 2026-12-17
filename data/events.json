@@ -108,123 +108,6 @@
     "official": "https://www.d3p.co.jp/edf_switch2/edf6/"
   },
   {
-    "id": 516842,
-    "game": 516842,
-    "name": "PBA Pro Bowling 2027 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/pba-pro-bowling-2027"
-  },
-  {
-    "id": 507733,
-    "game": 507733,
-    "name": "Fell & Sell 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fell-and-sell"
-  },
-  {
-    "id": 441884,
-    "game": 441884,
-    "name": "青鬼 ブルーベリー温泉の怪異 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/aooni-the-horror-of-blueberry-onsen"
-  },
-  {
-    "id": 510832,
-    "game": 510832,
-    "name": "Aooni2 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/aooni2"
-  },
-  {
-    "id": 531487,
-    "game": 531487,
-    "name": "Wagon Keep 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/wagon-keep"
-  },
-  {
-    "id": 438929,
-    "game": 438929,
-    "name": "Collectible Cars Shop Simulator 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/collectible-cars-shop-simulator"
-  },
-  {
-    "id": 226512,
-    "game": 226512,
-    "name": "Fireworks Mania 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fireworks-mania"
-  },
-  {
-    "id": 383926,
-    "game": 383926,
-    "name": "Animal Shelter 2 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/animal-shelter-2"
-  },
-  {
-    "id": 518300,
-    "game": 518300,
-    "name": "Ame Nochi Hare Onna 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/ame-nochi-hare-onna"
-  },
-  {
-    "id": 533731,
-    "game": 533731,
-    "name": "Catch the Culprit: Detective Charlie & Revenger Sam 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/catch-the-culprit-detective-charlie-and-revenger-sam"
-  },
-  {
-    "id": 349013,
-    "game": 349013,
-    "name": "The Precinct 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-precinct"
-  },
-  {
-    "id": 316947,
-    "game": 316947,
-    "name": "Quasimorph 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/quasimorph"
-  },
-  {
-    "id": 442117,
-    "game": 442117,
-    "name": "Archa 発売",
-    "type": "発売",
-    "start": "2026-12-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/archa"
-  },
-  {
     "id": 477167,
     "game": 477167,
     "name": "Village Merchant 発売",
@@ -819,6 +702,15 @@
     "official": "https://www.igdb.com/games/hawthorn"
   },
   {
+    "id": 411932,
+    "game": 411932,
+    "name": "Solateria 発売",
+    "type": "発売",
+    "start": "2027-01-21T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/solateria"
+  },
+  {
     "id": 529398,
     "game": 529398,
     "name": "Buy the Game, I Have a Gun 2: Online Open World 発売",
@@ -1278,33 +1170,6 @@
     "official": "https://www.igdb.com/games/wardens-of-avalon"
   },
   {
-    "id": 511819,
-    "game": 511819,
-    "name": "Rideshare \"Stimulator\" 発売",
-    "type": "発売",
-    "start": "2027-02-09T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/rideshare-stimulator"
-  },
-  {
-    "id": 362865,
-    "game": 362865,
-    "name": "Paper Perjury 発売",
-    "type": "発売",
-    "start": "2027-02-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/paper-perjury"
-  },
-  {
-    "id": 532415,
-    "game": 532415,
-    "name": "Grainlock: New Rift 発売",
-    "type": "発売",
-    "start": "2027-02-15T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/grainlock-new-rift"
-  },
-  {
     "id": 517178,
     "game": 517178,
     "name": "Yu-Gi-Oh! Tag Force GX 発売",
@@ -1636,6 +1501,24 @@
     "start": "2027-02-25T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/aria-blue-i-natsuoto-wondergoo-original-limited-set"
+  },
+  {
+    "id": 182370,
+    "game": 182370,
+    "name": "The Liar Princess and the Blind Prince 発売",
+    "type": "発売",
+    "start": "2027-02-25T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/the-liar-princess-and-the-blind-prince"
+  },
+  {
+    "id": 473609,
+    "game": 473609,
+    "name": "The Detectorist Guild 発売",
+    "type": "発売",
+    "start": "2027-02-25T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/the-detectorist-guild"
   },
   {
     "id": 243071,
@@ -2104,5 +1987,14 @@
     "start": "2027-03-25T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/mr-records"
+  },
+  {
+    "id": 470130,
+    "game": 470130,
+    "name": "Gungrave G.O.R.E: Blood Heat 発売",
+    "type": "発売",
+    "start": "2027-03-25T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/gungrave-g-dot-o-r-dot-e-blood-heat"
   }
 ]
