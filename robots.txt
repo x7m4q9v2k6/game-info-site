@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://x7m4q9v2k6.github.io/game-info-site/sitemap.xml

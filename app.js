@@ -109,7 +109,7 @@ function detail(g){
   const shops=Object.entries(g.shops).filter(([,url])=>url).map(([k,url])=>
     `<a href="${url}" rel="sponsored noopener noreferrer" target="_blank">${{amazon:'Amazon',rakuten:'楽天',yahoo:'Yahoo!ショッピング'}[k]} ↗</a>`).join('　')
   return `<h1>${escapeHTML(g.title)}</h1><section>${card(g)}<p>${escapeHTML(g.genre)} · ${escapeHTML(g.maker)} · オンライン${g.online===null?'不明':g.online?'対応':'非対応'}</p>
-    <a href="${escapeHTML(g.official)}">公式サイト ↗</a>　最終確認 ${stamp(g.checkedAt)}</section>
+    <a href="${escapeHTML(g.official)}">公式サイト ↗</a>　<a href="games/${g.id}.html">発売日・対応機種</a>　最終確認 ${stamp(g.checkedAt)}</section>
     ${section('購入リンク（PR）',shops||'購入リンクは準備中')}
     ${section('予定',list(events.filter(e=>e.game===g.id),eventRow))}
     ${section('最新情報',list(news.filter(n=>n.game===g.id),story))}`

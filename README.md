@@ -53,3 +53,19 @@ GitHub Actions の「Update release schedule」が毎日日本時間03時（UTC 
 games.json と events.json の ID 100000 未満は手動用として保持し、100000 以上を毎回置換します。ゲームと発売予定には同じ ID（100000 + IGDB のゲーム ID）を使います。NFKC 正規化と空白除去後に手動タイトルと一致する作品は追加しません。取得エラーや対象0件の場合は更新しません。
 
 [IGDB API の利用条件・提携案内](https://api-docs.igdb.com/#partnership) を確認してください。非商用利用は無料です。商用利用には提携が必要です。フッターの IGDB へのリンク付き出典表示を維持してください。
+
+## SEO 用の静的ページ
+
+Node.js の標準ライブラリだけで再生成できます。
+
+```sh
+node scripts/build-seo.mjs
+```
+
+`data/games.json`、`events.json`、`news.json` から、各ゲームの発売情報・予定・関連ニュース見出しを含む `games/<id>.html` と `sitemap.xml`、`robots.txt` を生成し、`index.html` の SEO コメント間も更新します。ゲームの構造化データは VideoGame、トップは WebSite です。各データ更新ワークフローは取得成功後に再生成し、データ、ゲームページ、サイトマップに差分があればコミットします。
+
+`games/` は生成専用です。一覧から消えたゲームの HTML は削除されます。入力ファイルを読み込めない場合や、いずれかの配列が空の場合は書き込み前に停止します。
+
+独自ドメインに移行するときは、`scripts/build-seo.mjs` 冒頭の `SITE_URL` を末尾に / を含む新しい公開 URL に変更し、上記コマンドで再生成してください。トップ、ゲームページ、サイトマップ、robots.txt をまとめて公開し、GitHub Pages のドメインと DNS も設定してください。現状のプロジェクト URL では robots.txt がドメイン直下にないため、移行時はドメイン直下に配置してください。
+
+Google Search Console への登録とサイトマップ送信は未実施です。

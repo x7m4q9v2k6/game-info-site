@@ -30,10 +30,11 @@ jobs:
       - name: Publish changes
         if: steps.fetch.outputs.updated == 'true'
         run: |
-          git add data/games.json data/events.json
-          if ! git diff --cached --quiet -- data/games.json data/events.json; then
+          node scripts/build-seo.mjs
+          git add data/games.json data/events.json games/ sitemap.xml
+          if ! git diff --cached --quiet -- data/games.json data/events.json games/ sitemap.xml; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m 'Update release schedule from IGDB' -- data/games.json data/events.json
+            git commit -m 'Update release schedule from IGDB' -- data/games.json data/events.json games/ sitemap.xml
             git push
           fi
