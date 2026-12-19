@@ -1,5 +1,15 @@
 [
   {
+    "id": "rss-76eccae22c290d49702c7bc474d8cf8aefa0234ffe9e4f42c5432a7dcf0754f2",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "「ブルーアーカイブ -Blue Archive-」，新イベント「ENGAGE! トリニティ・フォレストに潜む謎」が12月23日にスタート",
+    "summary": "Yostarは2026年12月19日，「ブルーアーカイブ-BlueArchive-」の公式生放送を実施し，次回のゲーム内イベント「ENGAGE!トリニティ・フォレストに潜む謎」を2026年12月23日のメンテナンス後に開始すると発表した。…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/519/G051983/20261219012/",
+    "published": "2026-12-19T21:32:12+09:00"
+  },
+  {
     "id": "rss-689afe647bffc5b591e5f68f15a42f18c8bee123753d37f5e9ed085b9fb83d00",
     "game": null,
     "type": "その他",
@@ -588,15 +598,5 @@
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/906/G090607/20261218011/",
     "published": "2026-12-18T14:40:54+09:00"
-  },
-  {
-    "id": "rss-f087800088150aeeda3475b5189d98b227685f112a498f4ef5183dc8a239c874",
-    "game": null,
-    "type": "その他",
-    "headline": "ボカロP・シャノン氏が創設したゲームスタジオのデビュー作「Fuwa! Fuwa! Omurice Simulator Roguelite」，デモ版を公開",
-    "summary": "インクストゥエンターは2026年12月17日，ゲームスタジオ「スタジオ白亜研究室」のデビュー作「Fuwa!Fuwa!OmuriceSimulatorRoguelite」のデモ版をSteamで公開した。同スタジオは，ボカロPであり，自らアニ…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/036/G103641/20261218017/",
-    "published": "2026-12-18T14:35:42+09:00"
   }
 ]
