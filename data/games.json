@@ -166,6 +166,7 @@
     }
   },
   {
+    "cover": null,
     "id": 531912,
     "title": "Trinket!",
     "genre": "その他",
@@ -178,7 +179,7 @@
     "official": "https://www.igdb.com/games/trinket--1",
     "release": "2026-12-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -187,6 +188,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwzc.jpg",
     "id": 534196,
     "title": "单人卡牌狼人：私立爆狼学园",
     "genre": "ストラテジー",
@@ -201,7 +203,7 @@
     "official": "https://www.igdb.com/games/card-werewolf-buzzrow-academy",
     "release": "2026-12-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -210,6 +212,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codf1o.jpg",
     "id": 503209,
     "title": "Grisaia: Shuuketsu no Hyakka - Les Rassemblement Cent Fruits de la Grisaia",
     "genre": "その他",
@@ -223,7 +226,7 @@
     "official": "https://www.igdb.com/games/grisaia-shuuketsu-no-hyakka-les-rassemblement-cent-fruits-de-la-grisaia",
     "release": "2026-12-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -232,6 +235,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ssc.jpg",
     "id": 430638,
     "title": "Cast n Chill",
     "genre": "RPG",
@@ -249,7 +253,7 @@
     "official": "https://www.igdb.com/games/cast-n-chill",
     "release": "2026-12-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -258,6 +262,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob8xn.jpg",
     "id": 234564,
     "title": "Demon Turf",
     "genre": "アクション",
@@ -276,7 +281,7 @@
     "official": "https://www.igdb.com/games/demon-turf",
     "release": "2026-12-22",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -285,6 +290,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codeod.jpg",
     "id": 461798,
     "title": "Merge Match March",
     "genre": "パズル",
@@ -300,7 +306,7 @@
     "official": "https://www.igdb.com/games/merge-match-march",
     "release": "2026-12-23",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -309,6 +315,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobake.jpg",
     "id": 485698,
     "title": "Warhounds",
     "genre": "RPG",
@@ -323,7 +330,7 @@
     "official": "https://www.igdb.com/games/warhounds",
     "release": "2026-12-23",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -332,6 +339,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaju8.jpg",
     "id": 469059,
     "title": "Little Re-collector",
     "genre": "インディー",
@@ -345,7 +353,7 @@
     "official": "https://www.igdb.com/games/little-re-collector",
     "release": "2026-12-24",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -354,6 +362,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobrb0.jpg",
     "id": 494656,
     "title": "Raiden Fighters Jet Remix",
     "genre": "シューティング",
@@ -369,7 +378,7 @@
     "official": "https://www.igdb.com/games/raiden-fighters-jet-remix",
     "release": "2026-12-24",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -378,6 +387,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobrau.jpg",
     "id": 494652,
     "title": "Raiden Fighters Remix",
     "genre": "シューティング",
@@ -393,7 +403,7 @@
     "official": "https://www.igdb.com/games/raiden-fighters-remix",
     "release": "2026-12-24",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -402,6 +412,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobray.jpg",
     "id": 494654,
     "title": "Raiden Fighters 2 Remix",
     "genre": "シューティング",
@@ -417,7 +428,7 @@
     "official": "https://www.igdb.com/games/raiden-fighters-2-remix",
     "release": "2026-12-24",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -426,6 +437,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocdee.jpg",
     "id": 509549,
     "title": "Power Racing Bundle 4",
     "genre": "レース",
@@ -438,7 +450,7 @@
     "official": "https://www.igdb.com/games/power-racing-bundle-4",
     "release": "2026-12-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -447,6 +459,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyg3.jpg",
     "id": 535448,
     "title": "Iruvam",
     "genre": "アドベンチャー",
@@ -459,7 +472,7 @@
     "official": "https://www.igdb.com/games/iruvam",
     "release": "2026-12-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -468,6 +481,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coayvx.jpg",
     "id": 475422,
     "title": "Heavy Duty",
     "genre": "パズル",
@@ -482,7 +496,7 @@
     "official": "https://www.igdb.com/games/heavy-duty--1",
     "release": "2026-12-26",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -491,6 +505,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ul8.jpg",
     "id": 183520,
     "title": "Captain Nemo",
     "genre": "アドベンチャー",
@@ -506,7 +521,7 @@
     "official": "https://www.igdb.com/games/captain-nemo",
     "release": "2026-12-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -515,6 +530,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobd1k.jpg",
     "id": 412187,
     "title": "Ghost Keeper",
     "genre": "ストラテジー",
@@ -529,7 +545,7 @@
     "official": "https://www.igdb.com/games/ghost-keeper",
     "release": "2026-12-29",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -538,6 +554,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codewv.jpg",
     "id": 530628,
     "title": "The Sons of Bostan",
     "genre": "シューティング",
@@ -553,7 +570,7 @@
     "official": "https://www.igdb.com/games/the-sons-of-bostan",
     "release": "2026-12-30",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -562,6 +579,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctyc.jpg",
     "id": 516362,
     "title": "NonPlatonic Forms",
     "genre": "アドベンチャー",
@@ -576,7 +594,7 @@
     "official": "https://www.igdb.com/games/nonplatonic-forms",
     "release": "2026-12-30",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -585,6 +603,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcw5.jpg",
     "id": 469174,
     "title": "Mr Toilet",
     "genre": "シミュレーション",
@@ -599,7 +618,7 @@
     "official": "https://www.igdb.com/games/mr-toilet",
     "release": "2027-01-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -608,6 +627,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc15u.jpg",
     "id": 500795,
     "title": "血色鹿影",
     "genre": "アドベンチャー",
@@ -624,7 +644,7 @@
     "official": "https://www.igdb.com/games/curse-of-the-crimson-stag",
     "release": "2027-01-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -633,6 +653,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co925e.jpg",
     "id": 414393,
     "title": "Dungeons of Dreadrock 2: The Dead King's Secret",
     "genre": "パズル",
@@ -649,7 +670,7 @@
     "official": "https://www.igdb.com/games/dungeons-of-dreadrock-2-the-dead-kings-secret",
     "release": "2027-01-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -658,6 +679,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ho4.jpg",
     "id": 294009,
     "title": "Dungeons of Dreadrock",
     "genre": "パズル",
@@ -674,7 +696,7 @@
     "official": "https://www.igdb.com/games/dungeons-of-dreadrock",
     "release": "2027-01-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -683,6 +705,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6x9v.jpg",
     "id": 361146,
     "title": "Titan Quest II",
     "genre": "RPG",
@@ -697,7 +720,7 @@
     "official": "https://www.igdb.com/games/titan-quest-ii",
     "release": "2027-01-19",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -706,6 +729,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8f8a.jpg",
     "id": 407263,
     "title": "Polyaris",
     "genre": "シミュレーション",
@@ -718,7 +742,7 @@
     "official": "https://www.igdb.com/games/polyaris",
     "release": "2027-01-19",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -727,6 +751,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobjhp.jpg",
     "id": 458396,
     "title": "Shutter Story",
     "genre": "シミュレーション",
@@ -739,7 +764,7 @@
     "official": "https://www.igdb.com/games/shutter-story",
     "release": "2027-01-19",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -748,6 +773,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxq2.jpg",
     "id": 498522,
     "title": "Construction Simulator: Evolution",
     "genre": "シミュレーション",
@@ -762,7 +788,7 @@
     "official": "https://www.igdb.com/games/construction-simulator-evolution",
     "release": "2027-01-19",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -771,6 +797,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4up5.jpg",
     "id": 304438,
     "title": "Nitro Kid",
     "genre": "ストラテジー",
@@ -786,7 +813,7 @@
     "official": "https://www.igdb.com/games/nitro-kid",
     "release": "2027-01-19",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -795,6 +822,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobw6i.jpg",
     "id": 497601,
     "title": "Exaverse",
     "genre": "ストラテジー",
@@ -808,7 +836,7 @@
     "official": "https://www.igdb.com/games/exaverse",
     "release": "2027-01-19",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -817,6 +845,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wyg.jpg",
     "id": 447185,
     "title": "Deep Pixel Melancholy",
     "genre": "アドベンチャー",
@@ -829,7 +858,7 @@
     "official": "https://www.igdb.com/games/deep-pixel-melancholy",
     "release": "2027-01-19",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -838,6 +867,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5cey.jpg",
     "id": 289928,
     "title": "Burger Patrol",
     "genre": "パズル",
@@ -852,7 +882,7 @@
     "official": "https://www.igdb.com/games/burger-patrol",
     "release": "2027-01-19",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -861,6 +891,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co92r9.jpg",
     "id": 423072,
     "title": "Songs of Rats",
     "genre": "RPG",
@@ -877,7 +908,7 @@
     "official": "https://www.igdb.com/games/songs-of-rats",
     "release": "2027-01-19",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -886,6 +917,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7h9e.jpg",
     "id": 379615,
     "title": "Usual June",
     "genre": "アクション",
@@ -900,7 +932,7 @@
     "official": "https://www.igdb.com/games/usual-june",
     "release": "2027-01-20",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -909,6 +941,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wwk.jpg",
     "id": 347780,
     "title": "Portabellows",
     "genre": "アクション",
@@ -921,7 +954,7 @@
     "official": "https://www.igdb.com/games/portabellows",
     "release": "2027-01-20",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -930,6 +963,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3hem.jpg",
     "id": 259299,
     "title": "Storyteller",
     "genre": "アドベンチャー",
@@ -948,7 +982,7 @@
     "official": "https://www.igdb.com/games/storyteller--1",
     "release": "2027-01-20",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -957,6 +991,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co862m.jpg",
     "id": 277862,
     "title": "超时空地牢",
     "genre": "RPG",
@@ -971,7 +1006,7 @@
     "official": "https://www.igdb.com/games/enter-the-chronosphere",
     "release": "2027-01-20",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -980,6 +1015,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coby6w.jpg",
     "id": 392419,
     "title": "Cat Secretary",
     "genre": "RPG",
@@ -992,7 +1028,7 @@
     "official": "https://www.igdb.com/games/cat-secretary",
     "release": "2027-01-20",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1001,6 +1037,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coccvc.jpg",
     "id": 509112,
     "title": "Penguin Lifter",
     "genre": "シミュレーション",
@@ -1017,7 +1054,7 @@
     "official": "https://www.igdb.com/games/penguin-lifter",
     "release": "2027-01-20",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1026,6 +1063,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocmdp.jpg",
     "id": 511821,
     "title": "Monster Nursery",
     "genre": "音楽",
@@ -1042,7 +1080,7 @@
     "official": "https://www.igdb.com/games/monster-nursery",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1051,6 +1089,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coas70.jpg",
     "id": 412736,
     "title": "でびコネ",
     "genre": "アドベンチャー",
@@ -1065,7 +1104,7 @@
     "official": "https://www.igdb.com/games/devilconnection",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1074,6 +1113,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coblm1.jpg",
     "id": 303520,
     "title": "Calx",
     "genre": "アドベンチャー",
@@ -1089,7 +1129,7 @@
     "official": "https://www.igdb.com/games/calx",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1098,6 +1138,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc5n.jpg",
     "id": 448330,
     "title": "极限竞速：地平线6",
     "genre": "レース",
@@ -1112,7 +1153,7 @@
     "official": "https://www.igdb.com/games/forza-horizon-6",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1121,6 +1162,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobca4.jpg",
     "id": 486817,
     "title": "Forza Horizon 6: Premium Edition",
     "genre": "レース",
@@ -1135,7 +1177,7 @@
     "official": "https://www.igdb.com/games/forza-horizon-6-premium-edition",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1144,6 +1186,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co99zu.jpg",
     "id": 421877,
     "title": "Lelu",
     "genre": "パズル",
@@ -1158,7 +1201,7 @@
     "official": "https://www.igdb.com/games/lelu",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1167,6 +1210,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co63vd.jpg",
     "id": 277742,
     "title": "Crystals of Irm",
     "genre": "RPG",
@@ -1184,7 +1228,7 @@
     "official": "https://www.igdb.com/games/crystals-of-irm",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1193,6 +1237,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwji.jpg",
     "id": 447825,
     "title": "海蒂的馈赠：大山在呼唤",
     "genre": "シミュレーション",
@@ -1209,7 +1254,7 @@
     "official": "https://www.igdb.com/games/heidis-legacy-mountains-calling",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1218,6 +1263,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobh9c.jpg",
     "id": 387707,
     "title": "漩光奇旅：爭分奪秒",
     "genre": "アドベンチャー",
@@ -1235,7 +1281,7 @@
     "official": "https://www.igdb.com/games/whirlight-no-time-to-trip",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1244,6 +1290,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codev5.jpg",
     "id": 530572,
     "title": "Halloween Hellweave",
     "genre": "シューティング",
@@ -1257,7 +1304,7 @@
     "official": "https://www.igdb.com/games/halloween-hellweave",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1266,6 +1313,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobb10.jpg",
     "id": 404743,
     "title": "Demon Tides",
     "genre": "アクション",
@@ -1281,7 +1329,7 @@
     "official": "https://www.igdb.com/games/demon-tides",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1290,6 +1338,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaqvy.jpg",
     "id": 418359,
     "title": "Hark the Ghoul",
     "genre": "RPG",
@@ -1306,7 +1355,7 @@
     "official": "https://www.igdb.com/games/hark-the-ghoul",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1315,6 +1364,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coawdi.jpg",
     "id": 213351,
     "title": "Panzer Dragoon Zwei: Remake",
     "genre": "シューティング",
@@ -1330,7 +1380,7 @@
     "official": "https://www.igdb.com/games/panzer-dragoon-zwei-remake",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1339,6 +1389,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbvm.jpg",
     "id": 472335,
     "title": "Broken Sword: The Smoking Mirror - Reforged",
     "genre": "アドベンチャー",
@@ -1356,7 +1407,7 @@
     "official": "https://www.igdb.com/games/broken-sword-the-smoking-mirror-reforged",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1365,6 +1416,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9nl4.jpg",
     "id": 439609,
     "title": "Frostrail",
     "genre": "シミュレーション",
@@ -1377,7 +1429,7 @@
     "official": "https://www.igdb.com/games/frostrail",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1386,6 +1438,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrrd.jpg",
     "id": 515176,
     "title": "Dungeons & Dragons: Long Rest Tavern",
     "genre": "シミュレーション",
@@ -1398,7 +1451,7 @@
     "official": "https://www.igdb.com/games/dungeons-and-dragons-long-rest-tavern",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1407,6 +1460,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafsb.jpg",
     "id": 466585,
     "title": "Talaka",
     "genre": "アクション",
@@ -1423,7 +1477,7 @@
     "official": "https://www.igdb.com/games/talaka",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1432,6 +1486,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7pl.jpg",
     "id": 458807,
     "title": "Starfinder: Afterlight",
     "genre": "RPG",
@@ -1445,7 +1500,7 @@
     "official": "https://www.igdb.com/games/starfinder-afterlight",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1454,6 +1509,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgwg.jpg",
     "id": 445932,
     "title": "Beyond Enemy Lines: Vietnam",
     "genre": "シューティング",
@@ -1467,7 +1523,7 @@
     "official": "https://www.igdb.com/games/beyond-enemy-lines-vietnam",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1476,6 +1532,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzat.jpg",
     "id": 419345,
     "title": "Hawthorn",
     "genre": "RPG",
@@ -1488,7 +1545,7 @@
     "official": "https://www.igdb.com/games/hawthorn",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1497,6 +1554,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobmqy.jpg",
     "id": 411932,
     "title": "Solateria",
     "genre": "アドベンチャー",
@@ -1511,7 +1569,7 @@
     "official": "https://www.igdb.com/games/solateria",
     "release": "2027-01-21",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1520,6 +1578,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd3k.jpg",
     "id": 529398,
     "title": "Buy the Game, I Have a Gun 2: Online Open World",
     "genre": "格闘",
@@ -1536,7 +1595,7 @@
     "official": "https://www.igdb.com/games/buy-the-game-i-have-a-gun-2-online-open-world",
     "release": "2027-01-22",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1545,6 +1604,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9l70.jpg",
     "id": 436448,
     "title": "Ant Colony: Wild Forest",
     "genre": "ストラテジー",
@@ -1561,7 +1621,7 @@
     "official": "https://www.igdb.com/games/ant-colony-wild-forest",
     "release": "2027-01-22",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1570,6 +1630,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5qw.jpg",
     "id": 438685,
     "title": "列宁街小卖部",
     "genre": "シミュレーション",
@@ -1582,7 +1643,7 @@
     "official": "https://www.igdb.com/games/lenin-street-geek-shop",
     "release": "2027-01-22",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1591,6 +1652,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co79i3.jpg",
     "id": 362766,
     "title": "Janet DeMornay is a Slumlord (and a witch)",
     "genre": "パズル",
@@ -1605,7 +1667,7 @@
     "official": "https://www.igdb.com/games/janet-demornay-is-a-slumlord-and-a-witch",
     "release": "2027-01-22",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1614,6 +1676,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobca3.jpg",
     "id": 486816,
     "title": "Forza Horizon 6: Deluxe Edition",
     "genre": "レース",
@@ -1628,7 +1691,7 @@
     "official": "https://www.igdb.com/games/forza-horizon-6-deluxe-edition",
     "release": "2027-01-26",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1637,6 +1700,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coblt1.jpg",
     "id": 487425,
     "title": "新作学園RPG",
     "genre": "RPG",
@@ -1653,7 +1717,7 @@
     "official": "https://www.igdb.com/games/villion-code",
     "release": "2027-01-26",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1662,6 +1726,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaine.jpg",
     "id": 463945,
     "title": "Everything Is Crab",
     "genre": "RPG",
@@ -1681,7 +1746,7 @@
     "official": "https://www.igdb.com/games/everything-is-crab",
     "release": "2027-01-26",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1690,6 +1755,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9nre.jpg",
     "id": 439785,
     "title": "Voivod: The Nuclear Warrior",
     "genre": "シューティング",
@@ -1707,7 +1773,7 @@
     "official": "https://www.igdb.com/games/voivod-the-nuclear-warrior",
     "release": "2027-01-26",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1716,6 +1782,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc3yw.jpg",
     "id": 369682,
     "title": "Prison of Husks",
     "genre": "RPG",
@@ -1730,7 +1797,7 @@
     "official": "https://www.igdb.com/games/prison-of-husks",
     "release": "2027-01-27",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1739,6 +1806,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrzy.jpg",
     "id": 512682,
     "title": "Caladrius 2: Dark Element",
     "genre": "シューティング",
@@ -1753,7 +1821,7 @@
     "official": "https://www.igdb.com/games/caladrius-2-dark-element",
     "release": "2027-01-27",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1762,6 +1830,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coao2o.jpg",
     "id": 472243,
     "title": "Formido",
     "genre": "インディー",
@@ -1776,7 +1845,7 @@
     "official": "https://www.igdb.com/games/formido",
     "release": "2027-01-27",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1785,6 +1854,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9g3z.jpg",
     "id": 433047,
     "title": "歌兽经理",
     "genre": "RPG",
@@ -1801,7 +1871,7 @@
     "official": "https://www.igdb.com/games/rockbeasts",
     "release": "2027-01-27",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1810,6 +1880,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8pa6.jpg",
     "id": 365621,
     "title": "Hollow Home",
     "genre": "RPG",
@@ -1824,7 +1895,7 @@
     "official": "https://www.igdb.com/games/hollow-home",
     "release": "2027-01-27",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1833,6 +1904,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab61.jpg",
     "id": 462040,
     "title": "Tropico 7",
     "genre": "シミュレーション",
@@ -1848,7 +1920,7 @@
     "official": "https://www.igdb.com/games/tropico-7",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1857,6 +1929,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvjf.jpg",
     "id": 504058,
     "title": "Until Dawn 2",
     "genre": "アドベンチャー",
@@ -1869,7 +1942,7 @@
     "official": "https://www.igdb.com/games/until-dawn-2",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1878,6 +1951,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctkz.jpg",
     "id": 242911,
     "title": "Fate/Extra Record",
     "genre": "RPG",
@@ -1894,7 +1968,7 @@
     "official": "https://www.igdb.com/games/fate-slash-extra-record",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1903,6 +1977,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvjl.jpg",
     "id": 516173,
     "title": "Until Dawn 2: Digital Deluxe Edition",
     "genre": "アドベンチャー",
@@ -1915,7 +1990,7 @@
     "official": "https://www.igdb.com/games/until-dawn-2-digital-deluxe-edition",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1924,6 +1999,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocurw.jpg",
     "id": 516864,
     "title": "Fate/Extra Record: Limited Edition",
     "genre": "RPG",
@@ -1938,7 +2014,7 @@
     "official": "https://www.igdb.com/games/fate-slash-extra-record-limited-edition",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1947,6 +2023,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvge.jpg",
     "id": 508719,
     "title": "Metroid Ravenous",
     "genre": "シューティング",
@@ -1959,7 +2036,7 @@
     "official": "https://www.igdb.com/games/metroid-ravenous",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1968,6 +2045,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocwx7.jpg",
     "id": 518230,
     "title": "Metroid Ravenous: Special Edition",
     "genre": "シューティング",
@@ -1980,7 +2058,7 @@
     "official": "https://www.igdb.com/games/metroid-ravenous-special-edition",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -1989,6 +2067,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxvy.jpg",
     "id": 518824,
     "title": "Fate/Extra Record: Animate Limited Set",
     "genre": "RPG",
@@ -2003,7 +2082,7 @@
     "official": "https://www.igdb.com/games/fate-slash-extra-record-animate-limited-set",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2012,6 +2091,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocce4.jpg",
     "id": 167195,
     "title": "Witchbrook",
     "genre": "RPG",
@@ -2029,7 +2109,7 @@
     "official": "https://www.igdb.com/games/witchbrook",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2038,6 +2118,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs1w.jpg",
     "id": 515363,
     "title": "Virtual Encore",
     "genre": "アドベンチャー",
@@ -2051,7 +2132,7 @@
     "official": "https://www.igdb.com/games/virtual-encore",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2060,6 +2141,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lvq.jpg",
     "id": 349854,
     "title": "Mirth Island",
     "genre": "音楽",
@@ -2076,7 +2158,7 @@
     "official": "https://www.igdb.com/games/mirth-island",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2085,6 +2167,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa03o.jpg",
     "id": 444655,
     "title": "Warhammer 40,000: Dark Heresy",
     "genre": "RPG",
@@ -2101,7 +2184,7 @@
     "official": "https://www.igdb.com/games/warhammer-40000-dark-heresy",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2110,6 +2193,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobna4.jpg",
     "id": 394386,
     "title": "Harvest Cafe",
     "genre": "シミュレーション",
@@ -2126,7 +2210,7 @@
     "official": "https://www.igdb.com/games/harvest-cafe",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2135,6 +2219,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co99cs.jpg",
     "id": 405677,
     "title": "Monster Meals",
     "genre": "パズル",
@@ -2151,7 +2236,7 @@
     "official": "https://www.igdb.com/games/monster-meals",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2160,6 +2245,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobf3x.jpg",
     "id": 447123,
     "title": "Nioh 3",
     "genre": "RPG",
@@ -2174,7 +2260,7 @@
     "official": "https://www.igdb.com/games/nioh-3",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2183,6 +2269,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclii.jpg",
     "id": 511856,
     "title": "Seasons of Books and Keys",
     "genre": "アドベンチャー",
@@ -2196,7 +2283,7 @@
     "official": "https://www.igdb.com/games/seasons-of-books-and-keys",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2205,6 +2292,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coduxq.jpg",
     "id": 533115,
     "title": "Sidehand",
     "genre": "ストラテジー",
@@ -2218,7 +2306,7 @@
     "official": "https://www.igdb.com/games/sidehand",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2227,6 +2315,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobrca.jpg",
     "id": 494675,
     "title": "The 9th Dragon",
     "genre": "アドベンチャー",
@@ -2242,7 +2331,7 @@
     "official": "https://www.igdb.com/games/the-9th-dragon",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2251,6 +2340,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs5c.jpg",
     "id": 515444,
     "title": "Diss Diss Discussion",
     "genre": "アドベンチャー",
@@ -2264,7 +2354,7 @@
     "official": "https://www.igdb.com/games/diss-diss-discussion",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2273,6 +2363,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqim.jpg",
     "id": 514459,
     "title": "Ever After Again: A Stories Adventure",
     "genre": "RPG",
@@ -2287,7 +2378,7 @@
     "official": "https://www.igdb.com/games/ever-after-again-a-stories-adventure",
     "release": "2027-01-28",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2296,6 +2387,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coawls.jpg",
     "id": 479242,
     "title": "The Streamer's Alt Account Labyrinth",
     "genre": "RPG",
@@ -2310,7 +2402,7 @@
     "official": "https://www.igdb.com/games/the-streamers-alt-account-labyrinth",
     "release": "2027-01-29",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2319,6 +2411,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codl3g.jpg",
     "id": 290320,
     "title": "Tormentis",
     "genre": "RPG",
@@ -2334,7 +2427,7 @@
     "official": "https://www.igdb.com/games/tormentis",
     "release": "2027-01-29",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2343,6 +2436,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc2f.jpg",
     "id": 528677,
     "title": "Heal Me Faster",
     "genre": "RPG",
@@ -2358,7 +2452,7 @@
     "official": "https://www.igdb.com/games/heal-me-faster",
     "release": "2027-01-31",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2367,6 +2461,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcb4.jpg",
     "id": 241408,
     "title": "Zaos",
     "genre": "RPG",
@@ -2383,7 +2478,7 @@
     "official": "https://www.igdb.com/games/zaos",
     "release": "2027-02-01",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2392,6 +2487,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwwb.jpg",
     "id": 486440,
     "title": "Foxy Dumplings",
     "genre": "シミュレーション",
@@ -2411,7 +2507,7 @@
     "official": "https://www.igdb.com/games/foxy-dumplings",
     "release": "2027-02-01",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2420,6 +2516,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coazft.jpg",
     "id": 445099,
     "title": "Space Grunts: Chrono Shard",
     "genre": "RPG",
@@ -2440,7 +2537,7 @@
     "official": "https://www.igdb.com/games/space-grunts-chrono-shard",
     "release": "2027-02-01",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2449,6 +2546,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrge.jpg",
     "id": 514942,
     "title": "Elta: Defy All Gods",
     "genre": "アクション",
@@ -2463,7 +2561,7 @@
     "official": "https://www.igdb.com/games/elta-defy-all-gods",
     "release": "2027-02-02",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2472,6 +2570,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9pv7.jpg",
     "id": 441407,
     "title": "Tales of Tuscany",
     "genre": "RPG",
@@ -2489,7 +2588,7 @@
     "official": "https://www.igdb.com/games/tales-of-tuscany",
     "release": "2027-02-02",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2498,6 +2597,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxor.jpg",
     "id": 498225,
     "title": "Metro 2039",
     "genre": "シューティング",
@@ -2512,7 +2612,7 @@
     "official": "https://www.igdb.com/games/metro-2039",
     "release": "2027-02-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2521,6 +2621,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvj5.jpg",
     "id": 505445,
     "title": "Muramasa: Revenant Blades",
     "genre": "RPG",
@@ -2536,7 +2637,7 @@
     "official": "https://www.igdb.com/games/muramasa-revenant-blades",
     "release": "2027-02-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2545,6 +2646,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaax5.jpg",
     "id": 461830,
     "title": "He-Man and the Masters of the Universe: Dragon Pearl of Destruction",
     "genre": "アクション",
@@ -2562,7 +2664,7 @@
     "official": "https://www.igdb.com/games/he-man-and-the-masters-of-the-universe-dragon-pearl-of-destruction",
     "release": "2027-02-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2571,6 +2673,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvht.jpg",
     "id": 515836,
     "title": "Romancing SaGa 3: Destinies United",
     "genre": "RPG",
@@ -2587,7 +2690,7 @@
     "official": "https://www.igdb.com/games/romancing-saga-3-destinies-united",
     "release": "2027-02-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2596,6 +2699,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codebr.jpg",
     "id": 530190,
     "title": "Metro 2039: Deluxe Edition",
     "genre": "シューティング",
@@ -2610,7 +2714,7 @@
     "official": "https://www.igdb.com/games/metro-2039-deluxe-edition",
     "release": "2027-02-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2619,6 +2723,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co46de.jpg",
     "id": 252446,
     "title": "They Are Here: Alien Abduction Horror",
     "genre": "アドベンチャー",
@@ -2634,7 +2739,7 @@
     "official": "https://www.igdb.com/games/they-are-here-alien-abduction-horror",
     "release": "2027-02-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2643,6 +2748,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob084.jpg",
     "id": 435574,
     "title": "Curse Warrior",
     "genre": "RPG",
@@ -2658,7 +2764,7 @@
     "official": "https://www.igdb.com/games/curse-warrior--1",
     "release": "2027-02-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2667,6 +2773,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4rq5.jpg",
     "id": 297073,
     "title": "Sopa: Tale of the Stolen Potato",
     "genre": "アドベンチャー",
@@ -2683,7 +2790,7 @@
     "official": "https://www.igdb.com/games/sopa-tale-of-the-stolen-potato",
     "release": "2027-02-05",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2692,6 +2799,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4w9.jpg",
     "id": 227894,
     "title": "Wild Life",
     "genre": "RPG",
@@ -2704,7 +2812,7 @@
     "official": "https://www.igdb.com/games/wild-life",
     "release": "2027-02-08",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2713,6 +2821,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu3m.jpg",
     "id": 391446,
     "title": "Outward 2",
     "genre": "RPG",
@@ -2725,7 +2834,7 @@
     "official": "https://www.igdb.com/games/outward-2",
     "release": "2027-02-08",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2734,6 +2843,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ma.jpg",
     "id": 504707,
     "title": "Among Us Story: On Guard",
     "genre": "アドベンチャー",
@@ -2751,7 +2861,7 @@
     "official": "https://www.igdb.com/games/among-us-story-on-guard",
     "release": "2027-02-17",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2760,6 +2870,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctq3.jpg",
     "id": 487496,
     "title": "WheelMates",
     "genre": "パズル",
@@ -2774,7 +2885,7 @@
     "official": "https://www.igdb.com/games/wheelmates",
     "release": "2027-02-17",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2783,6 +2894,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc1qv.jpg",
     "id": 447977,
     "title": "Blades for Hire",
     "genre": "RPG",
@@ -2797,7 +2909,7 @@
     "official": "https://www.igdb.com/games/blades-for-hire",
     "release": "2027-02-17",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2806,6 +2918,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc6d.jpg",
     "id": 192550,
     "title": "Fable",
     "genre": "RPG",
@@ -2820,7 +2933,7 @@
     "official": "https://www.igdb.com/games/fable--1",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2829,6 +2942,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7iu.jpg",
     "id": 448210,
     "title": "女神异闻录４ Revival",
     "genre": "RPG",
@@ -2844,7 +2958,7 @@
     "official": "https://www.igdb.com/games/persona-4-revival",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2853,6 +2967,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc76e.jpg",
     "id": 505121,
     "title": "Persona 4 Revival: Limited Box",
     "genre": "RPG",
@@ -2865,7 +2980,7 @@
     "official": "https://www.igdb.com/games/persona-4-revival-limited-box",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2874,6 +2989,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc79q.jpg",
     "id": 505184,
     "title": "Persona 4 Revival: Digital Deluxe Edition",
     "genre": "RPG",
@@ -2888,7 +3004,7 @@
     "official": "https://www.igdb.com/games/persona-4-revival-digital-deluxe-edition",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2897,6 +3013,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3qx.jpg",
     "id": 507692,
     "title": "Fable: Premium Edition",
     "genre": "RPG",
@@ -2911,7 +3028,7 @@
     "official": "https://www.igdb.com/games/fable-premium-edition",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2920,6 +3037,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocaoh.jpg",
     "id": 507470,
     "title": "Persona 4 Revival: Digital Premium Edition",
     "genre": "RPG",
@@ -2934,7 +3052,7 @@
     "official": "https://www.igdb.com/games/persona-4-revival-digital-premium-edition",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2943,6 +3061,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9yqq.jpg",
     "id": 449047,
     "title": "Mr Magpie's Harmless Card Game",
     "genre": "ストラテジー",
@@ -2960,7 +3079,7 @@
     "official": "https://www.igdb.com/games/mr-magpies-harmless-card-game",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2969,6 +3088,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3o9w.jpg",
     "id": 249730,
     "title": "デスパーク2",
     "genre": "シューティング",
@@ -2985,7 +3105,7 @@
     "official": "https://www.igdb.com/games/death-park-2",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -2994,6 +3114,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codx64.jpg",
     "id": 534304,
     "title": "Monster Jam Mania",
     "genre": "レース",
@@ -3010,7 +3131,7 @@
     "official": "https://www.igdb.com/games/monster-jam-mania",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3019,6 +3140,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9sn.jpg",
     "id": 485020,
     "title": "Whisk",
     "genre": "アクション",
@@ -3036,7 +3158,7 @@
     "official": "https://www.igdb.com/games/whisk",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3045,6 +3167,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob3pt.jpg",
     "id": 461053,
     "title": "The Road of Dust and Sorrow",
     "genre": "パズル",
@@ -3061,7 +3184,7 @@
     "official": "https://www.igdb.com/games/the-road-of-dust-and-sorrow",
     "release": "2027-02-19",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3070,6 +3193,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockka.jpg",
     "id": 511355,
     "title": "Final Fantasy XIV: Evercold - Collector's Edition",
     "genre": "RPG",
@@ -3087,7 +3211,7 @@
     "official": "https://www.igdb.com/games/final-fantasy-xiv-evercold-collectors-edition",
     "release": "2027-02-23",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3096,6 +3220,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1q5.jpg",
     "id": 505457,
     "title": "Atelier Karia: The Night Kingdom & the Guide of Memories",
     "genre": "RPG",
@@ -3111,7 +3236,7 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3120,6 +3245,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuw4.jpg",
     "id": 516947,
     "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - GS Saikyou Galaxy Combo Set",
     "genre": "RPG",
@@ -3134,7 +3260,7 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-gs-saikyou-galaxy-combo-set",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3143,6 +3269,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuw7.jpg",
     "id": 516948,
     "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - Animate Limited Set",
     "genre": "その他",
@@ -3157,7 +3284,7 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-animate-limited-set",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3166,6 +3293,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuw9.jpg",
     "id": 516950,
     "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - Famitsu DX Pack",
     "genre": "RPG",
@@ -3180,7 +3308,7 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-famitsu-dx-pack",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3189,6 +3317,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuwa.jpg",
     "id": 516951,
     "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - Gamers Super Limited Edition",
     "genre": "RPG",
@@ -3203,7 +3332,7 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-gamers-super-limited-edition",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3212,6 +3341,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuwb.jpg",
     "id": 516952,
     "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - Rakuten Books Exclusive Set",
     "genre": "その他",
@@ -3226,7 +3356,7 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-rakuten-books-exclusive-set",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3235,6 +3365,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuwg.jpg",
     "id": 516957,
     "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - WonderGOO Original Limited Set",
     "genre": "その他",
@@ -3249,7 +3380,7 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-wondergoo-original-limited-set",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3258,6 +3389,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxvv.jpg",
     "id": 516942,
     "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - Premium Box",
     "genre": "RPG",
@@ -3272,7 +3404,7 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-premium-box",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3281,6 +3413,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuw2.jpg",
     "id": 516946,
     "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - Special Premium Box",
     "genre": "RPG",
@@ -3295,7 +3428,7 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-special-premium-box",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3304,6 +3437,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co234k.jpg",
     "id": 127304,
     "title": "Ys VIII: Lacrimosa of Dana",
     "genre": "RPG",
@@ -3322,7 +3456,7 @@
     "official": "https://www.igdb.com/games/ys-viii-lacrimosa-of-dana",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3331,6 +3465,7 @@
     }
   },
   {
+    "cover": null,
     "id": 526573,
     "title": "Azure Memoria",
     "genre": "アドベンチャー",
@@ -3344,7 +3479,7 @@
     "official": "https://www.igdb.com/games/azure-memoria",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3353,6 +3488,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9be.jpg",
     "id": 383543,
     "title": "D.C.5: Da Capo 5 Future Link",
     "genre": "アドベンチャー",
@@ -3367,7 +3503,7 @@
     "official": "https://www.igdb.com/games/d-dot-c-5-da-capo-5-future-link",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3376,6 +3512,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9o8.jpg",
     "id": 513757,
     "title": "Seeker Eye",
     "genre": "アドベンチャー",
@@ -3390,7 +3527,7 @@
     "official": "https://www.igdb.com/games/seeker-eye",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3399,6 +3536,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cody0z.jpg",
     "id": 494158,
     "title": "デモンキルデモン 〜黄泉1984〜",
     "genre": "RPG",
@@ -3414,7 +3552,7 @@
     "official": "https://www.igdb.com/games/demon-kill-demon-yomi-1984",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3423,6 +3561,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcbk.jpg",
     "id": 528955,
     "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - Amiami Limited Edition",
     "genre": "RPG",
@@ -3437,7 +3576,7 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-amiami-limited-edition",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3446,6 +3585,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcbr.jpg",
     "id": 528957,
     "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - 7net Limited 4-Pieces A6 Acrylic Plate Set",
     "genre": "RPG",
@@ -3459,7 +3599,7 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-7net-limited-4-pieces-a6-acrylic-plate-set",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3468,6 +3608,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfdy.jpg",
     "id": 530961,
     "title": "D.C.5: Da Capo 5 Future Link - Complete Limited Edition",
     "genre": "アドベンチャー",
@@ -3481,7 +3622,7 @@
     "official": "https://www.igdb.com/games/d-dot-c-5-da-capo-5-future-link-complete-limited-edition",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3490,6 +3631,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvi1.jpg",
     "id": 517312,
     "title": "Aria Blue I: Natsuoto",
     "genre": "アドベンチャー",
@@ -3504,7 +3646,7 @@
     "official": "https://www.igdb.com/games/aria-blue-i-natsuoto",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3513,6 +3655,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczhy.jpg",
     "id": 519921,
     "title": "Aria Blue I: Natsuoto - Famitsu DX Pack",
     "genre": "アドベンチャー",
@@ -3527,7 +3670,7 @@
     "official": "https://www.igdb.com/games/aria-blue-i-natsuoto-famitsu-dx-pack",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3536,6 +3679,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczhz.jpg",
     "id": 519922,
     "title": "Aria Blue I: Natsuoto - WonderGOO Original Limited Set",
     "genre": "アドベンチャー",
@@ -3550,7 +3694,7 @@
     "official": "https://www.igdb.com/games/aria-blue-i-natsuoto-wondergoo-original-limited-set",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3559,6 +3703,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27b3.jpg",
     "id": 182370,
     "title": "The Liar Princess and the Blind Prince",
     "genre": "アクション",
@@ -3576,7 +3721,7 @@
     "official": "https://www.igdb.com/games/the-liar-princess-and-the-blind-prince",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3585,6 +3730,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7hg.jpg",
     "id": 473609,
     "title": "The Detectorist Guild",
     "genre": "RPG",
@@ -3600,7 +3746,7 @@
     "official": "https://www.igdb.com/games/the-detectorist-guild",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3609,6 +3755,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co750a.jpg",
     "id": 243071,
     "title": "アイプラ",
     "genre": "音楽",
@@ -3622,7 +3769,7 @@
     "official": "https://www.igdb.com/games/idoly-pride",
     "release": "2027-03-01",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3631,6 +3778,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co68kf.jpg",
     "id": 303595,
     "title": "Meg's Monster",
     "genre": "RPG",
@@ -3650,7 +3798,7 @@
     "official": "https://www.igdb.com/games/megs-monster",
     "release": "2027-03-01",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3659,6 +3807,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77x.jpg",
     "id": 235993,
     "title": "State of Decay 3",
     "genre": "アドベンチャー",
@@ -3673,7 +3822,7 @@
     "official": "https://www.igdb.com/games/state-of-decay-3",
     "release": "2027-03-02",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3682,6 +3831,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y1a.jpg",
     "id": 447840,
     "title": "A Heavy Morning",
     "genre": "アドベンチャー",
@@ -3696,7 +3846,7 @@
     "official": "https://www.igdb.com/games/a-heavy-morning",
     "release": "2027-03-02",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3705,6 +3855,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y0s.jpg",
     "id": 448268,
     "title": "Arcane Eats",
     "genre": "ストラテジー",
@@ -3717,7 +3868,7 @@
     "official": "https://www.igdb.com/games/arcane-eats",
     "release": "2027-03-03",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3726,6 +3877,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrqa.jpg",
     "id": 503990,
     "title": "Clutch",
     "genre": "レース",
@@ -3740,7 +3892,7 @@
     "official": "https://www.igdb.com/games/clutch--1",
     "release": "2027-03-03",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3749,6 +3901,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6o3.jpg",
     "id": 504741,
     "title": "Trine 6: Together in Time",
     "genre": "アクション",
@@ -3765,7 +3918,7 @@
     "official": "https://www.igdb.com/games/trine-6-together-in-time",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3774,6 +3927,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzon.jpg",
     "id": 517174,
     "title": "Eternal Anima",
     "genre": "RPG",
@@ -3789,7 +3943,7 @@
     "official": "https://www.igdb.com/games/eternal-anima",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3798,6 +3952,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv9n.jpg",
     "id": 517196,
     "title": "Eternal Anima: Limited Edition",
     "genre": "RPG",
@@ -3811,7 +3966,7 @@
     "official": "https://www.igdb.com/games/eternal-anima-limited-edition",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3820,6 +3975,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjkb.jpg",
     "id": 505070,
     "title": "Wo Long 2: Wings of Ember",
     "genre": "RPG",
@@ -3835,7 +3991,7 @@
     "official": "https://www.igdb.com/games/wo-long-2-wings-of-ember",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3844,6 +4000,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9jco.jpg",
     "id": 366712,
     "title": "クレヨンしんちゃん『炭の町のシロ』",
     "genre": "シミュレーション",
@@ -3860,7 +4017,7 @@
     "official": "https://www.igdb.com/games/shin-chan-shiro-and-the-coal-town",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3869,6 +4026,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4x6z.jpg",
     "id": 243621,
     "title": "蠟筆小新 我與博士的暑假 ～永不結束的七日之旅～",
     "genre": "シミュレーション",
@@ -3886,7 +4044,7 @@
     "official": "https://www.igdb.com/games/shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3895,6 +4053,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvbb.jpg",
     "id": 517188,
     "title": "Next: The Portopia Serial Murder Case",
     "genre": "アドベンチャー",
@@ -3909,7 +4068,7 @@
     "official": "https://www.igdb.com/games/next-the-portopia-serial-murder-case",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3918,6 +4077,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd1m.jpg",
     "id": 489910,
     "title": "Living Dead Outbreak",
     "genre": "アドベンチャー",
@@ -3933,7 +4093,7 @@
     "official": "https://www.igdb.com/games/living-dead-outbreak",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3942,6 +4102,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codtn3.jpg",
     "id": 517186,
     "title": "Kirby and the World Beyond",
     "genre": "アクション",
@@ -3954,7 +4115,7 @@
     "official": "https://www.igdb.com/games/kirby-and-the-world-beyond",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3963,6 +4124,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrhe.jpg",
     "id": 514957,
     "title": "Acornia: Mirror Worlds",
     "genre": "シミュレーション",
@@ -3978,7 +4140,7 @@
     "official": "https://www.igdb.com/games/acornia-mirror-worlds",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -3987,6 +4149,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77y.jpg",
     "id": 504378,
     "title": "Cassette Beasts 2002",
     "genre": "RPG",
@@ -4003,7 +4166,7 @@
     "official": "https://www.igdb.com/games/cassette-beasts-2002",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4012,6 +4175,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codswp.jpg",
     "id": 379617,
     "title": "Windblown",
     "genre": "アクション",
@@ -4024,7 +4188,7 @@
     "official": "https://www.igdb.com/games/windblown",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4033,6 +4197,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ls.jpg",
     "id": 504690,
     "title": "Gundam Rogue Orbit",
     "genre": "シューティング",
@@ -4047,7 +4212,7 @@
     "official": "https://www.igdb.com/games/gundam-rogue-orbit",
     "release": "2027-03-05",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4056,6 +4221,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8bj0.jpg",
     "id": 405031,
     "title": "Petal Runner",
     "genre": "RPG",
@@ -4069,7 +4235,7 @@
     "official": "https://www.igdb.com/games/petal-runner",
     "release": "2027-03-08",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4078,6 +4244,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa6fy.jpg",
     "id": 457272,
     "title": "Frieda is Changing",
     "genre": "アドベンチャー",
@@ -4091,7 +4258,7 @@
     "official": "https://www.igdb.com/games/frieda-is-changing",
     "release": "2027-03-08",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4100,6 +4267,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxs3.jpg",
     "id": 534780,
     "title": "RockLeaf",
     "genre": "パズル",
@@ -4114,7 +4282,7 @@
     "official": "https://www.igdb.com/games/rockleaf",
     "release": "2027-03-08",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4123,6 +4291,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtwq.jpg",
     "id": 351059,
     "title": "Grave Seasons",
     "genre": "RPG",
@@ -4138,7 +4307,7 @@
     "official": "https://www.igdb.com/games/grave-seasons",
     "release": "2027-03-09",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4147,6 +4316,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa51x.jpg",
     "id": 455613,
     "title": "Trainwatch",
     "genre": "シミュレーション",
@@ -4160,7 +4330,7 @@
     "official": "https://www.igdb.com/games/trainwatch",
     "release": "2027-03-10",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4169,6 +4339,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9wp1.jpg",
     "id": 224209,
     "title": "Shadow of the Road",
     "genre": "RPG",
@@ -4181,7 +4352,7 @@
     "official": "https://www.igdb.com/games/shadow-of-the-road",
     "release": "2027-03-10",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4190,6 +4361,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9iu.jpg",
     "id": 460552,
     "title": "鬼灵精探 - Ghost Haunting",
     "genre": "アドベンチャー",
@@ -4204,7 +4376,7 @@
     "official": "https://www.igdb.com/games/ghost-haunting--1",
     "release": "2027-03-10",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4213,6 +4385,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7wq3.jpg",
     "id": 330366,
     "title": "勇闯死人谷：暗黑之日",
     "genre": "シミュレーション",
@@ -4229,7 +4402,7 @@
     "official": "https://www.igdb.com/games/into-the-dead-our-darkest-days",
     "release": "2027-03-10",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4238,6 +4411,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaxo.jpg",
     "id": 461840,
     "title": "Road Kings",
     "genre": "シミュレーション",
@@ -4252,7 +4426,7 @@
     "official": "https://www.igdb.com/games/road-kings",
     "release": "2027-03-11",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4261,6 +4435,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1cu.jpg",
     "id": 463980,
     "title": "さくなばーす",
     "genre": "シミュレーション",
@@ -4274,7 +4449,7 @@
     "official": "https://www.igdb.com/games/sakunaverse",
     "release": "2027-03-11",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4283,6 +4458,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0ti.jpg",
     "id": 520902,
     "title": "同类相连",
     "genre": "パズル",
@@ -4299,7 +4475,7 @@
     "official": "https://www.igdb.com/games/category-connections",
     "release": "2027-03-11",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4308,6 +4484,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocanl.jpg",
     "id": 435684,
     "title": "Phase Zero",
     "genre": "アドベンチャー",
@@ -4320,7 +4497,7 @@
     "official": "https://www.igdb.com/games/phase-zero--1",
     "release": "2027-03-11",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4329,6 +4506,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9u0b.jpg",
     "id": 418887,
     "title": "My Arms Are Longer Now",
     "genre": "アドベンチャー",
@@ -4344,7 +4522,7 @@
     "official": "https://www.igdb.com/games/my-arms-are-longer-now",
     "release": "2027-03-11",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4353,6 +4531,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod347.jpg",
     "id": 501496,
     "title": "The Talos Principle III",
     "genre": "パズル",
@@ -4367,7 +4546,7 @@
     "official": "https://www.igdb.com/games/the-talos-principle-iii",
     "release": "2027-03-11",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4376,6 +4555,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqbo.jpg",
     "id": 514355,
     "title": "Nautus",
     "genre": "アドベンチャー",
@@ -4388,7 +4568,7 @@
     "official": "https://www.igdb.com/games/nautus",
     "release": "2027-03-11",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4397,6 +4577,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7ol.jpg",
     "id": 505470,
     "title": "Nobunaga's Ambition: Hishou",
     "genre": "その他",
@@ -4412,7 +4593,7 @@
     "official": "https://www.igdb.com/games/nobunagas-ambition-hishou",
     "release": "2027-03-12",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4421,6 +4602,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvmm.jpg",
     "id": 517238,
     "title": "Tremble of Towers",
     "genre": "ストラテジー",
@@ -4434,7 +4616,7 @@
     "official": "https://www.igdb.com/games/tremble-of-towers",
     "release": "2027-03-16",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4443,6 +4625,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrhg.jpg",
     "id": 514961,
     "title": "Humankind II",
     "genre": "ストラテジー",
@@ -4455,7 +4638,7 @@
     "official": "https://www.igdb.com/games/humankind-ii",
     "release": "2027-03-16",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4464,6 +4647,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaoiz.jpg",
     "id": 241114,
     "title": "007 初露锋芒",
     "genre": "シューティング",
@@ -4479,7 +4663,7 @@
     "official": "https://www.igdb.com/games/007-first-light",
     "release": "2027-03-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4488,6 +4672,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv97.jpg",
     "id": 517180,
     "title": "The Apothecary Diaries: The False Imperial Brother",
     "genre": "パズル",
@@ -4503,7 +4688,7 @@
     "official": "https://www.igdb.com/games/the-apothecary-diaries-the-false-imperial-brother",
     "release": "2027-03-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4512,6 +4697,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6jz.jpg",
     "id": 464273,
     "title": "Xplorite",
     "genre": "アクション",
@@ -4527,7 +4713,7 @@
     "official": "https://www.igdb.com/games/xplorite",
     "release": "2027-03-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4536,6 +4722,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdu.jpg",
     "id": 438104,
     "title": "The Duskbloods",
     "genre": "その他",
@@ -4548,7 +4735,7 @@
     "official": "https://www.igdb.com/games/the-duskbloods",
     "release": "2027-03-18",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4557,6 +4744,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobcv5.jpg",
     "id": 487070,
     "title": "Super Battle Golf",
     "genre": "スポーツ",
@@ -4572,7 +4760,7 @@
     "official": "https://www.igdb.com/games/super-battle-golf",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4581,6 +4769,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxii.jpg",
     "id": 529424,
     "title": "恋爱，初次见面",
     "genre": "RPG",
@@ -4596,7 +4785,7 @@
     "official": "https://www.igdb.com/games/koihaji-loser-to-lover",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4605,6 +4794,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/code25.jpg",
     "id": 522359,
     "title": "Girls und Panzer: All-Star Tank Carnival",
     "genre": "シューティング",
@@ -4619,7 +4809,7 @@
     "official": "https://www.igdb.com/games/girls-und-panzer-all-star-tank-carnival",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4628,6 +4818,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9fi5.jpg",
     "id": 432314,
     "title": "Baptiste",
     "genre": "アドベンチャー",
@@ -4643,7 +4834,7 @@
     "official": "https://www.igdb.com/games/baptiste",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4652,6 +4843,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocbwh.jpg",
     "id": 508386,
     "title": "Sentimental Graffiti Re",
     "genre": "アドベンチャー",
@@ -4665,7 +4857,7 @@
     "official": "https://www.igdb.com/games/sentimental-graffiti-re",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4674,6 +4866,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgj4.jpg",
     "id": 531533,
     "title": "Sentimental Graffiti Re: Famitsu DX Pack",
     "genre": "アドベンチャー",
@@ -4687,7 +4880,7 @@
     "official": "https://www.igdb.com/games/sentimental-graffiti-re-famitsu-dx-pack",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4696,6 +4889,7 @@
     }
   },
   {
+    "cover": null,
     "id": 531534,
     "title": "Sentimental Graffiti Re: WonderGOO Original Limited Set",
     "genre": "アドベンチャー",
@@ -4709,7 +4903,7 @@
     "official": "https://www.igdb.com/games/sentimental-graffiti-re-wondergoo-original-limited-set",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4718,6 +4912,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgj7.jpg",
     "id": 531535,
     "title": "Sentimental Graffiti Re: Melonbooks Limited Edition",
     "genre": "アドベンチャー",
@@ -4731,7 +4926,7 @@
     "official": "https://www.igdb.com/games/sentimental-graffiti-re-melonbooks-limited-edition",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4740,6 +4935,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgj8.jpg",
     "id": 531536,
     "title": "Sentimental Graffiti Re: Animate Limited Set",
     "genre": "アドベンチャー",
@@ -4753,7 +4949,7 @@
     "official": "https://www.igdb.com/games/sentimental-graffiti-re-animate-limited-set",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4762,6 +4958,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codw8g.jpg",
     "id": 533759,
     "title": "Winning Post Dreams",
     "genre": "レース",
@@ -4777,7 +4974,7 @@
     "official": "https://www.igdb.com/games/winning-post-dreams",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4786,6 +4983,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6mf.jpg",
     "id": 504712,
     "title": "Mr. Records",
     "genre": "アクション",
@@ -4801,7 +4999,7 @@
     "official": "https://www.igdb.com/games/mr-records",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
@@ -4810,6 +5008,7 @@
     }
   },
   {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaohu.jpg",
     "id": 470130,
     "title": "Gungrave G.O.R.E: Blood Heat",
     "genre": "格闘",
@@ -4824,7 +5023,7 @@
     "official": "https://www.igdb.com/games/gungrave-g-dot-o-r-dot-e-blood-heat",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-19T03:42:54+09:00",
+    "checkedAt": "2026-12-19T14:05:39+09:00",
     "addedAt": "2026-12-19",
     "shops": {
       "amazon": null,
