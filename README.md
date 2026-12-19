@@ -71,3 +71,19 @@ node scripts/build-seo.mjs
 独自ドメインに移行するときは、`scripts/build-seo.mjs` 冒頭の `SITE_URL` を末尾に / を含む新しい公開 URL に変更し、上記コマンドで再生成してください。トップ、ゲームページ、サイトマップ、robots.txt をまとめて公開し、GitHub Pages のドメインと DNS も設定してください。現状のプロジェクト URL では robots.txt がドメイン直下にないため、移行時はドメイン直下に配置してください。
 
 Google Search Console への登録とサイトマップ送信は未実施です。
+
+## X投稿文の生成
+
+Node.js の標準ライブラリだけで、手動投稿用の文面を標準出力に表示します。X API による自動投稿は未実装です。日付を省略すると日本時間の今日を使います。
+
+```sh
+node scripts/post-x.mjs today 2026-12-21
+node scripts/post-x.mjs week 2026-12-21
+node scripts/post-x.mjs event 2026-12-15
+```
+
+- `today` は当日発売の最大4本、`week` は指定日から7日間の最大6本を掲載します。加重文字数が280を超える場合は掲載本数を減らします。区切り線より下は添付候補のカバー画像URL（最大4件）なので、本文だけをコピーしてください。
+- `event` は指定日から2日後までの手動登録イベントを1投稿ずつ区切って表示します。判定と表示には `data/events.json` の `start` の日付を使います。開催期間が登録されている場合は実際の終了日が `end` にあるため、投稿前に確認してください。
+- 対象がない場合は「対象なし」と表示します。
+
+サイトURLは `scripts/post-x.mjs` 冒頭の `SITE_URL` にあります。変更時は `scripts/build-seo.mjs` の同名定数と揃えてください。
