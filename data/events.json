@@ -144,6 +144,15 @@
     "official": "https://www.igdb.com/games/cast-n-chill"
   },
   {
+    "id": 455028,
+    "game": 455028,
+    "name": "DungeonBox 発売",
+    "type": "発売",
+    "start": "2026-12-21T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/dungeonbox"
+  },
+  {
     "id": 234564,
     "game": 234564,
     "name": "Demon Turf 発売",
@@ -268,42 +277,6 @@
     "start": "2026-12-30T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/nonplatonic-forms"
-  },
-  {
-    "id": 469174,
-    "game": 469174,
-    "name": "Mr Toilet 発売",
-    "type": "発売",
-    "start": "2027-01-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/mr-toilet"
-  },
-  {
-    "id": 500795,
-    "game": 500795,
-    "name": "血色鹿影 発売",
-    "type": "発売",
-    "start": "2027-01-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/curse-of-the-crimson-stag"
-  },
-  {
-    "id": 414393,
-    "game": 414393,
-    "name": "Dungeons of Dreadrock 2: The Dead King's Secret 発売",
-    "type": "発売",
-    "start": "2027-01-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dungeons-of-dreadrock-2-the-dead-kings-secret"
-  },
-  {
-    "id": 294009,
-    "game": 294009,
-    "name": "Dungeons of Dreadrock 発売",
-    "type": "発売",
-    "start": "2027-01-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dungeons-of-dreadrock"
   },
   {
     "id": 361146,
@@ -1089,31 +1062,22 @@
     "official": "https://www.igdb.com/games/outward-2"
   },
   {
-    "id": 504707,
-    "game": 504707,
-    "name": "Among Us Story: On Guard 発売",
+    "id": 505146,
+    "game": 505146,
+    "name": "Wardens of Avalon 発売",
     "type": "発売",
-    "start": "2027-02-17T00:00:00+09:00",
+    "start": "2027-02-09T00:00:00+09:00",
     "end": null,
-    "official": "https://www.igdb.com/games/among-us-story-on-guard"
+    "official": "https://www.igdb.com/games/wardens-of-avalon"
   },
   {
-    "id": 487496,
-    "game": 487496,
-    "name": "WheelMates 発売",
+    "id": 511819,
+    "game": 511819,
+    "name": "Rideshare \"Stimulator\" 発売",
     "type": "発売",
-    "start": "2027-02-17T00:00:00+09:00",
+    "start": "2027-02-09T00:00:00+09:00",
     "end": null,
-    "official": "https://www.igdb.com/games/wheelmates"
-  },
-  {
-    "id": 447977,
-    "game": 447977,
-    "name": "Blades for Hire 発売",
-    "type": "発売",
-    "start": "2027-02-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/blades-for-hire"
+    "official": "https://www.igdb.com/games/rideshare-stimulator"
   },
   {
     "id": 192550,
