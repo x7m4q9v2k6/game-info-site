@@ -58,7 +58,7 @@ async function fetchDates(today) {
   for (let i = 0; i < 4; i++) {
     const from = start + i * interval
     const batch = await post('https://api.igdb.com/v4/release_dates', `
-      fields date, human, date_format.format, region, platform.name, game.id, game.name, game.url, game.game_type, game.hypes,
+      fields date, human, date_format.format, region, platform.name, game.id, game.name, game.url, game.game_type, game.hypes, game.cover.image_id,
         game.genres.name, game.platforms.name, game.alternative_names.name, game.alternative_names.comment,
         game.involved_companies.company.name, game.involved_companies.developer, game.involved_companies.publisher;
       where date >= ${from} & date < ${from + interval};
@@ -90,11 +90,14 @@ function convert(rows, checkedAt) {
     const names = (game.platforms || []).map(p => platforms.get(p.name) || p.name)
     if (!names.some(name => targetPlatforms.has(name)) && (game.hypes ?? 0) < 5) continue
     const title = game.alternative_names?.find(a => /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u.test(a.name))?.name || game.name
+    const imageId = game.cover?.image_id
     const genre = game.genres?.[0]?.name
     const companies = game.involved_companies || []
     const company = role => companies.find(c => c[role] && c.company?.name)?.company.name
     if (!title?.trim() || new URL(game.url).protocol !== 'https:') throw Error('タイトルまたはURLが不正です')
     results.push({
+      cover: typeof imageId === 'string' && /^[A-Za-z0-9]+$/.test(imageId)
+        ? `https://images.igdb.com/igdb/image/upload/t_cover_big/${imageId}.jpg` : null,
       id: base + game.id, title, genre: genres.get(genre) || genre || 'その他',
       platforms: names,
       maker: company('publisher') || company('developer') || '不明',

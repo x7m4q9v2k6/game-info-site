@@ -17,6 +17,9 @@ function external(url, label) {
 }
 
 function metadata(title, description, url, schema) {
+  const images = schema.image ? `<meta property="og:image" content="${esc(schema.image)}">
+<meta name="twitter:image" content="${esc(schema.image)}">
+` : ''
   const json = JSON.stringify({'@context':'https://schema.org', ...schema, url})
     .replaceAll('<', '\\u003c')
   return `<title>${esc(title)}</title>
@@ -26,7 +29,7 @@ function metadata(title, description, url, schema) {
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="${schema['@type'] === 'WebSite' ? 'website' : 'article'}">
 <meta property="og:url" content="${esc(url)}">
-<meta name="twitter:card" content="summary">
+${images}<meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
 <script type="application/ld+json">${json}</script>`
@@ -46,11 +49,12 @@ function list(rows, render) {
 
 const eventDate = e => (e.type === 'イベント終了' ? e.end : e.start).slice(0,10)
 function page(g, url) {
+  const image = typeof g.cover === 'string' && g.cover.startsWith('https://images.igdb.com/') ? g.cover : undefined
   const release = `${g.release || '未定'}（${g.precision}）`
   const platforms = g.platforms.join('、')
   const head = metadata(`${g.title} 発売日・対応機種 | GamePort`,
     `『${g.title}』の発売日は${release}、対応機種は${platforms}、ジャンルは${g.genre}、メーカーは${g.maker}です。`, url,
-    {'@type':'VideoGame', name:g.title, genre:g.genre, gamePlatform:g.platforms,
+    {'@type':'VideoGame', name:g.title, image, genre:g.genre, gamePlatform:g.platforms,
       publisher:{'@type':'Organization', name:g.maker},
       datePublished:g.precision === '確定' && g.release ? g.release : undefined})
   const schedule = events.filter(e => e.game === g.id).sort((a,b) => eventDate(a).localeCompare(eventDate(b)))
@@ -68,7 +72,7 @@ dl{display:grid;grid-template-columns:6em 1fr;gap:.5rem}dt{font-weight:bold}dd{m
 </style></head><body>
 <nav><a href="../">GamePort トップ</a>　<a href="../?game=${g.id}">アプリで詳細を見る</a></nav>
 <main><h1>${esc(g.title)}</h1>
-<dl>
+${image ? `<img src="${esc(image)}" alt="${esc(g.title)}" width="180" style="max-width:100%">` : ''}<dl>
 <dt>発売日</dt><dd>${esc(release)}</dd>
 <dt>対応機種</dt><dd>${esc(platforms)}</dd>
 <dt>ジャンル</dt><dd>${esc(g.genre)}</dd>

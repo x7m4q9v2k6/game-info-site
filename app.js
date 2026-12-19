@@ -29,7 +29,11 @@ function eventRow(e){
 function card(g){
   const d=g.precision==='確定'?days(g.release):-1
   const upcoming=next(g.id)
-  return `<article><div><small>${dateLabel(g)}　${d>=0?d?'あと'+d+'日':'本日発売':''}</small>
+  const image=typeof g.cover==='string' && g.cover.startsWith('https://images.igdb.com/')
+    ? `<img src="${escapeHTML(g.cover)}" loading="lazy" alt="${escapeHTML(g.title)}" onerror="this.remove()">` : ''
+  return `<article class="game-card">
+    <div class="cover"><span aria-hidden="true">${escapeHTML([...g.title.trim()][0] || '?')}</span>${image}</div>
+    <div><small>${dateLabel(g)}　${d>=0?d?'あと'+d+'日':'本日発売':''}</small>
     <h3>${link(g.id)}</h3>${escapeHTML(g.platforms.join(' / '))} · ${money(g)}
     ${page===4?`<p>未読 ${unread(g.id)}件 · ${upcoming?stamp(upcoming.date).slice(0,10)+' '+upcoming.type:'予定なし'}</p>`:''}</div>${button(g.id)}</article>`
 }
