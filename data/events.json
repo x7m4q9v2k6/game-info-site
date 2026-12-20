@@ -243,6 +243,15 @@
     "official": "https://www.igdb.com/games/heavy-duty--1"
   },
   {
+    "id": 536994,
+    "game": 536994,
+    "name": "Little Avenues 発売",
+    "type": "発売",
+    "start": "2026-12-26T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/little-avenues"
+  },
+  {
     "id": 183520,
     "game": 183520,
     "name": "Captain Nemo 発売",
@@ -277,87 +286,6 @@
     "start": "2026-12-30T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/nonplatonic-forms"
-  },
-  {
-    "id": 361146,
-    "game": 361146,
-    "name": "Titan Quest II 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/titan-quest-ii"
-  },
-  {
-    "id": 407263,
-    "game": 407263,
-    "name": "Polyaris 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/polyaris"
-  },
-  {
-    "id": 458396,
-    "game": 458396,
-    "name": "Shutter Story 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/shutter-story"
-  },
-  {
-    "id": 498522,
-    "game": 498522,
-    "name": "Construction Simulator: Evolution 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/construction-simulator-evolution"
-  },
-  {
-    "id": 304438,
-    "game": 304438,
-    "name": "Nitro Kid 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/nitro-kid"
-  },
-  {
-    "id": 497601,
-    "game": 497601,
-    "name": "Exaverse 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/exaverse"
-  },
-  {
-    "id": 447185,
-    "game": 447185,
-    "name": "Deep Pixel Melancholy 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/deep-pixel-melancholy"
-  },
-  {
-    "id": 289928,
-    "game": 289928,
-    "name": "Burger Patrol 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/burger-patrol"
-  },
-  {
-    "id": 423072,
-    "game": 423072,
-    "name": "Songs of Rats 発売",
-    "type": "発売",
-    "start": "2027-01-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/songs-of-rats"
   },
   {
     "id": 379615,
@@ -1080,94 +1008,40 @@
     "official": "https://www.igdb.com/games/rideshare-stimulator"
   },
   {
-    "id": 192550,
-    "game": 192550,
-    "name": "Fable 発売",
+    "id": 516317,
+    "game": 516317,
+    "name": "Astonishia Story 発売",
     "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
+    "start": "2027-02-11T00:00:00+09:00",
     "end": null,
-    "official": "https://www.igdb.com/games/fable--1"
+    "official": "https://www.igdb.com/games/astonishia-story--1"
   },
   {
-    "id": 448210,
-    "game": 448210,
-    "name": "女神异闻录４ Revival 発売",
+    "id": 414389,
+    "game": 414389,
+    "name": "Let's Build a Dungeon 発売",
     "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
+    "start": "2027-02-11T00:00:00+09:00",
     "end": null,
-    "official": "https://www.igdb.com/games/persona-4-revival"
+    "official": "https://www.igdb.com/games/lets-build-a-dungeon"
   },
   {
-    "id": 505121,
-    "game": 505121,
-    "name": "Persona 4 Revival: Limited Box 発売",
+    "id": 519365,
+    "game": 519365,
+    "name": "Tideward 発売",
     "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
+    "start": "2027-02-11T00:00:00+09:00",
     "end": null,
-    "official": "https://www.igdb.com/games/persona-4-revival-limited-box"
+    "official": "https://www.igdb.com/games/tideward--2"
   },
   {
-    "id": 505184,
-    "game": 505184,
-    "name": "Persona 4 Revival: Digital Deluxe Edition 発売",
+    "id": 505412,
+    "game": 505412,
+    "name": "Spyder: Agent 8 発売",
     "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
+    "start": "2027-02-11T00:00:00+09:00",
     "end": null,
-    "official": "https://www.igdb.com/games/persona-4-revival-digital-deluxe-edition"
-  },
-  {
-    "id": 507692,
-    "game": 507692,
-    "name": "Fable: Premium Edition 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fable-premium-edition"
-  },
-  {
-    "id": 507470,
-    "game": 507470,
-    "name": "Persona 4 Revival: Digital Premium Edition 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/persona-4-revival-digital-premium-edition"
-  },
-  {
-    "id": 449047,
-    "game": 449047,
-    "name": "Mr Magpie's Harmless Card Game 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/mr-magpies-harmless-card-game"
-  },
-  {
-    "id": 249730,
-    "game": 249730,
-    "name": "デスパーク2 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/death-park-2"
-  },
-  {
-    "id": 534304,
-    "game": 534304,
-    "name": "Monster Jam Mania 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/monster-jam-mania"
-  },
-  {
-    "id": 485020,
-    "game": 485020,
-    "name": "Whisk 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/whisk"
+    "official": "https://www.igdb.com/games/spyder-agent-8"
   },
   {
     "id": 461053,
@@ -1177,6 +1051,15 @@
     "start": "2027-02-19T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/the-road-of-dust-and-sorrow"
+  },
+  {
+    "id": 192550,
+    "game": 192550,
+    "name": "Fable 発売",
+    "type": "発売",
+    "start": "2027-02-23T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/fable--1"
   },
   {
     "id": 511355,
