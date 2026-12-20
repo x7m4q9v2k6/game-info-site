@@ -1,5 +1,35 @@
 [
   {
+    "id": "rss-6bc9973df215976e55f1decd6a8c02292ca3f6b5eed0a2168c9a14bfc8441263",
+    "game": null,
+    "type": "その他",
+    "headline": "引いた1枚で攻撃回数が変わる。デッキ構築型RPG「ミリアサンズ」，カードバトルや箱庭型フィールドの探索を収めた約3分半の実機映像を公開",
+    "summary": "NYOTAGAMESは本日，デッキ構築型RPG「ミリアサンズ」の初となる実機映像を公開した。約3分半の映像には，3人のキャラクターが連携するターン制のカードバトルや，箱庭型フィールドの探索，必殺技の演出などが収められている。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/067/G106788/20261217003/",
+    "published": "2026-12-20T12:10:00+09:00"
+  },
+  {
+    "id": "rss-7566e4722c819666c422fd1249c4bef41ed78f4b745ad88b44c7f609db83d931",
+    "game": null,
+    "type": "その他",
+    "headline": "「シブヤスクランブルストーリーズ」にダンカンさん，伊藤さおりさん，増田雄一さんの出演が決定。12月19日より撮影直前クラウドファンディングを実施",
+    "summary": "ゲームデザイナー・イシイジロウ氏が手掛ける実写アドベンチャー「シブヤスクランブルストーリーズ」について，新たに出演キャスト3名が明らかになった。また，2027年に予定している本編撮影に向けた「撮影直前応援クラウドファンディング」がスタート…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/905/G090534/20261217053/",
+    "published": "2026-12-20T12:00:00+09:00"
+  },
+  {
+    "id": "rss-f94ca7ef50c09beffb9c320e84fc6964d7999222382444ccf53933047cf24153",
+    "game": null,
+    "type": "その他",
+    "headline": "不死の少女の記憶を追体験し，1000年にわたって隠されてきた真実に迫る。終末後の世界を描くSFアドベンチャー「1000xRESIST」，Epic Games Storeで無料配布中",
+    "summary": "EpicGamesは，PCゲーム配信プラットフォームEpicGamesStoreにて，「1000xRESIST」の無料配布を実施している。期間は2026年12月21日1：00まで。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/848/G084842/20261220001/",
+    "published": "2026-12-20T10:47:35+09:00"
+  },
+  {
     "id": "rss-76eccae22c290d49702c7bc474d8cf8aefa0234ffe9e4f42c5432a7dcf0754f2",
     "game": null,
     "type": "イベント・ガチャ",
@@ -568,35 +598,5 @@
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/916/G091619/20261218020/",
     "published": "2026-12-18T15:49:13+09:00"
-  },
-  {
-    "id": "rss-7dfc1ed3d47f8d1115058bef0e3e237d4e7bb191feb070be14611cd0fce1bdac",
-    "game": null,
-    "type": "その他",
-    "headline": "「The Game Awards 2026」のライブストリーム視聴者数は2億人超え。YouTubeでは前年比で54％増加",
-    "summary": "TheGameAwards公式は本日（2026年12月18日），12月11日に開催された「TheGameAwards2026」のライブストリーム視聴者数が2億人を突破し，過去最高記録を達成したことを明かした。今年はRockstarGame…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/758/G075801/20261218021/",
-    "published": "2026-12-18T15:32:05+09:00"
-  },
-  {
-    "id": "rss-55452226fd9f95754eac6f3ee22d03e1733db33ab5837374fa9841cb9770f4dd",
-    "game": null,
-    "type": "アップデート",
-    "headline": "「1666: Amsterdam」，初の大型アップデートを配信。17世紀のアムステルダムを舞台とした探索エリアが倍以上に拡張され，レンブラントも登場",
-    "summary": "PanacheDigitalGamesは，アクションADV「1666:Amsterdam」の早期アクセス版向けの初の大型アップデート（0.3.0）を配信した。探索エリアが倍以上に拡張され，音楽を操る新たな敵やオランダ絵画の巨匠レンブラント…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/013/G101369/20261218018/",
-    "published": "2026-12-18T14:49:36+09:00"
-  },
-  {
-    "id": "rss-af1b28ddcd26385091fd0f8df7b466b5efc615f88eece97589349ffeb18dc272",
-    "game": null,
-    "type": "発売",
-    "headline": "「Chill with You : Lo-Fi Story」，初のDLC「Room ＆ Cozy Activities Expansion」を本日発売。自由なペースで作業する新ステータスなどを追加",
-    "summary": "ネストピは本日，PC用ソフト「ChillwithYou:Lo-FiStory」初のDLC「Room＆CozyActivitiesExpansion」を発売した。本DLCでは，ゆったりと自由なペースで作業できる新ステータス「マイペース」と，…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/906/G090607/20261218011/",
-    "published": "2026-12-18T14:40:54+09:00"
   }
 ]
