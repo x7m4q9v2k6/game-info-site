@@ -108,51 +108,6 @@
     "official": "https://www.d3p.co.jp/edf_switch2/edf6/"
   },
   {
-    "id": 531912,
-    "game": 531912,
-    "name": "Trinket! 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/trinket--1"
-  },
-  {
-    "id": 534196,
-    "game": 534196,
-    "name": "单人卡牌狼人：私立爆狼学园 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/card-werewolf-buzzrow-academy"
-  },
-  {
-    "id": 503209,
-    "game": 503209,
-    "name": "Grisaia: Shuuketsu no Hyakka - Les Rassemblement Cent Fruits de la Grisaia 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/grisaia-shuuketsu-no-hyakka-les-rassemblement-cent-fruits-de-la-grisaia"
-  },
-  {
-    "id": 430638,
-    "game": 430638,
-    "name": "Cast n Chill 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/cast-n-chill"
-  },
-  {
-    "id": 455028,
-    "game": 455028,
-    "name": "DungeonBox 発売",
-    "type": "発売",
-    "start": "2026-12-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dungeonbox"
-  },
-  {
     "id": 234564,
     "game": 234564,
     "name": "Demon Turf 発売",
@@ -286,60 +241,6 @@
     "start": "2026-12-30T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/nonplatonic-forms"
-  },
-  {
-    "id": 379615,
-    "game": 379615,
-    "name": "Usual June 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/usual-june"
-  },
-  {
-    "id": 347780,
-    "game": 347780,
-    "name": "Portabellows 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/portabellows"
-  },
-  {
-    "id": 259299,
-    "game": 259299,
-    "name": "Storyteller 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/storyteller--1"
-  },
-  {
-    "id": 277862,
-    "game": 277862,
-    "name": "超时空地牢 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/enter-the-chronosphere"
-  },
-  {
-    "id": 392419,
-    "game": 392419,
-    "name": "Cat Secretary 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/cat-secretary"
-  },
-  {
-    "id": 509112,
-    "game": 509112,
-    "name": "Penguin Lifter 発売",
-    "type": "発売",
-    "start": "2027-01-20T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/penguin-lifter"
   },
   {
     "id": 511821,
@@ -1044,13 +945,58 @@
     "official": "https://www.igdb.com/games/spyder-agent-8"
   },
   {
-    "id": 461053,
-    "game": 461053,
-    "name": "The Road of Dust and Sorrow 発売",
+    "id": 447288,
+    "game": 447288,
+    "name": "Gunny Ascend 発売",
     "type": "発売",
-    "start": "2027-02-19T00:00:00+09:00",
+    "start": "2027-02-11T00:00:00+09:00",
     "end": null,
-    "official": "https://www.igdb.com/games/the-road-of-dust-and-sorrow"
+    "official": "https://www.igdb.com/games/gunny-ascend"
+  },
+  {
+    "id": 469843,
+    "game": 469843,
+    "name": "Demi and the Fractured Dream 発売",
+    "type": "発売",
+    "start": "2027-02-11T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/demi-and-the-fractured-dream"
+  },
+  {
+    "id": 447841,
+    "game": 447841,
+    "name": "There Are No Ghosts at the Grand 発売",
+    "type": "発売",
+    "start": "2027-02-11T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/there-are-no-ghosts-at-the-grand"
+  },
+  {
+    "id": 505123,
+    "game": 505123,
+    "name": "Company of Heroes: Definitive Edition 発売",
+    "type": "発売",
+    "start": "2027-02-11T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/company-of-heroes-definitive-edition"
+  },
+  {
+    "id": 481235,
+    "game": 481235,
+    "name": "Tomb Raider: Legacy of Atlantis 発売",
+    "type": "発売",
+    "start": "2027-02-12T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/tomb-raider-legacy-of-atlantis"
+  },
+  {
+    "id": 527207,
+    "game": 527207,
+    "name": "1000xResist: Deluxe Edition 発売",
+    "type": "発売",
+    "start": "2027-02-12T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/1000xresist-deluxe-edition"
   },
   {
     "id": 192550,
