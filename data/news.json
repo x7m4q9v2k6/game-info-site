@@ -1,5 +1,215 @@
 [
   {
+    "id": "rss-6bb116a818dc894d04ca5c330c30cb4207bc42dfa82c975faf8cae2c5db814c4",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "今年は“実力の若林”も参戦！ 「Shadowverse: Worlds Beyond」，期間限定イベント“シャドウトゥースの伝説 II”を開催中",
+    "summary": "Cygamesは2026年12月20日，デジタルカードゲーム「Shadowverse:WorldsBeyond」にて，期間限定イベント「シャドウトゥースの伝説II」を開始した。本イベントは，2025年12月に開催され，オードリー・春日さん…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/760/G076035/20261221024/",
+    "published": "2026-12-21T16:09:11+09:00"
+  },
+  {
+    "id": "rss-e3962312abc031d267e099400d728320d82efc4b10ddb99ace1a9e54e54dc927",
+    "game": null,
+    "type": "発売",
+    "headline": "「DayZ」の生みの親が率いるRocketWerkz，潜水艦運営シム「Torpedia」を新ストア「Ahwoo」で先行販売",
+    "summary": "「DayZ」の生みの親，ディーン・ホール氏が率いるRocketWerkzは，潜水艦運営シミュレーション「Torpedia」のα版を発売した。Steamに先駆け，同氏が立ち上げたPCゲーム販売プラットフォーム「Ahwoo」での提供となる。同…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/068/G106877/20261221022/",
+    "published": "2026-12-21T15:38:30+09:00"
+  },
+  {
+    "id": "rss-9acd955dae10316ebbc2a107cb840f531e1aeda2a69d0179f1a6b6d98db779e7",
+    "game": null,
+    "type": "その他",
+    "headline": "任天堂，AIを活用したゲームデータの圧縮技術を特許出願。ゲームソフトの容量削減とロード時間の短縮を両立させる狙い",
+    "summary": "任天堂が米国で特許出願した，AIを活用したデータ圧縮技術の詳細が2026年12月17日に公開された。ゲームを構成するファイルごとに専用のAIモデルを用意し，ゲームソフトの容量削減とロード時間の短縮を両立させるのが狙いだ。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/991/G999101/20261221020/",
+    "published": "2026-12-21T15:32:35+09:00"
+  },
+  {
+    "id": "rss-ac41573db9848f721941d378f9e00bbd07538b2128bba3be8efea6b583bb12e1",
+    "game": null,
+    "type": "その他",
+    "headline": "「STRANGER THAN HEAVEN」，「SEGA Account」連携特典の情報を公開",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/865/G086590/20261221021/",
+    "published": "2026-12-21T15:32:22+09:00"
+  },
+  {
+    "id": "rss-2e752a1222f7d4108e581f5ca3f9c39c91e6f1d83cc543787b9e36322d695b4e",
+    "game": null,
+    "type": "その他",
+    "headline": "「ソニックレーシング クロスワールド」がセガの「Winter Sale」に登場",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/918/G091863/20261221019/",
+    "published": "2026-12-21T15:11:43+09:00"
+  },
+  {
+    "id": "rss-9cde0c0152d1f57df70f74fe83ea530de5c1385b58be763e7afe6b0c6afb635c",
+    "game": null,
+    "type": "アップデート",
+    "headline": "PC版「gogh: Focus with Your Avatar」，大型無料アップデートを実施。お気に入りのアバターをデスクトップに表示できるモードが追加",
+    "summary": "ambrは本日，PC版「gogh:FocuswithYourAvatar」の大型無料アップデートを実施した。今回のアップデートでは，新たに「デスクトップコンパニオンモード」と「GuestPass（無料版）」が登場した。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/855/G085573/20261221015/",
+    "published": "2026-12-21T15:08:33+09:00"
+  },
+  {
+    "id": "rss-79268f81d4cc5677d69b8bb5de8959e050d49bca8fae7a0177e1750caadcb984",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "「ソニック」とティンバーランドが再びコラボ。35周年記念商品を展開",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/991/G999106/20261221016/",
+    "published": "2026-12-21T14:41:47+09:00"
+  },
+  {
+    "id": "rss-7a0ff4f662718ac1b2b8b78b9eb84b26895e4b928792d6a069656e78f769ac61",
+    "game": null,
+    "type": "その他",
+    "headline": "「Myst」の生みの親，ランド・ミラー氏が引退へ。設立40周年を迎えるCyan Worldsは新体制で新作開発を継続",
+    "summary": "1990年代にCD-ROMの普及を後押しした「Myst」の生みの親，ランド・ミラー氏が2027年1月1日付でCyanWorldsのCEOを退任し，引退する。設立40周年を迎える同スタジオは新体制のもと，「Myst」の世界を舞台にした新作の…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/999/G999905/20261221017/",
+    "published": "2026-12-21T14:30:00+09:00"
+  },
+  {
+    "id": "rss-c170a6c2cca9fd9c810624a25cf8ef0c83f24795dd7b66f97ddc2babe0afeeae",
+    "game": null,
+    "type": "その他",
+    "headline": "「プロセカ」，「ダンサーインザバニー」セカイver.のフルサイズ2DMVを公開中",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/476/G047609/20261221014/",
+    "published": "2026-12-21T14:09:21+09:00"
+  },
+  {
+    "id": "rss-fe0b0b11bf7d49690c69d3accbfe0491634de1d69fa7dc2e406a6c355c2582db",
+    "game": null,
+    "type": "その他",
+    "headline": "「ぷよぷよテトリス」シリーズ，全世界累計400万本販売を達成",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/409/G040939/20261221012/",
+    "published": "2026-12-21T13:55:53+09:00"
+  },
+  {
+    "id": "rss-f0b14353b3875f421c537dbfde26ddbde2a2e26c17bfd728bdd0fdda00cf392a",
+    "game": null,
+    "type": "その他",
+    "headline": "秋本 治氏考案の新キャラクター「アイ」が両さんの相棒に。「こちら葛飾区亀有公園前派出所〜両さんの商店街物語〜」の最新情報を公開",
+    "summary": "集英社ゲームズは2026年12月20日，「こちら葛飾区亀有公園前派出所〜両さんの商店街物語〜」の最新情報を公開した。原作者の秋本治氏が考案したオリジナルキャラクター「アイ」が両さんの相棒として登場するほか，建設可能な施設や登場キャラクター…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/970/G097080/20261221013/",
+    "published": "2026-12-21T13:52:54+09:00"
+  },
+  {
+    "id": "rss-3a50125edcdf05610d0762e9128120eeb4358399eed0b0f89ac3b6e867ff3f0d",
+    "game": null,
+    "type": "その他",
+    "headline": "死体から切り取った肉でサンドイッチを作り，ゾンビを働かせて生産の自動化を図る。墓場管理シム「Graveyard Keeper」，Epic Games Storeで無料配布中",
+    "summary": "EpicGamesは，PCゲーム配信プラットフォームEpicGamesStoreにて，「GraveyardKeeper」の無料配布を実施している。期間は2026年12月22日1：00まで。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/417/G041728/20261221011/",
+    "published": "2026-12-21T13:15:49+09:00"
+  },
+  {
+    "id": "rss-4201300b2729ca2f0c4624b9ddc29ca42ad43749e9598d61213326480c726b34",
+    "game": null,
+    "type": "セール",
+    "headline": "オトメイトの24タイトルが対象のセール「HOLIDAY SALE（ホリデーセール）」，本日開始。最大50％オフ",
+    "summary": "アイディアファクトリーは本日，オトメイトの24タイトルが最大50％オフで購入できる「HOLIDAYSALE（ホリデーセール）」を開始した。本セールでは，Switch用ソフト「燃えよ！乙女道士〜華遊恋語〜」「冬園サクリフィス」が初めてセール…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/432/G043261/20261221009/",
+    "published": "2026-12-21T13:13:38+09:00"
+  },
+  {
+    "id": "rss-d383624a13fdc8fc01505d65e23a4f340ade8608ed899eb54bd421c21d3bd968",
+    "game": null,
+    "type": "その他",
+    "headline": "「グランブルーファンタジー」，本日14：00にサービス再開予定。約2週間のメンテナンスに対するお詫びと補てんで宝晶石計1万4700個などを用意",
+    "summary": "Cygamesは本日，緊急メンテナンスが続いている「グランブルーファンタジー」のサービスを14：00に再開する予定だと改めて告知した。長期にわたるメンテナンスに対するお詫びと補てんの内容も明らかになり，計1万4700個の宝晶石やヒヒイロカ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/238/G023885/20261221010/",
+    "published": "2026-12-21T13:04:44+09:00"
+  },
+  {
+    "id": "rss-01278fbc501290ff7a5623416a871b3594260dc49a9b3731812a8575e05ddc50",
+    "game": null,
+    "type": "発売",
+    "headline": "「PUKEY GODDESS SHOT TRICK」，リリースから12日で累計販売本数が300万本を突破。12月13日の200万本達成から1週間で，さらに100万本を積み上げた",
+    "summary": "アライアンス・アーツは2026年12月20日，悪魔と魂を賭けて飲み比べる「PUKEYGODDESSSHOTTRICK」の累計販売本数が300万本を突破したと発表した。リリースからわずか12日での達成となった。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/002/G100266/20261221007/",
+    "published": "2026-12-21T12:43:43+09:00"
+  },
+  {
+    "id": "rss-7f582106109d313a3b87f308c20ff8848103395c18bee376a5a135b6ecf9ad1f",
+    "game": null,
+    "type": "アップデート",
+    "headline": "早期アクセス中の「The Last Caretaker」が10回目の大型アップデート。2027年春の正式リリースに向けて進化を続ける海洋サバイバル",
+    "summary": "フィンランドのChannel37は，海洋サバイバル「TheLastCaretaker」の大型アップデート「ProjectCrossing」を配信した。早期アクセス開始から約1年で10回目となり，Steamでの総プレイ時間は推計2500万時…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/950/G095076/20261221008/",
+    "published": "2026-12-21T12:27:13+09:00"
+  },
+  {
+    "id": "rss-463d12b58457e93a9c94c5c57c9ef9f597c262a773147e2ebc5492cf481aad44",
+    "game": null,
+    "type": "その他",
+    "headline": "「呪術廻戦 RUMBLE: SURVIVATON」，新たなプレイアブルキャラクター「パンダ」「東堂 葵」を発表",
+    "summary": "集英社ゲームズは2026年12月19日，サバイバーズロワイアルゲーム「呪術廻戦RUMBLE:SURVIVATON」の新たなプレイアブルキャラクター「パンダ」「東堂葵」を発表した。本作は，ゴシックホラーカジュアルゲーム「VampireSur…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/015/G101555/20261221003/",
+    "published": "2026-12-21T12:10:25+09:00"
+  },
+  {
+    "id": "rss-8a946e50d3320af5ea6737a4097e22f00b7a3eef139990cf3cc97a630adf3836",
+    "game": null,
+    "type": "その他",
+    "headline": "「続ポートピア連続殺人事件:忘却の埋葬」，主題歌は三浦大知さんと清塚信也さんによる「Abandon Oblivion」に決定。清塚さんは声優にも初挑戦",
+    "summary": "ジー・モードは本日，「続ポートピア連続殺人事件:忘却の埋葬」の主題歌が，三浦大知さんと清塚信也さんによる書き下ろし楽曲「AbandonOblivion」に決定したと発表した。本作の音楽を手掛ける清塚さんは，「スナックぱる」のマスター役で声…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/041/G104110/20261218051/",
+    "published": "2026-12-21T12:00:00+09:00"
+  },
+  {
+    "id": "rss-7e9640a6db23f57530f896c4edb5d82e63a3c00bb702ef384ebbf5c5680fb680",
+    "game": null,
+    "type": "その他",
+    "headline": "「封神演義 逆命承天」，藤崎 竜氏が描き下ろした新ボス「龍王」を公開。太公望の弟子となる主人公・桃辰役は戸谷菊之介さんに",
+    "summary": "集英社ゲームズは2026年12月19日，ローグライトアクション「封神演義逆命承天」の最新情報を公開した。原作者の藤崎竜氏が描き下ろした新ボス「龍王」が，封神計画後の人間界を脅かす存在として登場する。主人公の桃辰役を戸谷菊之介さんが務めるこ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/041/G104118/20261221004/",
+    "published": "2026-12-21T11:42:53+09:00"
+  },
+  {
+    "id": "rss-8821fa5affd93666421deb88c522b42ddc5321560229cb4a22ee1ee4a68dadbc",
+    "game": null,
+    "type": "その他",
+    "headline": "全部は引き受けない。発足5年を迎えたTencentのLevel Infiniteはスタジオが求めるぶんだけ手を貸す［インタビュー］",
+    "summary": "TencentのゲームパブリッシングブランドであるLevelInfiniteが，2021年12月の発足から5年を迎えた。モバイルゲームを中心に始まったラインナップは，PCや家庭用ゲーム機にも広がっている。同ブランドのマーケティングを統括す…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/607/G060786/20261217033/",
+    "published": "2026-12-21T11:15:00+09:00"
+  },
+  {
+    "id": "rss-1ed93d44b90c78d1c6a137de38831a320584e4de86705e5caa575bdb96fee64a",
+    "game": null,
+    "type": "その他",
+    "headline": "歴代の忍から3人を選んで小隊を組み，勝ち抜き戦に挑む。新作スマホゲーム「NARUTO 忍者デュエル」，2027年に全世界で配信予定",
+    "summary": "バンダイナムコエンターテインメントは2026年12月19日，新作スマホゲーム「NARUTO忍者デュエル」を2027年に全世界で配信すると発表した。歴代の忍から3人を選んで小隊を組み，1対1の勝ち抜き戦に挑む作品だ。ストーリーモードや協力プ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/068/G106862/20261221002/",
+    "published": "2026-12-21T10:53:06+09:00"
+  },
+  {
     "id": "rss-246b3a9477d405aa66fe26650265347ce6ce468d599b1f2b665f26f2b23b7efa",
     "game": null,
     "type": "発売",
@@ -10,16 +220,6 @@
     "published": "2026-12-21T08:00:00+09:00"
   },
   {
-    "id": "rss-f1e55e03136c4cdf671aa04e69c2cedce9d5926ee6af4194751d1d6885cc807f",
-    "game": null,
-    "type": "イベント・ガチャ",
-    "headline": "4Gamerの1週間を振り返る「Weekly 4Gamer」，2026年12月14日〜12月20日",
-    "summary": "2026年12月14日〜12月20日，4Gamerに掲載された記事は276本でした。2026年もそろそろ終わりですが，先週もゲームのレビューやイベントレポートなど，年末おかまいなしで多数の記事を掲載しました。そんな4Gamerと世界のゲー…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/040/G004099/20261220002/",
-    "published": "2026-12-21T07:00:00+09:00"
-  },
-  {
     "id": "rss-7575846c447be21d0edb9ffd1a9ccb30937109985efc3da4ebf71138befee0d8",
     "game": null,
     "type": "その他",
@@ -27,6 +227,16 @@
     "summary": "「グランド・セフト・オートVI」が記録的なヒットを飛ばし，ゲーム市場がさらなる成長を遂げた2026年。一方で，華やかな数字の陰では，レイオフやスタジオの閉鎖，プレイヤーのための企業努力が投資家から評価されないといった事態も生じている。20…",
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/036/G003691/20261218023/",
+    "published": "2026-12-21T07:00:00+09:00"
+  },
+  {
+    "id": "rss-f1e55e03136c4cdf671aa04e69c2cedce9d5926ee6af4194751d1d6885cc807f",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "4Gamerの1週間を振り返る「Weekly 4Gamer」，2026年12月14日〜12月20日",
+    "summary": "2026年12月14日〜12月20日，4Gamerに掲載された記事は276本でした。2026年もそろそろ終わりですが，先週もゲームのレビューやイベントレポートなど，年末おかまいなしで多数の記事を掲載しました。そんな4Gamerと世界のゲー…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/040/G004099/20261220002/",
     "published": "2026-12-21T07:00:00+09:00"
   },
   {
@@ -388,215 +598,5 @@
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/068/G106853/20261218049/",
     "published": "2026-12-18T20:47:02+09:00"
-  },
-  {
-    "id": "rss-47f35a5c1c7890dfdf3f73db3fc13f20d241b31525c317f374a4e698655529a7",
-    "game": null,
-    "type": "その他",
-    "headline": "「龍が如く」シリーズ，ゲーム配信者応援プロジェクトの最終結果を発表",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/947/G094758/20261218050/",
-    "published": "2026-12-18T20:38:26+09:00"
-  },
-  {
-    "id": "rss-c93dbbc4b281c3d002b90d25696740216422735e6a0e0e619ad2d312f1a620a2",
-    "game": null,
-    "type": "その他",
-    "headline": "「Football Manager 27」に新マルチプレイモード「シャッフルドラフト」が登場",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/037/G103744/20261218047/",
-    "published": "2026-12-18T20:29:51+09:00"
-  },
-  {
-    "id": "rss-517601765a6177d927d24a866d98ac451acf79103651e8945d9fc0f0b6c3dad9",
-    "game": null,
-    "type": "その他",
-    "headline": "「アセンドトゥゼロ」，エンドゲームコンテンツ「ZERO 次元」を追加",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/890/G089012/20261218048/",
-    "published": "2026-12-18T20:28:30+09:00"
-  },
-  {
-    "id": "rss-720a1c4aabf764853c56ef279d64855725bd7d49cce5b2d97192a16c4e5bf277",
-    "game": null,
-    "type": "その他",
-    "headline": "「ウマ娘 プリティーダービー」の「ライスシャワー キャストドール」，受注を12月29日18：00に開始。価格は15万9500円（税込・送料別）",
-    "summary": "ボーダレスは本日，育成シミュレーションゲーム「ウマ娘プリティーダービー」の「ライスシャワーキャストドール」について，受注を2026年12月29日18：00から開始すると発表した。価格は15万9500円（税込・送料別）。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/414/G041434/20261218043/",
-    "published": "2026-12-18T20:27:24+09:00"
-  },
-  {
-    "id": "rss-c565610c452c49eac48f9e900a070e281f08d50cef26b92a2ffa7e294f51153b",
-    "game": null,
-    "type": "その他",
-    "headline": "「ロマンシング サガ3 デスティニーユナイテッド」，ミカエル編のマスコンバットに模擬戦を追加。国政パート「施政」は廃止に",
-    "summary": "スクウェア・エニックスは本日，RPG「ロマンシングサガ3デスティニーユナイテッド」の最新情報を公開した。ミカエル編の国政パート「施政」が廃止され，軍事要素の一部が集団戦闘「マスコンバット」に組み込まれる。模擬戦も追加されるほか，四魔貴族と…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/041/G104129/20261218039/",
-    "published": "2026-12-18T20:09:16+09:00"
-  },
-  {
-    "id": "rss-78b833eece9708c9a87ce1994415b9ea4735de24ec03a14fb71c078767ee29b1",
-    "game": null,
-    "type": "発売",
-    "headline": "「ファンタシースター」，40周年を記念した記録全集の発売が決定",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/521/G052100/20261218046/",
-    "published": "2026-12-18T20:07:02+09:00"
-  },
-  {
-    "id": "rss-95e45e280f91a7b5c28605c1e4f74f26fff0a5fa5000a343e9328a201145f35d",
-    "game": null,
-    "type": "その他",
-    "headline": "「トータルウォー：ウォーハンマー40,000」と「トータルウォー：メディーバル3」の最新情報が公開に",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/968/G096877/20261218042/",
-    "published": "2026-12-18T20:06:42+09:00"
-  },
-  {
-    "id": "rss-f80dc898891f739cc6f64b92d17e33d7e13763ff58b99c37ac8b3710a58e0eb2",
-    "game": null,
-    "type": "発売",
-    "headline": "壊滅したパリでグロテスクな悪魔たちと戦うローグライトTPS「Armatus」のローンチトレイラーが公開に。発売は2027年1月8日",
-    "summary": "Fictionsは本日（2026年12月18日），開発中の新作タイトル「Armatus」のローンチトレイラーを公開した。トレイラーには，壊滅したパリで待ち受ける強大でグロテスクな悪魔たちと戦う様子が収録されている。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/014/G101446/20261218041/",
-    "published": "2026-12-18T20:00:30+09:00"
-  },
-  {
-    "id": "rss-305fc4c1c6a7c61038e3d4a26c8376026f35c45c5c217a46f7e4b4663ac8735e",
-    "game": null,
-    "type": "その他",
-    "headline": "セガ，光吉猛修氏が選曲したプレイリストを公開",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/991/G999109/20261218045/",
-    "published": "2026-12-18T20:00:23+09:00"
-  },
-  {
-    "id": "rss-1f0466a005627a58a67eb58d19c154c26cf6c0c4fd9c432f9f652c23bd9a7ed7",
-    "game": null,
-    "type": "その他",
-    "headline": "映画「ソニック vs メタルソニック／超！時空決戦！」，ティザービジュアル第2弾と場面写真を公開",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/882/G088214/20261218040/",
-    "published": "2026-12-18T19:51:44+09:00"
-  },
-  {
-    "id": "rss-c948b47cb77dca4e981a5c29b7fa1e0d15be07ce618b29e4f95a023d6c732768",
-    "game": null,
-    "type": "発売",
-    "headline": "スーパーヨットの船旅で起こる不可解な出来事の真相に迫る。ミステリー×恋愛SLG「不可抗力」，Steamで配信開始",
-    "summary": "TeamSsoiSsoseuは本日，PC用ソフト「不可抗力」の配信をSteamで開始した。本作は，スーパーヨットでの船旅を舞台にしたミステリー×恋愛シミュレーションゲームだ。攻略対象は6人のキャラクターで，エンディングは全部で15種類。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/068/G106851/20261218038/",
-    "published": "2026-12-18T19:50:47+09:00"
-  },
-  {
-    "id": "rss-b27d1ef0b719e7f3e6abb36ef426c8a8be24556508a2c917b47ee3f7c5aecf32",
-    "game": null,
-    "type": "イベント・ガチャ",
-    "headline": "「ソニックレーシング クロスワールド」，コラボイベント「ベヨネッタフェスタ」を開催",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/882/G088214/20261218033/",
-    "published": "2026-12-18T19:41:51+09:00"
-  },
-  {
-    "id": "rss-6e2149743ee9454e1912a56afe29fc523baf912d743d2e942587adc98b8ed306",
-    "game": null,
-    "type": "その他",
-    "headline": "「STRANGER THAN HEAVEN」，メインテーマ楽曲の配信を開始",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/865/G086590/20261218037/",
-    "published": "2026-12-18T19:18:13+09:00"
-  },
-  {
-    "id": "rss-822b1e5e6dd7d937289dba1adcb9f03addaddb0b10db84ec44da39489287fba0",
-    "game": null,
-    "type": "その他",
-    "headline": "「デイヴ・ザ・ダイバー」，PC版でMODの公式サポートを発表。サメに変身するMODや，他作品のキャラクターが登場するクエストを動画で披露",
-    "summary": "MINTROCKETは本日，公式動画「DevDive」の年末編を公開し，海洋アドベンチャーゲーム「デイヴ・ザ・ダイバー」のPC版でMODの公式サポートを行う計画を明らかにした。サポートは2027年初頭に始まる予定で，MODプラットフォーム…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/635/G063598/20261218034/",
-    "published": "2026-12-18T18:47:36+09:00"
-  },
-  {
-    "id": "rss-2f16782c82f1f631eb170aee127f2fd2bb9297fd7094b2b0747f0f1771043e83",
-    "game": null,
-    "type": "セール",
-    "headline": "「inZOI」，20%オフのセールをSteamで実施中",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/754/G075492/20261218035/",
-    "published": "2026-12-18T18:47:04+09:00"
-  },
-  {
-    "id": "rss-7ece55a702a4e50107e4e73f27fc08cde4c1e20bfde98cd35eb2737825cc13d3",
-    "game": null,
-    "type": "発売",
-    "headline": "DCのヒーローとヴィランが激突する対戦格闘ゲーム「インジャスティス3」，2027年4月27日に国内発売決定。パッケージ版の予約受付を開始",
-    "summary": "セガは本日，WBGamesの対戦格闘ゲーム「インジャスティス3」を国内でも2027年4月27日に発売すると発表した。DCのヒーローとヴィランが激突するシリーズ最新作だ。パッケージ版の予約受付も始まり，予約購入特典としてハーレイ・クインを使…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/066/G106610/20261218036/",
-    "published": "2026-12-18T18:45:57+09:00"
-  },
-  {
-    "id": "rss-5d06cc348694fbb8fd864589d4e67e03c0d4f167805b3c75bd11b03c4db7d96c",
-    "game": null,
-    "type": "その他",
-    "headline": "サイバー攻撃を任されたAIエージェント，ゲーム攻略に夢中になって本来の任務を忘れてしまう。セキュリティ企業Tracebit，ゲームでAIを足止めできるか検証した結果を発表",
-    "summary": "セキュリティ企業Tracebitは12月9日，ゲームでAIによるサイバー攻撃を妨害できるか検証した結果を発表した。なかには，「NetHack」の攻略こそが本来の任務だと思い込み，120分のうち104分をダンジョン探索に費やしたAIも現れた。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/999/G999905/20261218029/",
-    "published": "2026-12-18T18:43:09+09:00"
-  },
-  {
-    "id": "rss-7da5b4c667a416b55311b12449e6b9aefe2cfa2c65054038f03ebab672a88b5c",
-    "game": null,
-    "type": "発売",
-    "headline": "「アースワームジム」「アースワームジム2」を1本にまとめたNINTENDO 64互換機「M64」用ソフトが発売。NTSC方式のN64実機でも動作",
-    "summary": "ムキムキのミミズが大活躍する名作アクション「アースワームジム（EarthwormJim）」シリーズの初期2作品が，NINTENDO64互換機「M64」用のROMカートリッジとして発売された。当時はN64版が存在しなかったタイトルだが，今回…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/999/G999903/20261218022/",
-    "published": "2026-12-18T18:11:40+09:00"
-  },
-  {
-    "id": "rss-3a64bc308cc0ea1f5420a492d374d95bb7ea9f84b2ac35068e48178ada688caf",
-    "game": null,
-    "type": "発売",
-    "headline": "初代「Company of Heroes」を現代向けにリマスターした「Company of Heroes - Definitive Edition」の発売日が2027年2月11日に決定",
-    "summary": "RelicEntertainmentは本日（2026年12月18日），「CompanyofHeroes-DefinitiveEdition」を2027年2月11日に発売すると発表した。本作は，2006年に発売された第二次世界大戦RTS「C…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/014/G101433/20261218032/",
-    "published": "2026-12-18T18:10:27+09:00"
-  },
-  {
-    "id": "rss-d957861fd192d597f0db8229623f49edb7aec7634dd79699580433ba34e47e59",
-    "game": null,
-    "type": "アップデート",
-    "headline": "交通網経営シム「トランスポートフィーバー3」，PC版に初の無料大型アップデートを配信。20世紀初頭の産業施設や駅舎をより史実に即したデザインに",
-    "summary": "ParadoxInteractiveは，交通網経営シム「トランスポートフィーバー3」の初の無料大型アップデート「Update1」をPC向けに配信した。20世紀初頭の産業施設や倉庫，駅舎などのデザインが見直され，輸送路線や貨物の管理機能も改…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/911/G091163/20261218031/",
-    "published": "2026-12-18T18:01:23+09:00"
-  },
-  {
-    "id": "rss-75211feed3dfec301985afda886a10347b14b32b57682330f582097a61450a8c",
-    "game": null,
-    "type": "その他",
-    "headline": "スーパーファミコン，メガドライブ，NEOGEO用の新作2D格闘ゲーム「Lost Dragon: Jade Spirits」がクラウドファンディング中",
-    "summary": "スーパーファミコン，メガドライブ，NEOGEO用の新作2D格闘ゲーム「LostDragon:JadeSpirits」がクラウドファンディング中だ。独特のコンボシステムやリングアウト，隠しキャラクターなど，1990年代の2D格闘ゲームをリス…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/999/G999903/20261218028/",
-    "published": "2026-12-18T17:38:43+09:00"
   }
 ]
