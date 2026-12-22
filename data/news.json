@@ -1,5 +1,35 @@
 [
   {
+    "id": "rss-f3e9b692c5752d23d967998b75cdcc8f5b218df31b3e2d3b38bf146e95c99e97",
+    "game": null,
+    "type": "その他",
+    "headline": "「GATE OF GATES」は，戦略が勝利につながるストラテジーディフェンスゲーム。ダークで重厚なストーリーにも注目［プレイレポ］",
+    "summary": "WEBZENの新作「GATEOFGATES」は，“戦術義体”と呼ばれる少女たちを率いるストラテジーディフェンスだ。ダークな世界観と重厚なストーリーに加え，敵に合わせて編成や配置を見直し，作戦を練る奥深いゲーム性が特徴となっている。CBTの…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/059/G105911/20261218019/",
+    "published": "2026-12-22T09:00:00+09:00"
+  },
+  {
+    "id": "rss-42d58e180c4129f5d5637bc82a57a97d8fc6e2a287fa178f673c90b7b74bc244",
+    "game": null,
+    "type": "その他",
+    "headline": "メモリ16GB版GeForce RTX 5060 Ti搭載のサイコム製ゲームPC計6製品が「FFXIV 白銀のワンダラー」の推奨認定を取得",
+    "summary": "2026年12月22日，サイコムは，ゲーマー向けPCブランド「G-Master」で販売するデスクトップPC計6製品が，「ファイナルファンタジーXIV：白銀のワンダラー」の推奨認定を取得したと発表した。いずれもGPUにNVIDIAの「GeF…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/148/G014821/20261221036/",
+    "published": "2026-12-22T09:00:00+09:00"
+  },
+  {
+    "id": "rss-d74d6cc90b8c39d9d0e828c88dd91920c864e4bbfb6c227c492e5c1aaac5824f",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "「映画『ゼルダの伝説』Direct」は12月22日に配信。忘れずに見たい「今週の公式配信番組」ピックアップ",
+    "summary": "「映画『ゼルダの伝説』Direct」が2026年12月22日23：00に配信される。今回もこの1週間で予定されている，ゲームに関連した公式配信番組を中心に，いくつかをピックアップして紹介しよう。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/421/G042182/20261221038/",
+    "published": "2026-12-22T08:00:00+09:00"
+  },
+  {
     "id": "rss-b402049ecfc221e7e7bb3db242aaf759d9f629b346535f7b716e3c0faf1ac638",
     "game": null,
     "type": "発売",
@@ -568,35 +598,5 @@
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/991/G999106/20261219005/",
     "published": "2026-12-19T12:00:00+09:00"
-  },
-  {
-    "id": "rss-1fc904fa584de66d2e763a3aa0724d1213ed0322a9b695f1aca059b74125969c",
-    "game": null,
-    "type": "その他",
-    "headline": "世界に残された13人の魔法使いの1人となり，王座奪還を目指せ！ デッキ構築とローグライク探索を組み合わせたRPG「ミリアサンズ」発表。CBT参加者を本日から募集",
-    "summary": "NYOTAGAMESは本日，デッキ構築とローグライク探索を組み合わせた新作RPG「ミリアサンズ」を発表した。PCとスマートフォン向けに2027年に配信予定で，第1回クローズドβテスト「起筆テスト」の参加者を本日から募集する。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/067/G106788/20261216054/",
-    "published": "2026-12-19T12:00:00+09:00"
-  },
-  {
-    "id": "rss-2ecf539392716d14848f9f511423cfe3260e8833fdbe54e8be41353214d0f4f7",
-    "game": null,
-    "type": "その他",
-    "headline": "「Warcraft」のTVシリーズ企画が始動。ドラマ「フォールアウト」を手掛けたジョナサン・ノーラン氏ら3人が制作に参加",
-    "summary": "BlizzardEntertainmentは本日（2026年12月19日），「Warcraft」のTVシリーズ化に向け，SkydanceとXBOXが契約を結んだと発表した。ドラマ「フォールアウト」を手掛けたKilterFilmsが制作を担…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/006/G000612/20261219006/",
-    "published": "2026-12-19T11:35:31+09:00"
-  },
-  {
-    "id": "rss-c98aaa7720e74190375a3a6142113e94d4c805f9f2804c633c9a635647681351",
-    "game": null,
-    "type": "その他",
-    "headline": "「Pokémon Champions」いわなだれ＆ヘイラッシャの調整意図，星野氏が掲げる「ずるいはダメ」，今回のバランス調整はまだ“氷山の一角”［インタビュー］",
-    "summary": "2026年12月2日，「PokémonChampions」の新たな対戦ルール「レギュレーションM-D」がスタートした。なぜ，このタイミングだったのか。今後のバランス調整はどのような方針で行われるのか。プロデューサー兼開発ディレクターを務め…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/886/G088682/20261216055/",
-    "published": "2026-12-19T11:00:00+09:00"
   }
 ]
