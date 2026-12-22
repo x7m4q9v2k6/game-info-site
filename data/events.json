@@ -108,15 +108,6 @@
     "official": "https://www.d3p.co.jp/edf_switch2/edf6/"
   },
   {
-    "id": 234564,
-    "game": 234564,
-    "name": "Demon Turf 発売",
-    "type": "発売",
-    "start": "2026-12-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/demon-turf"
-  },
-  {
     "id": 461798,
     "game": 461798,
     "name": "Merge Match March 発売",
@@ -243,195 +234,6 @@
     "official": "https://www.igdb.com/games/nonplatonic-forms"
   },
   {
-    "id": 511821,
-    "game": 511821,
-    "name": "Monster Nursery 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/monster-nursery"
-  },
-  {
-    "id": 412736,
-    "game": 412736,
-    "name": "でびコネ 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/devilconnection"
-  },
-  {
-    "id": 303520,
-    "game": 303520,
-    "name": "Calx 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/calx"
-  },
-  {
-    "id": 448330,
-    "game": 448330,
-    "name": "极限竞速：地平线6 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/forza-horizon-6"
-  },
-  {
-    "id": 486817,
-    "game": 486817,
-    "name": "Forza Horizon 6: Premium Edition 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/forza-horizon-6-premium-edition"
-  },
-  {
-    "id": 421877,
-    "game": 421877,
-    "name": "Lelu 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/lelu"
-  },
-  {
-    "id": 277742,
-    "game": 277742,
-    "name": "Crystals of Irm 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/crystals-of-irm"
-  },
-  {
-    "id": 447825,
-    "game": 447825,
-    "name": "海蒂的馈赠：大山在呼唤 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/heidis-legacy-mountains-calling"
-  },
-  {
-    "id": 387707,
-    "game": 387707,
-    "name": "漩光奇旅：爭分奪秒 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/whirlight-no-time-to-trip"
-  },
-  {
-    "id": 530572,
-    "game": 530572,
-    "name": "Halloween Hellweave 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/halloween-hellweave"
-  },
-  {
-    "id": 404743,
-    "game": 404743,
-    "name": "Demon Tides 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/demon-tides"
-  },
-  {
-    "id": 418359,
-    "game": 418359,
-    "name": "Hark the Ghoul 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hark-the-ghoul"
-  },
-  {
-    "id": 213351,
-    "game": 213351,
-    "name": "Panzer Dragoon Zwei: Remake 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/panzer-dragoon-zwei-remake"
-  },
-  {
-    "id": 472335,
-    "game": 472335,
-    "name": "Broken Sword: The Smoking Mirror - Reforged 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/broken-sword-the-smoking-mirror-reforged"
-  },
-  {
-    "id": 439609,
-    "game": 439609,
-    "name": "Frostrail 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/frostrail"
-  },
-  {
-    "id": 515176,
-    "game": 515176,
-    "name": "Dungeons & Dragons: Long Rest Tavern 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/dungeons-and-dragons-long-rest-tavern"
-  },
-  {
-    "id": 466585,
-    "game": 466585,
-    "name": "Talaka 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/talaka"
-  },
-  {
-    "id": 458807,
-    "game": 458807,
-    "name": "Starfinder: Afterlight 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/starfinder-afterlight"
-  },
-  {
-    "id": 445932,
-    "game": 445932,
-    "name": "Beyond Enemy Lines: Vietnam 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/beyond-enemy-lines-vietnam"
-  },
-  {
-    "id": 419345,
-    "game": 419345,
-    "name": "Hawthorn 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hawthorn"
-  },
-  {
-    "id": 411932,
-    "game": 411932,
-    "name": "Solateria 発売",
-    "type": "発売",
-    "start": "2027-01-21T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/solateria"
-  },
-  {
     "id": 529398,
     "game": 529398,
     "name": "Buy the Game, I Have a Gun 2: Online Open World 発売",
@@ -468,6 +270,15 @@
     "official": "https://www.igdb.com/games/janet-demornay-is-a-slumlord-and-a-witch"
   },
   {
+    "id": 448330,
+    "game": 448330,
+    "name": "极限竞速：地平线6 発売",
+    "type": "発売",
+    "start": "2027-01-26T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/forza-horizon-6"
+  },
+  {
     "id": 486816,
     "game": 486816,
     "name": "Forza Horizon 6: Deluxe Edition 発売",
@@ -502,6 +313,15 @@
     "start": "2027-01-26T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/voivod-the-nuclear-warrior"
+  },
+  {
+    "id": 511821,
+    "game": 511821,
+    "name": "Monster Nursery 発売",
+    "type": "発売",
+    "start": "2027-01-27T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/monster-nursery"
   },
   {
     "id": 369682,
@@ -999,13 +819,175 @@
     "official": "https://www.igdb.com/games/1000xresist-deluxe-edition"
   },
   {
+    "id": 518348,
+    "game": 518348,
+    "name": "Romancing SaGa 3: Destinies United - Digital Deluxe Version 発売",
+    "type": "発売",
+    "start": "2027-02-13T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/romancing-saga-3-destinies-united-digital-deluxe-version"
+  },
+  {
+    "id": 484353,
+    "game": 484353,
+    "name": "Wake Up 発売",
+    "type": "発売",
+    "start": "2027-02-14T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/wake-up--5"
+  },
+  {
+    "id": 362865,
+    "game": 362865,
+    "name": "Paper Perjury 発売",
+    "type": "発売",
+    "start": "2027-02-15T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/paper-perjury"
+  },
+  {
+    "id": 532415,
+    "game": 532415,
+    "name": "Grainlock: New Rift 発売",
+    "type": "発売",
+    "start": "2027-02-15T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/grainlock-new-rift"
+  },
+  {
+    "id": 517178,
+    "game": 517178,
+    "name": "Yu-Gi-Oh! Tag Force GX 発売",
+    "type": "発売",
+    "start": "2027-02-16T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/yu-gi-oh-tag-force-gx"
+  },
+  {
+    "id": 176880,
+    "game": 176880,
+    "name": "Witchfire 発売",
+    "type": "発売",
+    "start": "2027-02-16T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/witchfire"
+  },
+  {
+    "id": 504707,
+    "game": 504707,
+    "name": "Among Us Story: On Guard 発売",
+    "type": "発売",
+    "start": "2027-02-17T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/among-us-story-on-guard"
+  },
+  {
+    "id": 487496,
+    "game": 487496,
+    "name": "WheelMates 発売",
+    "type": "発売",
+    "start": "2027-02-17T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/wheelmates"
+  },
+  {
+    "id": 447977,
+    "game": 447977,
+    "name": "Blades for Hire 発売",
+    "type": "発売",
+    "start": "2027-02-17T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/blades-for-hire"
+  },
+  {
     "id": 192550,
     "game": 192550,
     "name": "Fable 発売",
     "type": "発売",
-    "start": "2027-02-23T00:00:00+09:00",
+    "start": "2027-02-18T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/fable--1"
+  },
+  {
+    "id": 448210,
+    "game": 448210,
+    "name": "女神异闻录４ Revival 発売",
+    "type": "発売",
+    "start": "2027-02-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/persona-4-revival"
+  },
+  {
+    "id": 505121,
+    "game": 505121,
+    "name": "Persona 4 Revival: Limited Box 発売",
+    "type": "発売",
+    "start": "2027-02-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/persona-4-revival-limited-box"
+  },
+  {
+    "id": 505184,
+    "game": 505184,
+    "name": "Persona 4 Revival: Digital Deluxe Edition 発売",
+    "type": "発売",
+    "start": "2027-02-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/persona-4-revival-digital-deluxe-edition"
+  },
+  {
+    "id": 507692,
+    "game": 507692,
+    "name": "Fable: Premium Edition 発売",
+    "type": "発売",
+    "start": "2027-02-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/fable-premium-edition"
+  },
+  {
+    "id": 507470,
+    "game": 507470,
+    "name": "Persona 4 Revival: Digital Premium Edition 発売",
+    "type": "発売",
+    "start": "2027-02-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/persona-4-revival-digital-premium-edition"
+  },
+  {
+    "id": 449047,
+    "game": 449047,
+    "name": "Mr Magpie's Harmless Card Game 発売",
+    "type": "発売",
+    "start": "2027-02-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/mr-magpies-harmless-card-game"
+  },
+  {
+    "id": 249730,
+    "game": 249730,
+    "name": "デスパーク2 発売",
+    "type": "発売",
+    "start": "2027-02-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/death-park-2"
+  },
+  {
+    "id": 534304,
+    "game": 534304,
+    "name": "Monster Jam Mania 発売",
+    "type": "発売",
+    "start": "2027-02-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/monster-jam-mania"
+  },
+  {
+    "id": 485020,
+    "game": 485020,
+    "name": "Whisk 発売",
+    "type": "発売",
+    "start": "2027-02-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/whisk"
   },
   {
     "id": 511355,
