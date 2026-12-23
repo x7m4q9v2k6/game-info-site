@@ -1,5 +1,15 @@
 [
   {
+    "id": "rss-62a2bc35ef0ebe549437e17be49545a788373a4e747458c9af0751f048830e6c",
+    "game": null,
+    "type": "その他",
+    "headline": "ゲームの売上金が受け取れない「デバンキング問題」。実態調査を行うIGDA日本はどのような情報を求めているのか，佐藤 翔氏に聞いた",
+    "summary": "IGDA日本は，ゲーム開発者が直面する「デバンキング問題」に関する実態調査を実施している。売上金の受け取りや口座の利用を拒否されるという問題は，開発者にどのような影響をもたらすのか。調査ではどのような情報を求めているのか。IGDA日本理事…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/999/G999905/20261222029/",
+    "published": "2026-12-23T09:00:00+09:00"
+  },
+  {
     "id": "rss-1142cb04ffce8070fc60fa2dff97b2a4c9309c30c14cf656990dbd769e44803c",
     "game": null,
     "type": "その他",
@@ -588,15 +598,5 @@
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/068/G106889/20261221037/",
     "published": "2026-12-21T19:27:14+09:00"
-  },
-  {
-    "id": "rss-536f86a38e153c18da2640b2576fc3a7cb8f8c09f4f8927f97e5935a650b9e29",
-    "game": null,
-    "type": "その他",
-    "headline": "要望の多かった“アンダーグロウ”カスタマイズが登場。「Forza Horizon 6」，シリーズ10の無料コンテンツを紹介する開発者動画を公開",
-    "summary": "PlaygroundGamesは2026年12月20日，「ForzaHorizon6」の最新動画「DevTalk:FreeContentUpdate?Underglow,Color-ShiftPaints,&More」を公開した。動画では…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/948/G094864/20261221035/",
-    "published": "2026-12-21T19:07:01+09:00"
   }
 ]
