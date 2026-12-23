@@ -108,24 +108,6 @@
     "official": "https://www.d3p.co.jp/edf_switch2/edf6/"
   },
   {
-    "id": 461798,
-    "game": 461798,
-    "name": "Merge Match March 発売",
-    "type": "発売",
-    "start": "2026-12-23T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/merge-match-march"
-  },
-  {
-    "id": 485698,
-    "game": 485698,
-    "name": "Warhounds 発売",
-    "type": "発売",
-    "start": "2026-12-23T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/warhounds"
-  },
-  {
     "id": 469059,
     "game": 469059,
     "name": "Little Re-collector 発売",
@@ -180,6 +162,15 @@
     "official": "https://www.igdb.com/games/iruvam"
   },
   {
+    "id": 538138,
+    "game": 538138,
+    "name": "Banka 発売",
+    "type": "発売",
+    "start": "2026-12-25T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/banka--1"
+  },
+  {
     "id": 475422,
     "game": 475422,
     "name": "Heavy Duty 発売",
@@ -207,6 +198,15 @@
     "official": "https://www.igdb.com/games/captain-nemo"
   },
   {
+    "id": 406174,
+    "game": 406174,
+    "name": "Mourning Tide 発売",
+    "type": "発売",
+    "start": "2026-12-28T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/mourning-tide"
+  },
+  {
     "id": 412187,
     "game": 412187,
     "name": "Ghost Keeper 発売",
@@ -232,42 +232,6 @@
     "start": "2026-12-30T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/nonplatonic-forms"
-  },
-  {
-    "id": 529398,
-    "game": 529398,
-    "name": "Buy the Game, I Have a Gun 2: Online Open World 発売",
-    "type": "発売",
-    "start": "2027-01-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/buy-the-game-i-have-a-gun-2-online-open-world"
-  },
-  {
-    "id": 436448,
-    "game": 436448,
-    "name": "Ant Colony: Wild Forest 発売",
-    "type": "発売",
-    "start": "2027-01-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/ant-colony-wild-forest"
-  },
-  {
-    "id": 438685,
-    "game": 438685,
-    "name": "列宁街小卖部 発売",
-    "type": "発売",
-    "start": "2027-01-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/lenin-street-geek-shop"
-  },
-  {
-    "id": 362766,
-    "game": 362766,
-    "name": "Janet DeMornay is a Slumlord (and a witch) 発売",
-    "type": "発売",
-    "start": "2027-01-22T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/janet-demornay-is-a-slumlord-and-a-witch"
   },
   {
     "id": 448330,
@@ -549,6 +513,15 @@
     "official": "https://www.igdb.com/games/ever-after-again-a-stories-adventure"
   },
   {
+    "id": 417701,
+    "game": 417701,
+    "name": "Gal Guardians: Servants of the Dark 発売",
+    "type": "発売",
+    "start": "2027-01-28T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/gal-guardians-servants-of-the-dark"
+  },
+  {
     "id": 479242,
     "game": 479242,
     "name": "The Streamer's Alt Account Labyrinth 発売",
@@ -691,6 +664,15 @@
     "start": "2027-02-05T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/sopa-tale-of-the-stolen-potato"
+  },
+  {
+    "id": 538119,
+    "game": 538119,
+    "name": "Isekai Rondo Otogi 発売",
+    "type": "発売",
+    "start": "2027-02-05T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/isekai-rondo-otogi"
   },
   {
     "id": 227894,
@@ -990,6 +972,15 @@
     "official": "https://www.igdb.com/games/whisk"
   },
   {
+    "id": 461053,
+    "game": 461053,
+    "name": "The Road of Dust and Sorrow 発売",
+    "type": "発売",
+    "start": "2027-02-19T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/the-road-of-dust-and-sorrow"
+  },
+  {
     "id": 511355,
     "game": 511355,
     "name": "Final Fantasy XIV: Evercold - Collector's Edition 発売",
@@ -1249,6 +1240,15 @@
     "start": "2027-03-03T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/clutch--1"
+  },
+  {
+    "id": 296906,
+    "game": 296906,
+    "name": "Matcho 発売",
+    "type": "発売",
+    "start": "2027-03-03T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/matcho"
   },
   {
     "id": 504741,
