@@ -108,42 +108,6 @@
     "official": "https://www.d3p.co.jp/edf_switch2/edf6/"
   },
   {
-    "id": 469059,
-    "game": 469059,
-    "name": "Little Re-collector 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/little-re-collector"
-  },
-  {
-    "id": 494656,
-    "game": 494656,
-    "name": "Raiden Fighters Jet Remix 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/raiden-fighters-jet-remix"
-  },
-  {
-    "id": 494652,
-    "game": 494652,
-    "name": "Raiden Fighters Remix 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/raiden-fighters-remix"
-  },
-  {
-    "id": 494654,
-    "game": 494654,
-    "name": "Raiden Fighters 2 Remix 発売",
-    "type": "発売",
-    "start": "2026-12-24T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/raiden-fighters-2-remix"
-  },
-  {
     "id": 509549,
     "game": 509549,
     "name": "Power Racing Bundle 4 発売",
@@ -214,6 +178,24 @@
     "start": "2026-12-29T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/ghost-keeper"
+  },
+  {
+    "id": 353599,
+    "game": 353599,
+    "name": "Overhours 発売",
+    "type": "発売",
+    "start": "2026-12-29T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/overhours"
+  },
+  {
+    "id": 538298,
+    "game": 538298,
+    "name": "Queue Crew: A Co-op Theme Park Game 発売",
+    "type": "発売",
+    "start": "2026-12-29T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/queue-crew-a-co-op-theme-park-game"
   },
   {
     "id": 530628,
@@ -882,6 +864,15 @@
     "official": "https://www.igdb.com/games/blades-for-hire"
   },
   {
+    "id": 476201,
+    "game": 476201,
+    "name": "Zeverland 発売",
+    "type": "発売",
+    "start": "2027-02-17T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/zeverland"
+  },
+  {
     "id": 192550,
     "game": 192550,
     "name": "Fable 発売",
@@ -970,15 +961,6 @@
     "start": "2027-02-18T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/whisk"
-  },
-  {
-    "id": 461053,
-    "game": 461053,
-    "name": "The Road of Dust and Sorrow 発売",
-    "type": "発売",
-    "start": "2027-02-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-road-of-dust-and-sorrow"
   },
   {
     "id": 511355,
@@ -1564,6 +1546,15 @@
     "start": "2027-03-18T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/the-duskbloods"
+  },
+  {
+    "id": 230213,
+    "game": 230213,
+    "name": "Darkness Maze Cube 発売",
+    "type": "発売",
+    "start": "2027-03-19T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/darkness-maze-cube--1"
   },
   {
     "id": 487070,
