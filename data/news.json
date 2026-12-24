@@ -1,5 +1,15 @@
 [
   {
+    "id": "rss-2c37278bf1f32515a21edeb6daf95f7b906417cf2fd89c7822c6bb0e61bac3ce",
+    "game": null,
+    "type": "発売",
+    "headline": "海外限定の「NEW」版も収録する「雷電I・II・DX COLLECTION」（仮称）の制作が決定。「ライデンファイターズ」3部作は本日Steamで発売",
+    "summary": "H2INTERACTIVEは本日（2026年12月24日），「雷電I・II・DXCOLLECTION」（仮称）の制作決定を発表した。「雷電」「雷電II」「雷電DX」の3作品について，海外限定の「NEW」版を含む計9バージョンが収録される。…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/070/G107007/20261224044/",
+    "published": "2026-12-24T23:23:42+09:00"
+  },
+  {
     "id": "rss-b5956857a0315dfe34b4277e5594bc09becc924ce2ccb38e382ae370c4b0e424",
     "game": null,
     "type": "その他",
@@ -588,15 +598,5 @@
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/011/G001163/20261223033/",
     "published": "2026-12-23T19:31:33+09:00"
-  },
-  {
-    "id": "rss-63ee580710d3edf0485fef57275630353ac75b293f2520695fa73653df34379f",
-    "game": null,
-    "type": "その他",
-    "headline": "書いたことが現実になっていく。新聞記者として人面犬の噂を取材して，記事にする「Jinmenken | 人面犬」，Steamストアページを公開",
-    "summary": "RAYBISGAMESは本日，TADAIMAWORKSが開発するPC用ソフト「Jinmenken|人面犬」のSteamストアページを公開した。本作は，日本の地方都市を舞台に，新聞記者として都市伝説を取材する一人称視点の心理的ホラーゲームだ。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/069/G106972/20261223032/",
-    "published": "2026-12-23T19:22:21+09:00"
   }
 ]
