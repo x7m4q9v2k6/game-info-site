@@ -1,5 +1,225 @@
 [
   {
+    "id": "rss-0dd9eeb7995ca384be108787196041f8bbe1287edafd58e3713c6ea639e5f10c",
+    "game": 438104,
+    "type": "イベント・ガチャ",
+    "headline": "フロム・ソフトウェア，お年玉くじ付きニューイヤーカードの登録受付を開始。絵柄は「The Duskbloods」「ARMORED CORE PRISONER'S VIGIL」の2種類",
+    "summary": "フロム・ソフトウェアは本日（2026年12月25日），「ニューイヤーカードプレゼントキャンペーン2027」を開始した。登録すると，非売品のパーカーなどが当たるお年玉くじ付きのニューイヤーカードがメールで届く。絵柄は「TheDuskbloo…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/897/G089770/20261225070/",
+    "published": "2026-12-25T21:26:30+09:00"
+  },
+  {
+    "id": "rss-d33ad2a29b497eb1297e0243f382462f0d0d98ff9fe5cbb96ac391995d9db931",
+    "game": null,
+    "type": "その他",
+    "headline": "PC＆スマホで遊べる「麻雀ファイトガール」の“コナステ版”が制作決定。事前登録特典の一部はアーケード版ですぐに使える",
+    "summary": "コナミアーケードゲームスは本日（2026年12月25日），コナステ版「麻雀ファイトガール」の制作決定を発表した。KONAMIIDを使えば，アーケード版とのデータ連動も可能だ。公式サイトでは事前登録を受け付けており，特典の一部は登録直後から…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/070/G107047/20261225067/",
+    "published": "2026-12-25T20:49:44+09:00"
+  },
+  {
+    "id": "rss-a17f5606a7dbfc2f9c1aeb0e18a51363037ee79031228839077adc1b3778b71a",
+    "game": null,
+    "type": "その他",
+    "headline": "かわいくて少し不穏なゴシック探索ADV「絶滅博物館でお茶会を」，体験版をSteamで公開。主人公と謎の少女が不思議な世界を巡る",
+    "summary": "ていら氏は本日，PC用ソフト「絶滅博物館でお茶会を」の体験版をSteamで公開した。本作は，絶滅生物たちが暮らす秘密の世界を巡る，かわいくて少し不穏なゴシック探索ADVだ。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/035/G103501/20261225045/",
+    "published": "2026-12-25T19:42:22+09:00"
+  },
+  {
+    "id": "rss-1382e59d39a254d5768d138ac69d0570dfbdf7dbfe408d251fbeb948a5757798",
+    "game": null,
+    "type": "その他",
+    "headline": "ローグライトアクション「封神演義 逆命承天」をジャンプフェスタ2027で世界最速試遊。霊獣と空を駆け，宝貝を撃ち合う原作さながらの“宝貝合戦”が楽しめた",
+    "summary": "2026年12月19日，20日に千葉・幕張メッセにて開催された「ジャンプフェスタ2027」の集英社ゲームズブースをレポートしよう。ブースでは，「封神演義逆命承天」の世界最速試遊のほか，対戦型サバイバルゲーム「呪術廻戦RUMBLE:SURV…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/041/G104119/20261222011/",
+    "published": "2026-12-25T19:39:55+09:00"
+  },
+  {
+    "id": "rss-c2704a40d99b53502b27edacc0663c1234d0e32ae286e6bba590d064012249d4",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "「ぷよクエ」， “ゆくぷよくるぷよキャンペーン”を開催",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/202/G020261/20261225051/",
+    "published": "2026-12-25T19:32:11+09:00"
+  },
+  {
+    "id": "rss-96837240b92f48a7b18cbf683380418076cd93b02a7824656b2fc5d536219009",
+    "game": null,
+    "type": "発売",
+    "headline": "にじさんじ「ChroNoiR」のニューシングル「白夜城」が2027年1月27日発売決定。店舗別特典も発表",
+    "summary": "2026年12月25日，「にじさんじ」を運営するANYCOLORは，所属ライバーの叶と葛葉によるユニット「ChroNoiR」のニューシングルのタイトルが「白夜城」に決定したことを発表し，ジャケットや収録曲，販売ストア別の特典を公開した。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/004/G100451/20261225053/",
+    "published": "2026-12-25T19:28:52+09:00"
+  },
+  {
+    "id": "rss-2d97b7e601b2c02603cd4f31bbbe77596b8abbfffdecd6bc869fd25d52adbfd0",
+    "game": null,
+    "type": "アップデート",
+    "headline": "実写群像劇ADV「シブヤスクランブルストーリーズ」，クラウドファンディングの支援額が開始7日目に1000万円突破。累計1億4000万円を超え，国内の完全新作ゲーム開発で最高記録を更新",
+    "summary": "イシイジロウ氏は本日，実写群像劇ADV「シブヤスクランブルストーリーズ」のクラウドファンディングで，支援額が募集開始から7日目に1000万円を突破したと発表した。過去3回分を含む累計支援額は1億4000万円を超えた。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/905/G090534/20261225049/",
+    "published": "2026-12-25T19:28:29+09:00"
+  },
+  {
+    "id": "rss-f3f1c68c107b67ebb3fbde223e8b419f17c7c13e355e6dfb3bb74aa767c7d93e",
+    "game": null,
+    "type": "その他",
+    "headline": "「チェンクロ」，メインストーリー「ミレニアムの未来 III」を追加",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/223/G022384/20261225048/",
+    "published": "2026-12-25T19:01:38+09:00"
+  },
+  {
+    "id": "rss-967b9c02ce2a0c274bb1dc188ee614e3f94cf9f566c615e3bb5c02197d1e6269",
+    "game": null,
+    "type": "その他",
+    "headline": "心霊系配信者として都市伝説「ワタヌキさん」の真相を確かめる。一人称視点の3Dホラーゲーム「怖録」，早期アクセスを開始",
+    "summary": "アイロリ・エンタテインメントは本日，PC用ソフト「怖録」の早期アクセスを開始した。本作は，心霊系配信者として都市伝説「ワタヌキさん」の真相を確かめる一人称視点の3Dホラーゲームだ。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/070/G107045/20261225043/",
+    "published": "2026-12-25T18:42:30+09:00"
+  },
+  {
+    "id": "rss-385ee4325db82a2031b2a9db599b913fbd4797ea6f36bfdeb46523c30848ca4e",
+    "game": null,
+    "type": "その他",
+    "headline": "「ガーディアンヒーローズ」「ダイナマイト刑事」のサウンドトラックが配信中",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/991/G999109/20261225040/",
+    "published": "2026-12-25T18:41:51+09:00"
+  },
+  {
+    "id": "rss-c1465c1db9ce4f2bffdffd070e3281dbab6b0fdc2617d9826eb7dba890540105",
+    "game": null,
+    "type": "アップデート",
+    "headline": "「P5X」，Ver.5.1アップデートで「P3R」のエリザベスが登場",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/693/G069335/20261225039/",
+    "published": "2026-12-25T18:29:03+09:00"
+  },
+  {
+    "id": "rss-63e6b2440daee3c7262de3172aa2a5063b0856b688a6765ad044123b48133f27",
+    "game": null,
+    "type": "その他",
+    "headline": "「WePlay Expo JAPAN 2027」，「インディー出展」のエントリー受付を開始",
+    "summary": "WePlayExpoJAPAN実行委員会は，2027年4月2日から4日まで幕張メッセで開催するゲームとカルチャーの祭典「WePlayExpoJAPAN2027」について，「インディー出展」のエントリー受付を開始した。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/991/G999110/20261225035/",
+    "published": "2026-12-25T18:25:18+09:00"
+  },
+  {
+    "id": "rss-b3a953553fe5d2cfbf371606eccf4c979b7cf77458199d3b321cb660b860e18e",
+    "game": null,
+    "type": "その他",
+    "headline": "Switch2用ゲームパッドやPC用レバーレスコントローラが入ったホリの福袋3種類の予約受付を開始。各150セット限定",
+    "summary": "2026年12月25日，ホリは，同社製のゲーム周辺機器を詰め合わせた「HORIの福袋2027」の予約受付を，直販サイト「ホリストア」で開始した。ラインナップは全3種類で，それぞれ150セット限定となる。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/999/G999902/20261225037/",
+    "published": "2026-12-25T18:22:40+09:00"
+  },
+  {
+    "id": "rss-b6364c2f09535e54bd631f4733c9997841973b1dfa85217416cd6bbe38ffa54d",
+    "game": null,
+    "type": "その他",
+    "headline": "「NGS ver.2」，クリスマスの特別実況生放送を本日20：00に配信",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/521/G052100/20261225036/",
+    "published": "2026-12-25T18:21:47+09:00"
+  },
+  {
+    "id": "rss-ffdd8adc850194882ca271cbcbf31680703e5fc8cc0fb54dad146b62d6d5ad0b",
+    "game": null,
+    "type": "その他",
+    "headline": "ゲームはないのにPVできた。AIビジュアル制作エンジン「TapNow」で冒険者ギルドを作ったら，猛烈にゲームが作りたくなった【PR】",
+    "summary": "AIビジュアルコンテンツ制作エンジン「TapNow」は，多彩なクリエイティブ機能が詰まった生成AIサービスだ。画像・動画の生成はもちろん，3Dワールドも声だけで構築できる。今回は，脳内にあった“冒険者ギルド”を再現し，PVを作ってみた。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/991/G999101/20261221029/",
+    "published": "2026-12-25T18:00:00+09:00"
+  },
+  {
+    "id": "rss-27a72cddf55d157ba71d7a8a5b320023927d908a3c738341a3927636cb7573da",
+    "game": null,
+    "type": "発売",
+    "headline": "「ワロタ、俺の家のとなり魔王城www」，2027年11月頃の製品版発売に向けたロードマップを公開。第2章やクリエイトモードの追加も",
+    "summary": "ワンオアエイトは本日，早期アクセス中の「ワロタ、俺の家のとなり魔王城www」について，2027年11月頃の製品版発売に向けたロードマップを公開した。5月頃に第2章とほかのプレイヤーの村を訪問できる機能，7月頃にクリエイトモードや服の制作機…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/002/G100241/20261225015/",
+    "published": "2026-12-25T18:00:00+09:00"
+  },
+  {
+    "id": "rss-82e1b41325f94af93cfcf9479c0a8af8aea8ba1d4e49b8c1a58b176b850e8226",
+    "game": null,
+    "type": "発売",
+    "headline": "スマホ向けRPG「SNKクロスオーバー」，本日サービス開始。草薙京，テリー・ボガード，ナコルルら歴代キャラ50人以上からチームを編成",
+    "summary": "INDEXGは本日，スマートフォンアプリ「SNKクロスオーバー」の正式サービスを開始した。本作は，「THEKINGOFFIGHTERS」「餓狼伝説」「サムライスピリッツ」など，SNKの歴代作品から50人以上のキャラクターが集まるRPGだ。…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/061/G106184/20261225034/",
+    "published": "2026-12-25T17:58:01+09:00"
+  },
+  {
+    "id": "rss-3b5e2483f0045dce7fcd20c05b5368792e9bb0bd8f2c957f0723aeb918f1c38a",
+    "game": null,
+    "type": "発売",
+    "headline": "際限なく増殖する少女と，彼女を殺すために送り込まれた兵器の物語。大量殲滅ローグライトFPS「NECROFESTMASSACRE」，2027年1月5日に発売予定",
+    "summary": "Crush-vAdinは，PC向けローグライトFPS「NECROFESTMASSACRE」を2027年1月5日に発売すると発表した。四脚の殺害兵器「炎腔の巫女」を操り，際限なく増殖する少女「蛆姫リリィ」を1万体撃破する。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/070/G107040/20261225029/",
+    "published": "2026-12-25T17:53:59+09:00"
+  },
+  {
+    "id": "rss-3c2615964bf1548f5184fbebfe6f26e04c11008772f3889b86c532c1dbd7571c",
+    "game": null,
+    "type": "発売",
+    "headline": "かつての苦労が嘘のよう!? わずか2時間でLv700超えも可能な「RED STONE」の現在を覗いてみたら，復帰勢に優しすぎる世界になっていた【PR】",
+    "summary": "2005年のサービス開始から多くのプレイヤーに愛され，2027年2月に22周年を迎えるMMORPG「REDSTONE」。かつて“やぶドーナツ”や“蟹秘密”に熱中した元プレイヤーに向け，運営移管後のアカウント復旧手順から，わずか2時間でLv…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/018/G001877/20261216028/",
+    "published": "2026-12-25T17:00:00+09:00"
+  },
+  {
+    "id": "rss-374ce00de7c009189ea87c645a6a8dd664b0a24ffcb4b453be1bf3fa37d7a409",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "未完成のゲームも，仲間となら見せ合える。およそ120人が集まった“インディーゲーム開発者の忘年会”「ゲムダンもくもく百宴祭2026」レポート",
+    "summary": "2026年12月12日，インディーゲーム開発者向けのイベント「ゲムダンもくもく百宴祭2026」が東京・渋谷で開催された。自作を持ち寄り，互いに遊び，感想を伝える。クローズドな場ならではの作り手たちの交流の様子をお届けしよう。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/991/G999110/20261221025/",
+    "published": "2026-12-25T17:00:00+09:00"
+  },
+  {
+    "id": "rss-804415c97aff75b558a8fd35777ab8d08172aceabc0fefe612c66ff1576c95e3",
+    "game": null,
+    "type": "発売",
+    "headline": "VRoid Hubと連携するデスクトップマスコット「VRM Mate」，本日Steamでリリース。自作モデルは非公開でも使用可能",
+    "summary": "インフィニットループは本日（2026年12月25日），Windows向けデスクトップマスコットアプリ「VRMMate」をSteamでリリースした。「VRoidHub」のキャラクターがウィンドウに座ったり，マウスカーソルを追いかけたりする。…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/070/G107008/20261225001/",
+    "published": "2026-12-25T17:00:00+09:00"
+  },
+  {
+    "id": "rss-45bece95901b5ac4ae6f414463878da610e060a49edc36859613fc28629a75c4",
+    "game": null,
+    "type": "発売",
+    "headline": "原子を組み合わせるところからスタートするカード型サバイバルゲーム「Homemade Oxygen」，2027年2月5日にSteamで発売",
+    "summary": "OverbakedStudioは2027年2月5日，日本語対応のPCゲーム「HomemadeOxygen」をSteamで発売する。本作は，カードを組み合わせて生産網を築き，入植者を探索に送り出して，仲間の命を守りながら脱出用の船を組み立て…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/070/G107035/20261225026/",
+    "published": "2026-12-25T16:05:04+09:00"
+  },
+  {
     "id": "rss-975d85abb998fe7952185e28655f28ef664e8b2f03a2982c4390739ef7a27cef",
     "game": null,
     "type": "その他",
@@ -130,16 +350,6 @@
     "published": "2026-12-25T12:02:51+09:00"
   },
   {
-    "id": "rss-554f09799ffd9797dfa4b64772e10af264eabbae425a91ac59fe4157fc08f7f5",
-    "game": null,
-    "type": "発売",
-    "headline": "KOFからサムスピ，そしてメタルスラッグまで。SNKキャラが総登場するスマホ向けRPG「SNKクロスオーバー」本日サービス開始【PR】",
-    "summary": "SNKの人気キャラクターたちが総登場するスマホ向け新作RPG「SNKクロスオーバー」の正式サービスが本日（2026年12月25日），スタートした。「ザ・キング・オブ・ファイターズ」や「餓狼伝説」「サムライスピリッツ」といった往年のSNKキ…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/061/G106184/20261221048/",
-    "published": "2026-12-25T12:00:00+09:00"
-  },
-  {
     "id": "rss-7b8e58e238956d8facd15d3b01e4ed3c4528bcca78f4f208e579739faff9f3a9",
     "game": null,
     "type": "イベント・ガチャ",
@@ -167,6 +377,16 @@
     "summary": "PCMMORPG「REDSTONE」でキャラクターを育てていると，レベルや装備だけでなく，職業やスキルの特性まで考え込むようになる。狩りに適した装備を探す過程も，ギルド戦や攻城戦に備えて育成する過程も，この作品の楽しみ方だ。キャラクターバ…",
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/018/G001877/20261215024/",
+    "published": "2026-12-25T12:00:00+09:00"
+  },
+  {
+    "id": "rss-554f09799ffd9797dfa4b64772e10af264eabbae425a91ac59fe4157fc08f7f5",
+    "game": null,
+    "type": "発売",
+    "headline": "KOFからサムスピ，そしてメタルスラッグまで。SNKキャラが総登場するスマホ向けRPG「SNKクロスオーバー」本日サービス開始【PR】",
+    "summary": "SNKの人気キャラクターたちが総登場するスマホ向け新作RPG「SNKクロスオーバー」の正式サービスが本日（2026年12月25日），スタートした。「ザ・キング・オブ・ファイターズ」や「餓狼伝説」「サムライスピリッツ」といった往年のSNKキ…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/061/G106184/20261221048/",
     "published": "2026-12-25T12:00:00+09:00"
   },
   {
@@ -378,225 +598,5 @@
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/070/G107001/20261224027/",
     "published": "2026-12-24T18:18:04+09:00"
-  },
-  {
-    "id": "rss-acce5d1e81b775168eb366a9f053dd85b383d101dde0019b64c43bbc90c9b65a",
-    "game": null,
-    "type": "その他",
-    "headline": "任天堂，AIによる画像認識技術に長けたPUXの連結子会社化を発表。「ポケットモンスター X・Y」などに画像認識エンジン「FaceU」を提供している会社",
-    "summary": "任天堂は本日，ソフトウェア開発会社PUXを2027年4月に連結子会社化すると発表した。PUXはAIを活用した画像認識技術に強みを持ち，「ポケットモンスターX・Y」などに画像認識エンジン「FaceU」を提供している。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/999/G999905/20261224026/",
-    "published": "2026-12-24T18:12:22+09:00"
-  },
-  {
-    "id": "rss-dbde3617e9848095283bdf7e8ea7fa2151ff872fe95babaff4ff5eb78d65380e",
-    "game": null,
-    "type": "発売",
-    "headline": "育成シミュレーション「グリザイア 集結の百果」，スマホ向けにリリース。初代主人公の娘を名乗る6人の少女が，20年後の未来から現れる",
-    "summary": "CLYREは本日，スマートフォンアプリ「グリザイア集結の百果」のAndroid版をリリースした。iOS版は12月21日から配信されている。本作は，「グリザイア」シリーズの歴代キャラクターが集う育成シミュレーションゲームだ。すごろく形式のト…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/037/G103778/20261224023/",
-    "published": "2026-12-24T18:07:02+09:00"
-  },
-  {
-    "id": "rss-a17dbd7cb7f988a8176a39b5a683da6f9d226003fd7a1e53f80ba964f6d10aa3",
-    "game": null,
-    "type": "その他",
-    "headline": "自分の台詞と行動で運命を切り拓く。自由入力で物語を動かせる対話型ストーリーアプリ「ISEKAI ZERO」の遊び方を教えます【PR】",
-    "summary": "用意された選択肢から答えを選ぶのではなく，主人公の台詞や行動を日本語で自由に入力して物語を楽しめる。対話型ストーリー（AIロールプレイ）アプリ「ISEKAIZERO」の基本的な遊び方，入力によって変わる会話，そして注目の作品では「どんな役…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/068/G106818/20261215036/",
-    "published": "2026-12-24T18:00:00+09:00"
-  },
-  {
-    "id": "rss-dc50845b8d58231c05480bd7621ab02b1b57c5cf34cff40ee2c1c6e59d468ec3",
-    "game": null,
-    "type": "その他",
-    "headline": "「ドラゴンボールZ」のトランプ全6種がクラウドファンディング中。香港のTCCが公式ライセンス取得をアナウンス",
-    "summary": "香港のトランプメーカーTCCは，公式ライセンスを取得したとする「ドラゴンボールZ」のトランプ「DragonBallZPlayingCards」のクラウドファンディングを実施している。期間は2027年1月4日23：58まで。悟空の変身やアニ…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/999/G999905/20261224024/",
-    "published": "2026-12-24T17:58:07+09:00"
-  },
-  {
-    "id": "rss-5fdf87cd1f1c75024183502a08a2a76cf91d4a4281b786a4596bbfa269583118",
-    "game": null,
-    "type": "イベント・ガチャ",
-    "headline": "ホロライブ「一伊那尓栖」コラボデザインのピラーレスPCケースやキーキャップ＆マウスパッドの第2次予約受付がスタート",
-    "summary": "2026年12月24日，リンクスインターナショナルは，「ホロライブ」所属の一伊那尓栖さんと，PC周辺機器メーカーのHYTEがコラボしたPCケース「HYTEY70TINinomaeIna'nis」および，キーキャップ＆マウスパッドのセットの…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/999/G999902/20261224022/",
-    "published": "2026-12-24T17:42:48+09:00"
-  },
-  {
-    "id": "rss-510a860f787f360073f9636ccfd1b525c9abbb66efcac7256031f42e5178ec4f",
-    "game": null,
-    "type": "その他",
-    "headline": "「ウルトラワイドディスプレイ」って実際どうなの？ PCゲーマーなら一度は抱く疑問を「INNOCN 49Q1R」で確かめてみた",
-    "summary": "「一度使うとやめられない」という話をよく耳にするウルトラワイドディスプレイ。49インチサイズで解像度5120×1440ドット，横幅120cmを超える湾曲型ディスプレイ「INNOCN49Q1R」で確かめてみた。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/999/G999902/20261222044/",
-    "published": "2026-12-24T17:00:00+09:00"
-  },
-  {
-    "id": "rss-280be4d690779602ed23643ce1e89450794e381c982822ad11f9fa57268fe401",
-    "game": null,
-    "type": "発売",
-    "headline": "「みんなで探せ！マドリカ不動産の出口」，Switch2向けに本日発売。画面を見る1人の言葉を頼りに，紙のタイルで間取り図を作る協力パズル",
-    "summary": "ギフトテンインダストリは本日，Switch2向けソフト「みんなで探せ！マドリカ不動産の出口」を発売した。本作は，2人から4人でテーブルを囲んで遊ぶ協力パズルゲームだ。迷宮になったオフィスから友人を助け出すため，画面を見る1人は中の様子を言…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/069/G106995/20261224021/",
-    "published": "2026-12-24T16:45:48+09:00"
-  },
-  {
-    "id": "rss-b38ed6ff14c73179ffdbd1b0ed22a1357626394639729ec2200a70af763415ee",
-    "game": null,
-    "type": "イベント・ガチャ",
-    "headline": "「銀魂 すまほ ばとるくろにくる」，2027年2月24日12：00にサービス終了。最終日まで復刻ガチャや覚醒イベントを開催予定",
-    "summary": "セガは2026年12月23日，スマートフォン向けコマンドバトルRPG「銀魂すまほばとるくろにくる」のサービスを2027年2月24日12：00に終了すると発表した。2026年2月4日のサービス開始から約1年での終了となる。残りの期間は復刻ガ…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/960/G096075/20261224019/",
-    "published": "2026-12-24T16:06:16+09:00"
-  },
-  {
-    "id": "rss-7dc6b781175e7f6d2a5282fba039ab730ee798b91cdfce512f6f6574bb64d1a8",
-    "game": null,
-    "type": "その他",
-    "headline": "「明日こそダイエットだ」を137回繰り返したら，親切な悪魔が減量プランを用意してくれた。デッキ構築型ストラテジー「食与罪 Feast&Sin」発表，Steamストアページを公開",
-    "summary": "BigDaeHwaeLabは本日，PC向け新作「食与罪Feast&Sin」を発表した。悪魔と28日間のダイエット契約を結んだ主人公が，摂取カロリーに気を配りながら，料理カードでポーカーの役を作り，食欲を満たしていく。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/069/G106990/20261224017/",
-    "published": "2026-12-24T15:52:14+09:00"
-  },
-  {
-    "id": "rss-4f317730b1f3ca4b22fe29cdc2e206c2eeeeaf4c22442da10fd08a81edb371bb",
-    "game": null,
-    "type": "アップデート",
-    "headline": "巨人警官の監視から逃れる脱出シム「Militsioner」の体験版がアップデート。雪に覆われた街からの脱出に挑め",
-    "summary": "TALLBOYSは，CRITICALREFLEXがパブリッシングを行う一人称視点の脱出シミュレーション「Militsioner」のPC向け体験版をアップデートした。街全体が雪に覆われたほか，巨人警官をひどく失望させると猛吹雪が発生するよう…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/760/G076023/20261224018/",
-    "published": "2026-12-24T15:04:32+09:00"
-  },
-  {
-    "id": "rss-ce542e3de5a154150c4e5fdda2ae859ae57f029c8e19728b120da8d6b167d0ca",
-    "game": null,
-    "type": "発売",
-    "headline": "スマホ向け謎解きゲーム「コードギアス 反逆のルルーシュ ゼロからの指令」，本日発売。黒の騎士団の一員として，ゼロが出す謎に挑む",
-    "summary": "TIAMは本日，スマートフォンアプリ「コードギアス反逆のルルーシュゼロからの指令」を発売した。本作は，アニメ「コードギアス反逆のルルーシュ」をもとにした謎解きゲームだ。プレイヤーは，仮面の男・ゼロが出す謎を解き，ゼロの信頼を得ていく。謎は…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/069/G106984/20261224016/",
-    "published": "2026-12-24T14:41:45+09:00"
-  },
-  {
-    "id": "rss-4b6e35d9d5709c7bc6522423a5a309479c2869f50353a2ae8f7371882ee1eef6",
-    "game": null,
-    "type": "その他",
-    "headline": "ATARIの「センティピード」45周年記念腕時計が登場。秒針のセンティピードが文字盤をめぐる，クールなデザイン",
-    "summary": "腕時計メーカーのNUBEOは，ATARIの「センティピード」45周年記念腕時計「TORRENTAUTOMATICATARICENTIPEDE45THLIMITEDEDITION」の予約を受け付けている。秒針のセンティピードが文字盤をめぐり…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/999/G999905/20261224015/",
-    "published": "2026-12-24T14:25:05+09:00"
-  },
-  {
-    "id": "rss-ada860196bddb5767314fb28c8cc2f0c3f61a616bc7826c2fb65f4389743cfb5",
-    "game": null,
-    "type": "イベント・ガチャ",
-    "headline": "「エターナルリターン」と「DJMAX RESPECT V」の相互コラボが始動。新曲「REMEDY」やコラボスキンが登場【PR】",
-    "summary": "NimbleNeuronは，PC向け対戦ゲーム「エターナルリターン」で，リズムゲーム「DJMAXRESPECTV」とのコラボを2026年12月23日に開始した。両作品のキャラクターが共演する新曲「REMEDY」のMVも公開され，ゲーム内に…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/500/G050032/20261222021/",
-    "published": "2026-12-24T14:00:00+09:00"
-  },
-  {
-    "id": "rss-2c458ee587825e0604c684b3c2338806f60a4006677f5e5861078ee37e30ed5e",
-    "game": null,
-    "type": "セール",
-    "headline": "「ホグワーツ・レガシー」がセールで90％オフに。Steam / PS Storeにて1000円以下で購入できる",
-    "summary": "WarnerBros.Gamesは，オープンワールドアクションRPG「ホグワーツ・レガシー」のセールをSteam，PSStore，NintendoStoreで実施している。Steam，PSStoreでは90％オフの特別価格で販売されており…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/529/G052960/20261224014/",
-    "published": "2026-12-24T13:50:17+09:00"
-  },
-  {
-    "id": "rss-f2686812a22184e20e46a432ad8f928cfe5c930948fe2e3ff325f8387e4d52cd",
-    "game": null,
-    "type": "発売",
-    "headline": "ダンジョン探索のアクションパートとパン屋経営のシミュレーションパートが融合した「Aeruta（アルタ）」のPS5/Switch向けパッケージ版，本日発売",
-    "summary": "グラビティゲームアライズは本日，ダンジョン探索×パン屋経営のハイブリッドアクションRPG「Aeruta（アルタ）」のPS5/Switch向けパッケージ版を発売した。冒険者を目指しているキツネの少女「チャヤ」がひょんなことからパン屋でも働く…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/029/G102919/20261224007/",
-    "published": "2026-12-24T13:34:28+09:00"
-  },
-  {
-    "id": "rss-e11ffa3b090416ea88f54f3e0391afecb7664dc5f5f232e585445c7aa9c3c8a7",
-    "game": null,
-    "type": "その他",
-    "headline": "プラチナゲームズ，神谷英樹氏が手掛けていた「プロジェクト G.G.」の開発休止を発表。稲葉敦志社長が従来の開発手法の限界を認める",
-    "summary": "プラチナゲームズは2026年12月23日，神谷英樹氏がディレクターを務めていた「プロジェクトG.G.」の開発を休止していることを明らかにした。稲葉敦志社長は従来の開発手法の限界を認め，全社的な開発体制の改革について語った。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/497/G049798/20261224013/",
-    "published": "2026-12-24T13:20:52+09:00"
-  },
-  {
-    "id": "rss-89949b959c8061ba46de9af8a1f292cf1f050c2c186d6c342e72f9b80c687aa1",
-    "game": null,
-    "type": "発売",
-    "headline": "「Wizardry Selection ウィザードリィVI 禁断の魔筆 1995年版」，SFC版の手応えと遊びやすさを選べる2つの冒険モードを公開",
-    "summary": "ドリコムは本日，2027年に発売予定の3DダンジョンRPG「WizardrySelectionウィザードリィVI禁断の魔筆1995年版」の最新情報を公開した。スーパーファミコン版の仕様を再現するモードと，遊びやすさを重視したモードを選べる…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/042/G104292/20261224011/",
-    "published": "2026-12-24T13:10:51+09:00"
-  },
-  {
-    "id": "rss-aa0e8ab1baf6d75b3a68296d9e3db67bade1cb169f62c78873d9592a8731c7ce",
-    "game": null,
-    "type": "発売",
-    "headline": "「ゆるキャン△ みんなでワチャワチャ！キャンピングクック！」，Switch/スマホ版を本日リリース。最大4人で協力し，テント設営や料理をこなす",
-    "summary": "enishは本日，「ゆるキャン△みんなでワチャワチャ！キャンピングクック！」のSwitch/スマホ版をリリースした。TVアニメ「ゆるキャン△」を原作とするアクションゲームで，なでしこやリンたちを操作し，制限時間内にテントの設営や料理をこな…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/945/G094526/20261224009/",
-    "published": "2026-12-24T13:03:02+09:00"
-  },
-  {
-    "id": "rss-556a94bb34cc8788d8924c1815970a23aa3476463b0e2585b05847cf64302b72",
-    "game": null,
-    "type": "イベント・ガチャ",
-    "headline": "GO1選手が優勝し“2億の男”となった「SNK World Championship 2026 Finals」レポート。2027年は日本で開催",
-    "summary": "2026年12月27日から29日に開催されたコミュニティイベント「DreamHackStockholm」で，SNKの格闘ゲームタイトルの世界チャンピオンを決める「SNKWorldChampionship2026Finals」が行われた。今…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/649/G064915/20261209026/",
-    "published": "2026-12-24T13:00:00+09:00"
-  },
-  {
-    "id": "rss-7e92ee3a2628c359980f92b7eee4a65df158d84c406ce4c20d761e29c9824c33",
-    "game": null,
-    "type": "大会",
-    "headline": "日本のeスポーツコミュニティには「3〜4倍の成長余地」。SNKのeスポーツ責任者・サヒル氏が語るグローバル戦略と地域密着のコミュニティ施策",
-    "summary": "SNKの格闘ゲーム大会の集大成となる「SNKWorldChampionship2026」の決勝大会が行われた。その会場にて，SNKのeスポーツ展開を統括するグローバル・ヘッド・オブ・コンペティティブ・ゲーミングを務めるサヒル・クルカルニ氏…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/649/G064915/20261210025/",
-    "published": "2026-12-24T13:00:00+09:00"
-  },
-  {
-    "id": "rss-984464f218840fb04dd0443022d72e2e0226df1a89766daaecc1252c0d309ec4",
-    "game": null,
-    "type": "イベント・ガチャ",
-    "headline": "海外ファンの熱気から「餓狼伝説 CotW」のアート，他社コラボの監修まで。おぐらえいすけ氏が語るシリーズ制作の舞台裏",
-    "summary": "スウェーデン・ストックホルムで開催された大型ゲームイベント「DreamHackStockholm」。その会場で，SNKのアートディレクターを務めるおぐらえいすけ氏に話を聞く機会を得た。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/649/G064915/20261210026/",
-    "published": "2026-12-24T13:00:00+09:00"
-  },
-  {
-    "id": "rss-50249f7fc33d1618603eba02c54d50865c7469135ed75a76629335df94bccc9b",
-    "game": null,
-    "type": "イベント・ガチャ",
-    "headline": "第77回NHK紅白歌合戦に「スーパーマリオ」や「ポケモン」が登場。出演アーティストとコラボ",
-    "summary": "NHKは，第77回NHK紅白歌合戦で特別企画「世界が夢中！紅白ドリームエンタメショー」を実施すると発表した。ショーでは「スーパーマリオ」「ポケモン」「ONEPIECE(ワンピース)」「美少女戦士セーラームーン」が，紅白に出場するアーティス…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/991/G999109/20261224008/",
-    "published": "2026-12-24T12:37:56+09:00"
   }
 ]
