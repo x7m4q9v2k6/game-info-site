@@ -1,5 +1,25 @@
 [
   {
+    "id": "rss-852520454f04220077f4e48343a81c392f589fd5cd7bb7cf5dcf431156768fe3",
+    "game": null,
+    "type": "その他",
+    "headline": "「ペルソナ4 リバイバル」，雪の日に流れる楽曲「SNOWFLAKES -Revival-」の先行配信を開始。リリックビデオも公開",
+    "summary": "アトラスは本日（2026年12月25日），RPG「ペルソナ4リバイバル」に収録される楽曲「SNOWFLAKES-Revival-」の先行配信を開始した。「ペルソナ4」で雪の日に流れる楽曲を新たにアレンジしたもので，ボーカルは佐々木詩織さん…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/918/G091829/20261225073/",
+    "published": "2026-12-25T23:26:44+09:00"
+  },
+  {
+    "id": "rss-8fa7ee867f8f004d277af8132e925d3cc95cdba5b2069e2a985d4aee099594d3",
+    "game": null,
+    "type": "発売",
+    "headline": "日本のインディーゲームをSteam特設ページで紹介。「JAPAN INDIE GAME 祭」に出展する発売済みの国産インディーゲームの募集がスタート",
+    "summary": "映像産業振興機構は本日（2026年12月25日），2027年3月にSteamで開催予定の「JAPANINDIEGAME祭」の出展受付を開始した。対象はSteamで発売済みの国産インディーゲームで，約50作品を募集する。出展は無料で，応募の…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/991/G999101/20261225071/",
+    "published": "2026-12-25T22:00:19+09:00"
+  },
+  {
     "id": "rss-0dd9eeb7995ca384be108787196041f8bbe1287edafd58e3713c6ea639e5f10c",
     "game": 438104,
     "type": "イベント・ガチャ",
@@ -578,25 +598,5 @@
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/999/G999905/20261224029/",
     "published": "2026-12-24T18:49:10+09:00"
-  },
-  {
-    "id": "rss-4a5affd05d699e3e76eea48d45a0709aa4a60c816635bd26fbb09589b508a6a1",
-    "game": null,
-    "type": "発売",
-    "headline": "「イントゥ・ザ・デッド：ダーケスト・デイズ」，6組12人の主人公やシェルター運営を紹介。物資が限られた街からの脱出を目指す",
-    "summary": "スパイク・チュンソフトは，2027年3月12日に発売予定の「イントゥ・ザ・デッド：ダーケスト・デイズ」の最新情報を公開した。主人公は，異なる能力や固有の物語を持つ6組12人だ。ゾンビがあふれる街での物資調達や，生存者に仕事を割り当てるシェ…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/034/G103463/20261224030/",
-    "published": "2026-12-24T18:47:54+09:00"
-  },
-  {
-    "id": "rss-a6f991614a2c3abd966eaba185c866df20ff9cbc6fc7da6ea430724c3608470a",
-    "game": null,
-    "type": "発売",
-    "headline": "精密エイムが求められる2Dガンアクション「Project Revenant」，PS5向け体験版の配信がスタート",
-    "summary": "MAYFLYは本日（2026年12月24日），開発中の2D横スクロールガンアクション「ProjectRevenant」のPS5向け体験版をPlayStationStoreで配信開始した。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/070/G107001/20261224027/",
-    "published": "2026-12-24T18:18:04+09:00"
   }
 ]
