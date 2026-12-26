@@ -1,5 +1,15 @@
 [
   {
+    "id": "rss-00c3c1990007efd76326c032fd78456bfb6da1ec5edc7226fa3bf268c882848c",
+    "game": null,
+    "type": "その他",
+    "headline": "TVアニメ「機動戦士ガンダムRG XARX-ZERO」，2027年4月放送開始。新作ゲーム「GUNDAM ROGUE ORBIT」と世界観を共有する“RGプロジェクト”の一環",
+    "summary": "フジテレビは本日（2026年12月26日），新作TVアニメ「機動戦士ガンダムRGXARX-ZERO（アレックスゼロ）」を2027年4月から全国ネットで放送すると発表した。本作は，新作アクションゲーム「GUNDAMROGUEORBIT」と世…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/013/G101360/20261225072/",
+    "published": "2026-12-26T22:30:00+09:00"
+  },
+  {
     "id": "rss-e5238c97f7d27ab472d39c85358a6ea26c2ec537c99066c5f8d9161b591ca1c8",
     "game": null,
     "type": "その他",
@@ -588,15 +598,5 @@
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/022/G102284/20261224041/",
     "published": "2026-12-24T20:50:16+09:00"
-  },
-  {
-    "id": "rss-5651d6e8aa7ed5903f947c7eed7a1e74ab7608f09ad7257f8ff1d820afa6629c",
-    "game": null,
-    "type": "その他",
-    "headline": "仲間と一緒に地球をまるごと剥がす。インクリメンタルゲーム「Peel the Earth」，体験版をSteamで公開",
-    "summary": "LoertingGamesは本日，kohlgamesが開発したPC用ソフト「PeeltheEarth」の体験版をSteamで公開した。最大4人で遊べる本作は，仲間とともに「地球をまるごと剥がす」という途方もない仕事に挑むゲームだ。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/070/G107006/20261224038/",
-    "published": "2026-12-24T20:23:38+09:00"
   }
 ]
