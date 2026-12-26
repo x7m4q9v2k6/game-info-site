@@ -108,24 +108,6 @@
     "official": "https://www.d3p.co.jp/edf_switch2/edf6/"
   },
   {
-    "id": 475422,
-    "game": 475422,
-    "name": "Heavy Duty 発売",
-    "type": "発売",
-    "start": "2026-12-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/heavy-duty--1"
-  },
-  {
-    "id": 536994,
-    "game": 536994,
-    "name": "Little Avenues 発売",
-    "type": "発売",
-    "start": "2026-12-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/little-avenues"
-  },
-  {
     "id": 183520,
     "game": 183520,
     "name": "Captain Nemo 発売",
@@ -952,6 +934,15 @@
     "start": "2027-02-18T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/whisk"
+  },
+  {
+    "id": 461053,
+    "game": 461053,
+    "name": "The Road of Dust and Sorrow 発売",
+    "type": "発売",
+    "start": "2027-02-19T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/the-road-of-dust-and-sorrow"
   },
   {
     "id": 505457,
