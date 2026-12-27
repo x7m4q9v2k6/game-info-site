@@ -180,51 +180,6 @@
     "official": "https://www.igdb.com/games/nonplatonic-forms"
   },
   {
-    "id": 448330,
-    "game": 448330,
-    "name": "极限竞速：地平线6 発売",
-    "type": "発売",
-    "start": "2027-01-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/forza-horizon-6"
-  },
-  {
-    "id": 486816,
-    "game": 486816,
-    "name": "Forza Horizon 6: Deluxe Edition 発売",
-    "type": "発売",
-    "start": "2027-01-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/forza-horizon-6-deluxe-edition"
-  },
-  {
-    "id": 487425,
-    "game": 487425,
-    "name": "新作学園RPG 発売",
-    "type": "発売",
-    "start": "2027-01-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/villion-code"
-  },
-  {
-    "id": 463945,
-    "game": 463945,
-    "name": "Everything Is Crab 発売",
-    "type": "発売",
-    "start": "2027-01-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/everything-is-crab"
-  },
-  {
-    "id": 439785,
-    "game": 439785,
-    "name": "Voivod: The Nuclear Warrior 発売",
-    "type": "発売",
-    "start": "2027-01-26T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/voivod-the-nuclear-warrior"
-  },
-  {
     "id": 511821,
     "game": 511821,
     "name": "Monster Nursery 発売",
@@ -468,6 +423,33 @@
     "official": "https://www.igdb.com/games/gal-guardians-servants-of-the-dark"
   },
   {
+    "id": 385435,
+    "game": 385435,
+    "name": "Our Freedom 発売",
+    "type": "発売",
+    "start": "2027-01-28T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/our-freedom"
+  },
+  {
+    "id": 510054,
+    "game": 510054,
+    "name": "Coloratura 発売",
+    "type": "発売",
+    "start": "2027-01-28T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/coloratura--1"
+  },
+  {
+    "id": 512542,
+    "game": 512542,
+    "name": "I Want to Play the Villain! 発売",
+    "type": "発売",
+    "start": "2027-01-28T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/i-want-to-play-the-villain"
+  },
+  {
     "id": 479242,
     "game": 479242,
     "name": "The Streamer's Alt Account Labyrinth 発売",
@@ -484,6 +466,15 @@
     "start": "2027-01-29T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/tormentis"
+  },
+  {
+    "id": 475218,
+    "game": 475218,
+    "name": "Five More Minutes 発売",
+    "type": "発売",
+    "start": "2027-01-29T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/five-more-minutes"
   },
   {
     "id": 528677,
@@ -808,339 +799,6 @@
     "start": "2027-02-16T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/witchfire"
-  },
-  {
-    "id": 504707,
-    "game": 504707,
-    "name": "Among Us Story: On Guard 発売",
-    "type": "発売",
-    "start": "2027-02-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/among-us-story-on-guard"
-  },
-  {
-    "id": 487496,
-    "game": 487496,
-    "name": "WheelMates 発売",
-    "type": "発売",
-    "start": "2027-02-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/wheelmates"
-  },
-  {
-    "id": 447977,
-    "game": 447977,
-    "name": "Blades for Hire 発売",
-    "type": "発売",
-    "start": "2027-02-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/blades-for-hire"
-  },
-  {
-    "id": 476201,
-    "game": 476201,
-    "name": "Zeverland 発売",
-    "type": "発売",
-    "start": "2027-02-17T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/zeverland"
-  },
-  {
-    "id": 192550,
-    "game": 192550,
-    "name": "Fable 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fable--1"
-  },
-  {
-    "id": 448210,
-    "game": 448210,
-    "name": "女神异闻录４ Revival 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/persona-4-revival"
-  },
-  {
-    "id": 505121,
-    "game": 505121,
-    "name": "Persona 4 Revival: Limited Box 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/persona-4-revival-limited-box"
-  },
-  {
-    "id": 505184,
-    "game": 505184,
-    "name": "Persona 4 Revival: Digital Deluxe Edition 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/persona-4-revival-digital-deluxe-edition"
-  },
-  {
-    "id": 507692,
-    "game": 507692,
-    "name": "Fable: Premium Edition 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/fable-premium-edition"
-  },
-  {
-    "id": 507470,
-    "game": 507470,
-    "name": "Persona 4 Revival: Digital Premium Edition 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/persona-4-revival-digital-premium-edition"
-  },
-  {
-    "id": 449047,
-    "game": 449047,
-    "name": "Mr Magpie's Harmless Card Game 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/mr-magpies-harmless-card-game"
-  },
-  {
-    "id": 249730,
-    "game": 249730,
-    "name": "デスパーク2 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/death-park-2"
-  },
-  {
-    "id": 534304,
-    "game": 534304,
-    "name": "Monster Jam Mania 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/monster-jam-mania"
-  },
-  {
-    "id": 485020,
-    "game": 485020,
-    "name": "Whisk 発売",
-    "type": "発売",
-    "start": "2027-02-18T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/whisk"
-  },
-  {
-    "id": 461053,
-    "game": 461053,
-    "name": "The Road of Dust and Sorrow 発売",
-    "type": "発売",
-    "start": "2027-02-19T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-road-of-dust-and-sorrow"
-  },
-  {
-    "id": 505457,
-    "game": 505457,
-    "name": "Atelier Karia: The Night Kingdom & the Guide of Memories 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories"
-  },
-  {
-    "id": 516947,
-    "game": 516947,
-    "name": "Atelier Karia: The Night Kingdom & the Guide of Memories - GS Saikyou Galaxy Combo Set 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-gs-saikyou-galaxy-combo-set"
-  },
-  {
-    "id": 516948,
-    "game": 516948,
-    "name": "Atelier Karia: The Night Kingdom & the Guide of Memories - Animate Limited Set 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-animate-limited-set"
-  },
-  {
-    "id": 516950,
-    "game": 516950,
-    "name": "Atelier Karia: The Night Kingdom & the Guide of Memories - Famitsu DX Pack 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-famitsu-dx-pack"
-  },
-  {
-    "id": 516951,
-    "game": 516951,
-    "name": "Atelier Karia: The Night Kingdom & the Guide of Memories - Gamers Super Limited Edition 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-gamers-super-limited-edition"
-  },
-  {
-    "id": 516952,
-    "game": 516952,
-    "name": "Atelier Karia: The Night Kingdom & the Guide of Memories - Rakuten Books Exclusive Set 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-rakuten-books-exclusive-set"
-  },
-  {
-    "id": 516957,
-    "game": 516957,
-    "name": "Atelier Karia: The Night Kingdom & the Guide of Memories - WonderGOO Original Limited Set 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-wondergoo-original-limited-set"
-  },
-  {
-    "id": 516942,
-    "game": 516942,
-    "name": "Atelier Karia: The Night Kingdom & the Guide of Memories - Premium Box 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-premium-box"
-  },
-  {
-    "id": 516946,
-    "game": 516946,
-    "name": "Atelier Karia: The Night Kingdom & the Guide of Memories - Special Premium Box 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-special-premium-box"
-  },
-  {
-    "id": 127304,
-    "game": 127304,
-    "name": "Ys VIII: Lacrimosa of Dana 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/ys-viii-lacrimosa-of-dana"
-  },
-  {
-    "id": 526573,
-    "game": 526573,
-    "name": "Azure Memoria 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/azure-memoria"
-  },
-  {
-    "id": 383543,
-    "game": 383543,
-    "name": "D.C.5: Da Capo 5 Future Link 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/d-dot-c-5-da-capo-5-future-link"
-  },
-  {
-    "id": 513757,
-    "game": 513757,
-    "name": "Seeker Eye 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/seeker-eye"
-  },
-  {
-    "id": 494158,
-    "game": 494158,
-    "name": "デモンキルデモン 〜黄泉1984〜 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/demon-kill-demon-yomi-1984"
-  },
-  {
-    "id": 528955,
-    "game": 528955,
-    "name": "Atelier Karia: The Night Kingdom & the Guide of Memories - Amiami Limited Edition 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-amiami-limited-edition"
-  },
-  {
-    "id": 528957,
-    "game": 528957,
-    "name": "Atelier Karia: The Night Kingdom & the Guide of Memories - 7net Limited 4-Pieces A6 Acrylic Plate Set 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-7net-limited-4-pieces-a6-acrylic-plate-set"
-  },
-  {
-    "id": 530961,
-    "game": 530961,
-    "name": "D.C.5: Da Capo 5 Future Link - Complete Limited Edition 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/d-dot-c-5-da-capo-5-future-link-complete-limited-edition"
-  },
-  {
-    "id": 517312,
-    "game": 517312,
-    "name": "Aria Blue I: Natsuoto 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/aria-blue-i-natsuoto"
-  },
-  {
-    "id": 519921,
-    "game": 519921,
-    "name": "Aria Blue I: Natsuoto - Famitsu DX Pack 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/aria-blue-i-natsuoto-famitsu-dx-pack"
-  },
-  {
-    "id": 519922,
-    "game": 519922,
-    "name": "Aria Blue I: Natsuoto - WonderGOO Original Limited Set 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/aria-blue-i-natsuoto-wondergoo-original-limited-set"
-  },
-  {
-    "id": 182370,
-    "game": 182370,
-    "name": "The Liar Princess and the Blind Prince 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-liar-princess-and-the-blind-prince"
-  },
-  {
-    "id": 473609,
-    "game": 473609,
-    "name": "The Detectorist Guild 発売",
-    "type": "発売",
-    "start": "2027-02-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-detectorist-guild"
   },
   {
     "id": 243071,
