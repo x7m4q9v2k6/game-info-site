@@ -108,24 +108,6 @@
     "official": "https://www.d3p.co.jp/edf_switch2/edf6/"
   },
   {
-    "id": 183520,
-    "game": 183520,
-    "name": "Captain Nemo 発売",
-    "type": "発売",
-    "start": "2026-12-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/captain-nemo"
-  },
-  {
-    "id": 406174,
-    "game": 406174,
-    "name": "Mourning Tide 発売",
-    "type": "発売",
-    "start": "2026-12-28T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/mourning-tide"
-  },
-  {
     "id": 412187,
     "game": 412187,
     "name": "Ghost Keeper 発売",
@@ -178,60 +160,6 @@
     "start": "2026-12-30T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/nonplatonic-forms"
-  },
-  {
-    "id": 511821,
-    "game": 511821,
-    "name": "Monster Nursery 発売",
-    "type": "発売",
-    "start": "2027-01-27T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/monster-nursery"
-  },
-  {
-    "id": 369682,
-    "game": 369682,
-    "name": "Prison of Husks 発売",
-    "type": "発売",
-    "start": "2027-01-27T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/prison-of-husks"
-  },
-  {
-    "id": 512682,
-    "game": 512682,
-    "name": "Caladrius 2: Dark Element 発売",
-    "type": "発売",
-    "start": "2027-01-27T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/caladrius-2-dark-element"
-  },
-  {
-    "id": 472243,
-    "game": 472243,
-    "name": "Formido 発売",
-    "type": "発売",
-    "start": "2027-01-27T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/formido"
-  },
-  {
-    "id": 433047,
-    "game": 433047,
-    "name": "歌兽经理 発売",
-    "type": "発売",
-    "start": "2027-01-27T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/rockbeasts"
-  },
-  {
-    "id": 365621,
-    "game": 365621,
-    "name": "Hollow Home 発売",
-    "type": "発売",
-    "start": "2027-01-27T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/hollow-home"
   },
   {
     "id": 462040,
@@ -799,6 +727,96 @@
     "start": "2027-02-16T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/witchfire"
+  },
+  {
+    "id": 504707,
+    "game": 504707,
+    "name": "Among Us Story: On Guard 発売",
+    "type": "発売",
+    "start": "2027-02-17T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/among-us-story-on-guard"
+  },
+  {
+    "id": 487496,
+    "game": 487496,
+    "name": "WheelMates 発売",
+    "type": "発売",
+    "start": "2027-02-17T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/wheelmates"
+  },
+  {
+    "id": 447977,
+    "game": 447977,
+    "name": "Blades for Hire 発売",
+    "type": "発売",
+    "start": "2027-02-17T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/blades-for-hire"
+  },
+  {
+    "id": 476201,
+    "game": 476201,
+    "name": "Zeverland 発売",
+    "type": "発売",
+    "start": "2027-02-17T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/zeverland"
+  },
+  {
+    "id": 192550,
+    "game": 192550,
+    "name": "Fable 発売",
+    "type": "発売",
+    "start": "2027-02-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/fable--1"
+  },
+  {
+    "id": 448210,
+    "game": 448210,
+    "name": "女神异闻录４ Revival 発売",
+    "type": "発売",
+    "start": "2027-02-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/persona-4-revival"
+  },
+  {
+    "id": 505121,
+    "game": 505121,
+    "name": "Persona 4 Revival: Limited Box 発売",
+    "type": "発売",
+    "start": "2027-02-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/persona-4-revival-limited-box"
+  },
+  {
+    "id": 505184,
+    "game": 505184,
+    "name": "Persona 4 Revival: Digital Deluxe Edition 発売",
+    "type": "発売",
+    "start": "2027-02-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/persona-4-revival-digital-deluxe-edition"
+  },
+  {
+    "id": 507692,
+    "game": 507692,
+    "name": "Fable: Premium Edition 発売",
+    "type": "発売",
+    "start": "2027-02-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/fable-premium-edition"
+  },
+  {
+    "id": 507470,
+    "game": 507470,
+    "name": "Persona 4 Revival: Digital Premium Edition 発売",
+    "type": "発売",
+    "start": "2027-02-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/persona-4-revival-digital-premium-edition"
   },
   {
     "id": 243071,
