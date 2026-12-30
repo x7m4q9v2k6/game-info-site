@@ -108,51 +108,6 @@
     "official": "https://www.d3p.co.jp/edf_switch2/edf6/"
   },
   {
-    "id": 530628,
-    "game": 530628,
-    "name": "The Sons of Bostan 発売",
-    "type": "発売",
-    "start": "2026-12-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-sons-of-bostan"
-  },
-  {
-    "id": 516362,
-    "game": 516362,
-    "name": "NonPlatonic Forms 発売",
-    "type": "発売",
-    "start": "2026-12-30T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/nonplatonic-forms"
-  },
-  {
-    "id": 479242,
-    "game": 479242,
-    "name": "The Streamer's Alt Account Labyrinth 発売",
-    "type": "発売",
-    "start": "2027-01-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/the-streamers-alt-account-labyrinth"
-  },
-  {
-    "id": 290320,
-    "game": 290320,
-    "name": "Tormentis 発売",
-    "type": "発売",
-    "start": "2027-01-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/tormentis"
-  },
-  {
-    "id": 475218,
-    "game": 475218,
-    "name": "Five More Minutes 発売",
-    "type": "発売",
-    "start": "2027-01-29T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/five-more-minutes"
-  },
-  {
     "id": 528677,
     "game": 528677,
     "name": "Heal Me Faster 発売",
@@ -756,6 +711,78 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-amiami-limited-edition"
   },
   {
+    "id": 528957,
+    "game": 528957,
+    "name": "Atelier Karia: The Night Kingdom & the Guide of Memories - 7net Limited 4-Pieces A6 Acrylic Plate Set 発売",
+    "type": "発売",
+    "start": "2027-02-25T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-7net-limited-4-pieces-a6-acrylic-plate-set"
+  },
+  {
+    "id": 530961,
+    "game": 530961,
+    "name": "D.C.5: Da Capo 5 Future Link - Complete Limited Edition 発売",
+    "type": "発売",
+    "start": "2027-02-25T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/d-dot-c-5-da-capo-5-future-link-complete-limited-edition"
+  },
+  {
+    "id": 517312,
+    "game": 517312,
+    "name": "Aria Blue I: Natsuoto 発売",
+    "type": "発売",
+    "start": "2027-02-25T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/aria-blue-i-natsuoto"
+  },
+  {
+    "id": 519921,
+    "game": 519921,
+    "name": "Aria Blue I: Natsuoto - Famitsu DX Pack 発売",
+    "type": "発売",
+    "start": "2027-02-25T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/aria-blue-i-natsuoto-famitsu-dx-pack"
+  },
+  {
+    "id": 519922,
+    "game": 519922,
+    "name": "Aria Blue I: Natsuoto - WonderGOO Original Limited Set 発売",
+    "type": "発売",
+    "start": "2027-02-25T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/aria-blue-i-natsuoto-wondergoo-original-limited-set"
+  },
+  {
+    "id": 182370,
+    "game": 182370,
+    "name": "The Liar Princess and the Blind Prince 発売",
+    "type": "発売",
+    "start": "2027-02-25T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/the-liar-princess-and-the-blind-prince"
+  },
+  {
+    "id": 473609,
+    "game": 473609,
+    "name": "The Detectorist Guild 発売",
+    "type": "発売",
+    "start": "2027-02-25T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/the-detectorist-guild"
+  },
+  {
+    "id": 444655,
+    "game": 444655,
+    "name": "Warhammer 40,000: Dark Heresy 発売",
+    "type": "発売",
+    "start": "2027-02-25T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/warhammer-40000-dark-heresy"
+  },
+  {
     "id": 243071,
     "game": 243071,
     "name": "アイプラ 発売",
@@ -1132,6 +1159,15 @@
     "start": "2027-03-18T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/the-duskbloods"
+  },
+  {
+    "id": 539785,
+    "game": 539785,
+    "name": "Blinkino Fishing 発売",
+    "type": "発売",
+    "start": "2027-03-18T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/blinkino-fishing"
   },
   {
     "id": 230213,
