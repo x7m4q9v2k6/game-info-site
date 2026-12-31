@@ -108,6 +108,240 @@
     "official": "https://www.d3p.co.jp/edf_switch2/edf6/"
   },
   {
+    "id": 419205,
+    "game": 419205,
+    "name": "Kitchen Wars 発売",
+    "type": "発売",
+    "start": "2027-01-04T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/kitchen-wars"
+  },
+  {
+    "id": 358580,
+    "game": 358580,
+    "name": "Waking Tides 発売",
+    "type": "発売",
+    "start": "2027-01-05T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/waking-tides"
+  },
+  {
+    "id": 429586,
+    "game": 429586,
+    "name": "Gravity Storm: First Mission 発売",
+    "type": "発売",
+    "start": "2027-01-06T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/gravity-storm-first-mission"
+  },
+  {
+    "id": 536569,
+    "game": 536569,
+    "name": "Fallwing 発売",
+    "type": "発売",
+    "start": "2027-01-06T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/fallwing"
+  },
+  {
+    "id": 538894,
+    "game": 538894,
+    "name": "Arcanadea: Gleam Gatherers 発売",
+    "type": "発売",
+    "start": "2027-01-06T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/arcanadea-gleam-gatherers"
+  },
+  {
+    "id": 478225,
+    "game": 478225,
+    "name": "Armatus 発売",
+    "type": "発売",
+    "start": "2027-01-07T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/armatus"
+  },
+  {
+    "id": 477235,
+    "game": 477235,
+    "name": "BrokenLore: Ascend 発売",
+    "type": "発売",
+    "start": "2027-01-07T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/brokenlore-ascend"
+  },
+  {
+    "id": 372981,
+    "game": 372981,
+    "name": "Emberville 発売",
+    "type": "発売",
+    "start": "2027-01-07T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/emberville"
+  },
+  {
+    "id": 241008,
+    "game": 241008,
+    "name": "Breaking Gates 発売",
+    "type": "発売",
+    "start": "2027-01-07T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/breaking-gates"
+  },
+  {
+    "id": 535685,
+    "game": 535685,
+    "name": "Pyramids 発売",
+    "type": "発売",
+    "start": "2027-01-07T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/pyramids--1"
+  },
+  {
+    "id": 348238,
+    "game": 348238,
+    "name": "Everholm 発売",
+    "type": "発売",
+    "start": "2027-01-07T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/everholm"
+  },
+  {
+    "id": 299405,
+    "game": 299405,
+    "name": "Is Simon There? 発売",
+    "type": "発売",
+    "start": "2027-01-07T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/is-simon-there"
+  },
+  {
+    "id": 241408,
+    "game": 241408,
+    "name": "Zaos 発売",
+    "type": "発売",
+    "start": "2027-01-08T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/zaos"
+  },
+  {
+    "id": 440741,
+    "game": 440741,
+    "name": "余烬之刃 発売",
+    "type": "発売",
+    "start": "2027-01-08T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/ember-and-blade"
+  },
+  {
+    "id": 529424,
+    "game": 529424,
+    "name": "恋爱，初次见面 発売",
+    "type": "発売",
+    "start": "2027-01-08T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/koihaji-loser-to-lover"
+  },
+  {
+    "id": 239325,
+    "game": 239325,
+    "name": "Idlescape 発売",
+    "type": "発売",
+    "start": "2027-01-08T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/idlescape"
+  },
+  {
+    "id": 475083,
+    "game": 475083,
+    "name": "The Hambagu Shop 発売",
+    "type": "発売",
+    "start": "2027-01-11T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/the-hambagu-shop"
+  },
+  {
+    "id": 538076,
+    "game": 538076,
+    "name": "Climb to the King 発売",
+    "type": "発売",
+    "start": "2027-01-11T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/climb-to-the-king"
+  },
+  {
+    "id": 410154,
+    "game": 410154,
+    "name": "The End of History 発売",
+    "type": "発売",
+    "start": "2027-01-11T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/the-end-of-history"
+  },
+  {
+    "id": 502715,
+    "game": 502715,
+    "name": "Fossilfuel 3 発売",
+    "type": "発売",
+    "start": "2027-01-11T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/fossilfuel-3"
+  },
+  {
+    "id": 510126,
+    "game": 510126,
+    "name": "Paper Shredder 発売",
+    "type": "発売",
+    "start": "2027-01-12T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/paper-shredder"
+  },
+  {
+    "id": 407220,
+    "game": 407220,
+    "name": "To Kill a God 発売",
+    "type": "発売",
+    "start": "2027-01-12T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/to-kill-a-god"
+  },
+  {
+    "id": 491149,
+    "game": 491149,
+    "name": "Meat Grinder 発売",
+    "type": "発売",
+    "start": "2027-01-12T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/meat-grinder--2"
+  },
+  {
+    "id": 538298,
+    "game": 538298,
+    "name": "Queue Crew: A Co-op Theme Park Game 発売",
+    "type": "発売",
+    "start": "2027-01-12T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/queue-crew-a-co-op-theme-park-game"
+  },
+  {
+    "id": 326724,
+    "game": 326724,
+    "name": "Race: Rocket Arena Car Extreme 発売",
+    "type": "発売",
+    "start": "2027-01-12T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/race-rocket-arena-car-extreme"
+  },
+  {
+    "id": 539461,
+    "game": 539461,
+    "name": "Super Smoothie 発売",
+    "type": "発売",
+    "start": "2027-01-13T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/super-smoothie"
+  },
+  {
     "id": 528677,
     "game": 528677,
     "name": "Heal Me Faster 発売",
@@ -115,15 +349,6 @@
     "start": "2027-01-31T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/heal-me-faster"
-  },
-  {
-    "id": 241408,
-    "game": 241408,
-    "name": "Zaos 発売",
-    "type": "発売",
-    "start": "2027-02-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/zaos"
   },
   {
     "id": 486440,
@@ -783,24 +1008,6 @@
     "official": "https://www.igdb.com/games/warhammer-40000-dark-heresy"
   },
   {
-    "id": 243071,
-    "game": 243071,
-    "name": "アイプラ 発売",
-    "type": "発売",
-    "start": "2027-03-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/idoly-pride"
-  },
-  {
-    "id": 303595,
-    "game": 303595,
-    "name": "Meg's Monster 発売",
-    "type": "発売",
-    "start": "2027-03-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/megs-monster"
-  },
-  {
     "id": 235993,
     "game": 235993,
     "name": "State of Decay 3 発売",
@@ -844,6 +1051,15 @@
     "start": "2027-03-03T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/matcho"
+  },
+  {
+    "id": 539930,
+    "game": 539930,
+    "name": "The Wuslers 発売",
+    "type": "発売",
+    "start": "2027-03-03T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/the-wuslers"
   },
   {
     "id": 504741,
@@ -997,6 +1213,15 @@
     "start": "2027-03-09T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/grave-seasons"
+  },
+  {
+    "id": 500824,
+    "game": 500824,
+    "name": "Aliens: Fireteam Elite 2 発売",
+    "type": "発売",
+    "start": "2027-03-09T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/aliens-fireteam-elite-2"
   },
   {
     "id": 455613,
@@ -1179,6 +1404,15 @@
     "official": "https://www.igdb.com/games/darkness-maze-cube--1"
   },
   {
+    "id": 441134,
+    "game": 441134,
+    "name": "Scale the Depths 発売",
+    "type": "発売",
+    "start": "2027-03-24T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/scale-the-depths"
+  },
+  {
     "id": 487070,
     "game": 487070,
     "name": "Super Battle Golf 発売",
@@ -1186,15 +1420,6 @@
     "start": "2027-03-25T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/super-battle-golf"
-  },
-  {
-    "id": 529424,
-    "game": 529424,
-    "name": "恋爱，初次见面 発売",
-    "type": "発売",
-    "start": "2027-03-25T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/koihaji-loser-to-lover"
   },
   {
     "id": 522359,
@@ -1285,5 +1510,167 @@
     "start": "2027-03-25T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/gungrave-g-dot-o-r-dot-e-blood-heat"
+  },
+  {
+    "id": 529295,
+    "game": 529295,
+    "name": "Sale a Devolver 発売",
+    "type": "発売",
+    "start": "2027-04-01T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/sale-a-devolver"
+  },
+  {
+    "id": 352349,
+    "game": 352349,
+    "name": "Toxic Crusaders 発売",
+    "type": "発売",
+    "start": "2027-04-01T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/toxic-crusaders--4"
+  },
+  {
+    "id": 478230,
+    "game": 478230,
+    "name": "Erosion 発売",
+    "type": "発売",
+    "start": "2027-04-02T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/erosion--1"
+  },
+  {
+    "id": 505090,
+    "game": 505090,
+    "name": "Spyro: A Realm Beyond 発売",
+    "type": "発売",
+    "start": "2027-04-02T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/spyro-a-realm-beyond"
+  },
+  {
+    "id": 379621,
+    "game": 379621,
+    "name": "Exodus 発売",
+    "type": "発売",
+    "start": "2027-04-07T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/exodus--5"
+  },
+  {
+    "id": 504721,
+    "game": 504721,
+    "name": "Final Fantasy VII Revelation 発売",
+    "type": "発売",
+    "start": "2027-04-07T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/final-fantasy-vii-revelation"
+  },
+  {
+    "id": 414553,
+    "game": 414553,
+    "name": "Psycho Dead 発売",
+    "type": "発売",
+    "start": "2027-04-15T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/psycho-dead"
+  },
+  {
+    "id": 505145,
+    "game": 505145,
+    "name": "Stronghold 4 発売",
+    "type": "発売",
+    "start": "2027-04-20T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/stronghold-4--1"
+  },
+  {
+    "id": 498521,
+    "game": 498521,
+    "name": "Kitaria Fables 2 発売",
+    "type": "発売",
+    "start": "2027-04-22T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/kitaria-fables-2"
+  },
+  {
+    "id": 540140,
+    "game": 540140,
+    "name": "Melty Blood: Twi-Lumina - First Press Limited Edition 発売",
+    "type": "発売",
+    "start": "2027-04-22T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/melty-blood-twi-lumina-first-press-limited-edition"
+  },
+  {
+    "id": 370984,
+    "game": 370984,
+    "name": "Design & Conjure 発売",
+    "type": "発売",
+    "start": "2027-04-23T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/design-and-conjure"
+  },
+  {
+    "id": 481249,
+    "game": 481249,
+    "name": "Mega Man: Dual Override 発売",
+    "type": "発売",
+    "start": "2027-04-23T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/mega-man-dual-override"
+  },
+  {
+    "id": 352852,
+    "game": 352852,
+    "name": "Mariachi Legends 発売",
+    "type": "発売",
+    "start": "2027-04-27T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/mariachi-legends"
+  },
+  {
+    "id": 379613,
+    "game": 379613,
+    "name": "Pony Island 2: Panda Circus 発売",
+    "type": "発売",
+    "start": "2027-04-27T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/pony-island-2-panda-circus"
+  },
+  {
+    "id": 462038,
+    "game": 462038,
+    "name": "Magical Girl: Taboo Village 発売",
+    "type": "発売",
+    "start": "2027-04-27T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/magical-girl-taboo-village--1"
+  },
+  {
+    "id": 239807,
+    "game": 239807,
+    "name": "Injustice 3 発売",
+    "type": "発売",
+    "start": "2027-04-27T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/injustice-3"
+  },
+  {
+    "id": 515258,
+    "game": 515258,
+    "name": "Sugar Lies 発売",
+    "type": "発売",
+    "start": "2027-04-28T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/sugar-lies"
+  },
+  {
+    "id": 418503,
+    "game": 418503,
+    "name": "Lords of the Fallen II 発売",
+    "type": "発売",
+    "start": "2027-04-29T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/lords-of-the-fallen-ii"
   }
 ]

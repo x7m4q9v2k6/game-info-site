@@ -166,24 +166,286 @@
     }
   },
   {
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc2f.jpg",
-    "id": 528677,
-    "title": "Heal Me Faster",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa8k9.jpg",
+    "id": 419205,
+    "title": "Kitchen Wars",
+    "genre": "格闘",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "PS5",
+      "Xbox One",
+      "Switch"
+    ],
+    "maker": "Perfect Gen",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/kitchen-wars",
+    "release": "2027-01-04",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8shq.jpg",
+    "id": 358580,
+    "title": "Waking Tides",
+    "genre": "アドベンチャー",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "maker": "AirshipFx",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/waking-tides",
+    "release": "2027-01-05",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocr4o.jpg",
+    "id": 429586,
+    "title": "Gravity Storm: First Mission",
+    "genre": "アクション",
+    "platforms": [
+      "Xbox Series X|S",
+      "PS4",
+      "PC",
+      "PS5",
+      "Xbox One"
+    ],
+    "maker": "Jampley Games",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/gravity-storm-first-mission",
+    "release": "2027-01-06",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzsp.jpg",
+    "id": 536569,
+    "title": "Fallwing",
+    "genre": "インディー",
+    "platforms": [
+      "iOS"
+    ],
+    "maker": "不明",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/fallwing",
+    "release": "2027-01-06",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe2eb.jpg",
+    "id": 538894,
+    "title": "Arcanadea: Gleam Gatherers",
     "genre": "RPG",
     "platforms": [
       "Android",
-      "PC",
-      "iOS",
-      "Mac"
+      "iOS"
     ],
-    "maker": "Grimlight Studios",
+    "maker": "Kotobukiya",
     "price": null,
     "online": null,
-    "official": "https://www.igdb.com/games/heal-me-faster",
-    "release": "2027-01-31",
+    "official": "https://www.igdb.com/games/arcanadea-gleam-gatherers",
+    "release": "2027-01-06",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coave0.jpg",
+    "id": 478225,
+    "title": "Armatus",
+    "genre": "RPG",
+    "platforms": [
+      "Xbox Series X|S",
+      "Switch 2",
+      "PC",
+      "PS5"
+    ],
+    "maker": "Fictions",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/armatus",
+    "release": "2027-01-07",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coau0q.jpg",
+    "id": 477235,
+    "title": "BrokenLore: Ascend",
+    "genre": "その他",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "PS5"
+    ],
+    "maker": "Serafini Productions",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/brokenlore-ascend",
+    "release": "2027-01-07",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjzu.jpg",
+    "id": 372981,
+    "title": "Emberville",
+    "genre": "RPG",
+    "platforms": [
+      "Linux",
+      "PC"
+    ],
+    "maker": "Cygnus Cross",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/emberville",
+    "release": "2027-01-07",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2kj4.jpg",
+    "id": 241008,
+    "title": "Breaking Gates",
+    "genre": "RPG",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "Xbox One"
+    ],
+    "maker": "Fredbear Games",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/breaking-gates",
+    "release": "2027-01-07",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyqe.jpg",
+    "id": 535685,
+    "title": "Pyramids",
+    "genre": "パズル",
+    "platforms": [
+      "Switch"
+    ],
+    "maker": "Virtuallyz Gaming",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/pyramids--1",
+    "release": "2027-01-07",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6g2l.jpg",
+    "id": 348238,
+    "title": "Everholm",
+    "genre": "RPG",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "PS5",
+      "Switch"
+    ],
+    "maker": "indie.io",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/everholm",
+    "release": "2027-01-07",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5hff.jpg",
+    "id": 299405,
+    "title": "Is Simon There?",
+    "genre": "アドベンチャー",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "PS5"
+    ],
+    "maker": "TurnVex",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/is-simon-there",
+    "release": "2027-01-07",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -206,10 +468,351 @@
     "price": null,
     "online": null,
     "official": "https://www.igdb.com/games/zaos",
-    "release": "2027-02-01",
+    "release": "2027-01-08",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwyc.jpg",
+    "id": 440741,
+    "title": "余烬之刃",
+    "genre": "RPG",
+    "platforms": [
+      "Linux",
+      "PC",
+      "PS5",
+      "Mac"
+    ],
+    "maker": "Line Games",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/ember-and-blade",
+    "release": "2027-01-08",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxii.jpg",
+    "id": 529424,
+    "title": "恋爱，初次见面",
+    "genre": "RPG",
+    "platforms": [
+      "PS4",
+      "PC",
+      "PS5",
+      "Switch"
+    ],
+    "maker": "AirVelocity",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/koihaji-loser-to-lover",
+    "release": "2027-01-08",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe3au.jpg",
+    "id": 239325,
+    "title": "Idlescape",
+    "genre": "格闘",
+    "platforms": [
+      "Web browser",
+      "Android",
+      "PC",
+      "iOS",
+      "Legacy Mobile Device"
+    ],
+    "maker": "Idlescape",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/idlescape",
+    "release": "2027-01-08",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaqr5.jpg",
+    "id": 475083,
+    "title": "The Hambagu Shop",
+    "genre": "シミュレーション",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "PS5",
+      "Switch"
+    ],
+    "maker": "Serafini Productions",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/the-hambagu-shop",
+    "release": "2027-01-11",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1ef.jpg",
+    "id": 538076,
+    "title": "Climb to the King",
+    "genre": "インディー",
+    "platforms": [
+      "Linux",
+      "Android",
+      "PC",
+      "iOS",
+      "Mac"
+    ],
+    "maker": "Kulak Solutions",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/climb-to-the-king",
+    "release": "2027-01-11",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob04c.jpg",
+    "id": 410154,
+    "title": "The End of History",
+    "genre": "RPG",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "PS5"
+    ],
+    "maker": "WorldMap",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/the-end-of-history",
+    "release": "2027-01-11",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc3rn.jpg",
+    "id": 502715,
+    "title": "Fossilfuel 3",
+    "genre": "シューティング",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "maker": "DangerousBob Studio LLC",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/fossilfuel-3",
+    "release": "2027-01-11",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocii4.jpg",
+    "id": 510126,
+    "title": "Paper Shredder",
+    "genre": "シミュレーション",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "maker": "Embers",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/paper-shredder",
+    "release": "2027-01-12",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8f56.jpg",
+    "id": 407220,
+    "title": "To Kill a God",
+    "genre": "RPG",
+    "platforms": [
+      "Xbox Series X|S",
+      "Linux",
+      "PC"
+    ],
+    "maker": "Glitch Factory",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/to-kill-a-god",
+    "release": "2027-01-12",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codh7l.jpg",
+    "id": 491149,
+    "title": "Meat Grinder",
+    "genre": "シミュレーション",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "PS5"
+    ],
+    "maker": "Ultimate Games",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/meat-grinder--2",
+    "release": "2027-01-12",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1pn.jpg",
+    "id": 538298,
+    "title": "Queue Crew: A Co-op Theme Park Game",
+    "genre": "シミュレーション",
+    "platforms": [
+      "PC",
+      "PS5"
+    ],
+    "maker": "Pigeon-G",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/queue-crew-a-co-op-theme-park-game",
+    "release": "2027-01-12",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co66dt.jpg",
+    "id": 326724,
+    "title": "Race: Rocket Arena Car Extreme",
+    "genre": "シューティング",
+    "platforms": [
+      "Android",
+      "PC",
+      "iOS",
+      "Switch"
+    ],
+    "maker": "SMOKOKO LTD",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/race-rocket-arena-car-extreme",
+    "release": "2027-01-12",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe3r0.jpg",
+    "id": 539461,
+    "title": "Super Smoothie",
+    "genre": "パズル",
+    "platforms": [
+      "iOS",
+      "Mac"
+    ],
+    "maker": "Leuvsion",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/super-smoothie",
+    "release": "2027-01-13",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc2f.jpg",
+    "id": 528677,
+    "title": "Heal Me Faster",
+    "genre": "RPG",
+    "platforms": [
+      "Android",
+      "PC",
+      "iOS",
+      "Mac"
+    ],
+    "maker": "Grimlight Studios",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/heal-me-faster",
+    "release": "2027-01-31",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -237,8 +840,8 @@
     "official": "https://www.igdb.com/games/foxy-dumplings",
     "release": "2027-02-01",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -267,8 +870,8 @@
     "official": "https://www.igdb.com/games/space-grunts-chrono-shard",
     "release": "2027-02-01",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -291,8 +894,8 @@
     "official": "https://www.igdb.com/games/elta-defy-all-gods",
     "release": "2027-02-02",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -318,8 +921,8 @@
     "official": "https://www.igdb.com/games/tales-of-tuscany",
     "release": "2027-02-02",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -342,8 +945,8 @@
     "official": "https://www.igdb.com/games/metro-2039",
     "release": "2027-02-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -367,8 +970,8 @@
     "official": "https://www.igdb.com/games/muramasa-revenant-blades",
     "release": "2027-02-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -394,8 +997,8 @@
     "official": "https://www.igdb.com/games/he-man-and-the-masters-of-the-universe-dragon-pearl-of-destruction",
     "release": "2027-02-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -420,8 +1023,8 @@
     "official": "https://www.igdb.com/games/romancing-saga-3-destinies-united",
     "release": "2027-02-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -444,8 +1047,8 @@
     "official": "https://www.igdb.com/games/metro-2039-deluxe-edition",
     "release": "2027-02-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -469,8 +1072,8 @@
     "official": "https://www.igdb.com/games/they-are-here-alien-abduction-horror",
     "release": "2027-02-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -494,8 +1097,8 @@
     "official": "https://www.igdb.com/games/curse-warrior--1",
     "release": "2027-02-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -520,8 +1123,8 @@
     "official": "https://www.igdb.com/games/sopa-tale-of-the-stolen-potato",
     "release": "2027-02-05",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -548,8 +1151,8 @@
     "official": "https://www.igdb.com/games/isekai-rondo-otogi",
     "release": "2027-02-05",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -570,8 +1173,8 @@
     "official": "https://www.igdb.com/games/wild-life",
     "release": "2027-02-08",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -592,8 +1195,8 @@
     "official": "https://www.igdb.com/games/outward-2",
     "release": "2027-02-08",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -614,8 +1217,8 @@
     "official": "https://www.igdb.com/games/wardens-of-avalon",
     "release": "2027-02-09",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -638,8 +1241,8 @@
     "official": "https://www.igdb.com/games/rideshare-stimulator",
     "release": "2027-02-09",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -662,8 +1265,8 @@
     "official": "https://www.igdb.com/games/ambitious-mission",
     "release": "2027-02-09",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -687,8 +1290,8 @@
     "official": "https://www.igdb.com/games/astonishia-story--1",
     "release": "2027-02-11",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -710,8 +1313,8 @@
     "official": "https://www.igdb.com/games/lets-build-a-dungeon",
     "release": "2027-02-11",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -735,8 +1338,8 @@
     "official": "https://www.igdb.com/games/tideward--2",
     "release": "2027-02-11",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -761,8 +1364,8 @@
     "official": "https://www.igdb.com/games/spyder-agent-8",
     "release": "2027-02-11",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -785,8 +1388,8 @@
     "official": "https://www.igdb.com/games/gunny-ascend",
     "release": "2027-02-11",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -811,8 +1414,8 @@
     "official": "https://www.igdb.com/games/demi-and-the-fractured-dream",
     "release": "2027-02-11",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -834,8 +1437,8 @@
     "official": "https://www.igdb.com/games/there-are-no-ghosts-at-the-grand",
     "release": "2027-02-11",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -856,8 +1459,8 @@
     "official": "https://www.igdb.com/games/company-of-heroes-definitive-edition",
     "release": "2027-02-11",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -881,8 +1484,8 @@
     "official": "https://www.igdb.com/games/tomb-raider-legacy-of-atlantis",
     "release": "2027-02-12",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -904,8 +1507,8 @@
     "official": "https://www.igdb.com/games/1000xresist-deluxe-edition",
     "release": "2027-02-12",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -930,8 +1533,8 @@
     "official": "https://www.igdb.com/games/romancing-saga-3-destinies-united-digital-deluxe-version",
     "release": "2027-02-13",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -953,8 +1556,8 @@
     "official": "https://www.igdb.com/games/wake-up--5",
     "release": "2027-02-14",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -979,8 +1582,8 @@
     "official": "https://www.igdb.com/games/paper-perjury",
     "release": "2027-02-15",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1002,8 +1605,8 @@
     "official": "https://www.igdb.com/games/grainlock-new-rift",
     "release": "2027-02-15",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1026,8 +1629,8 @@
     "official": "https://www.igdb.com/games/yu-gi-oh-tag-force-gx",
     "release": "2027-02-16",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1048,8 +1651,8 @@
     "official": "https://www.igdb.com/games/witchfire",
     "release": "2027-02-16",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1075,8 +1678,8 @@
     "official": "https://www.igdb.com/games/among-us-story-on-guard",
     "release": "2027-02-17",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1099,8 +1702,8 @@
     "official": "https://www.igdb.com/games/wheelmates",
     "release": "2027-02-17",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1123,8 +1726,8 @@
     "official": "https://www.igdb.com/games/blades-for-hire",
     "release": "2027-02-17",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1145,8 +1748,8 @@
     "official": "https://www.igdb.com/games/zeverland",
     "release": "2027-02-17",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1169,8 +1772,8 @@
     "official": "https://www.igdb.com/games/fable--1",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1194,8 +1797,8 @@
     "official": "https://www.igdb.com/games/persona-4-revival",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1216,8 +1819,8 @@
     "official": "https://www.igdb.com/games/persona-4-revival-limited-box",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1240,8 +1843,8 @@
     "official": "https://www.igdb.com/games/persona-4-revival-digital-deluxe-edition",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1264,8 +1867,8 @@
     "official": "https://www.igdb.com/games/fable-premium-edition",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1288,8 +1891,8 @@
     "official": "https://www.igdb.com/games/persona-4-revival-digital-premium-edition",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1315,8 +1918,8 @@
     "official": "https://www.igdb.com/games/mr-magpies-harmless-card-game",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1341,8 +1944,8 @@
     "official": "https://www.igdb.com/games/death-park-2",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1367,8 +1970,8 @@
     "official": "https://www.igdb.com/games/monster-jam-mania",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1394,8 +1997,8 @@
     "official": "https://www.igdb.com/games/whisk",
     "release": "2027-02-18",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1420,8 +2023,8 @@
     "official": "https://www.igdb.com/games/the-road-of-dust-and-sorrow",
     "release": "2027-02-19",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1447,8 +2050,8 @@
     "official": "https://www.igdb.com/games/final-fantasy-xiv-evercold-collectors-edition",
     "release": "2027-02-23",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1472,8 +2075,8 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1496,8 +2099,8 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-gs-saikyou-galaxy-combo-set",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1520,8 +2123,8 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-animate-limited-set",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1544,8 +2147,8 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-famitsu-dx-pack",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1568,8 +2171,8 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-gamers-super-limited-edition",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1592,8 +2195,8 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-rakuten-books-exclusive-set",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1616,8 +2219,8 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-wondergoo-original-limited-set",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1640,8 +2243,8 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-premium-box",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1664,8 +2267,8 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-special-premium-box",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1692,8 +2295,8 @@
     "official": "https://www.igdb.com/games/ys-viii-lacrimosa-of-dana",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1715,8 +2318,8 @@
     "official": "https://www.igdb.com/games/azure-memoria",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1739,8 +2342,8 @@
     "official": "https://www.igdb.com/games/d-dot-c-5-da-capo-5-future-link",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1763,8 +2366,8 @@
     "official": "https://www.igdb.com/games/seeker-eye",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1788,8 +2391,8 @@
     "official": "https://www.igdb.com/games/demon-kill-demon-yomi-1984",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1812,8 +2415,8 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-amiami-limited-edition",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1835,8 +2438,8 @@
     "official": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-7net-limited-4-pieces-a6-acrylic-plate-set",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1858,8 +2461,8 @@
     "official": "https://www.igdb.com/games/d-dot-c-5-da-capo-5-future-link-complete-limited-edition",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1882,8 +2485,8 @@
     "official": "https://www.igdb.com/games/aria-blue-i-natsuoto",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1906,8 +2509,8 @@
     "official": "https://www.igdb.com/games/aria-blue-i-natsuoto-famitsu-dx-pack",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1930,8 +2533,8 @@
     "official": "https://www.igdb.com/games/aria-blue-i-natsuoto-wondergoo-original-limited-set",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1957,8 +2560,8 @@
     "official": "https://www.igdb.com/games/the-liar-princess-and-the-blind-prince",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -1982,8 +2585,8 @@
     "official": "https://www.igdb.com/games/the-detectorist-guild",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2008,60 +2611,8 @@
     "official": "https://www.igdb.com/games/warhammer-40000-dark-heresy",
     "release": "2027-02-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
-    "shops": {
-      "amazon": null,
-      "rakuten": null,
-      "yahoo": null
-    }
-  },
-  {
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co750a.jpg",
-    "id": 243071,
-    "title": "アイプラ",
-    "genre": "音楽",
-    "platforms": [
-      "Android",
-      "iOS"
-    ],
-    "maker": "QualiArts",
-    "price": null,
-    "online": null,
-    "official": "https://www.igdb.com/games/idoly-pride",
-    "release": "2027-03-01",
-    "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
-    "shops": {
-      "amazon": null,
-      "rakuten": null,
-      "yahoo": null
-    }
-  },
-  {
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co68kf.jpg",
-    "id": 303595,
-    "title": "Meg's Monster",
-    "genre": "RPG",
-    "platforms": [
-      "Linux",
-      "Android",
-      "PC",
-      "iOS",
-      "PS5",
-      "Mac",
-      "Xbox One",
-      "Switch"
-    ],
-    "maker": "Odencat",
-    "price": null,
-    "online": null,
-    "official": "https://www.igdb.com/games/megs-monster",
-    "release": "2027-03-01",
-    "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2084,8 +2635,8 @@
     "official": "https://www.igdb.com/games/state-of-decay-3",
     "release": "2027-03-02",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2108,8 +2659,8 @@
     "official": "https://www.igdb.com/games/a-heavy-morning",
     "release": "2027-03-02",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2130,8 +2681,8 @@
     "official": "https://www.igdb.com/games/arcane-eats",
     "release": "2027-03-03",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2154,8 +2705,8 @@
     "official": "https://www.igdb.com/games/clutch--1",
     "release": "2027-03-03",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2179,8 +2730,33 @@
     "official": "https://www.igdb.com/games/matcho",
     "release": "2027-03-03",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe3t4.jpg",
+    "id": 539930,
+    "title": "The Wuslers",
+    "genre": "シミュレーション",
+    "platforms": [
+      "Android",
+      "PC",
+      "iOS",
+      "Mac"
+    ],
+    "maker": "Quolz-Systems",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/the-wuslers",
+    "release": "2027-03-03",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2205,8 +2781,8 @@
     "official": "https://www.igdb.com/games/trine-6-together-in-time",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2230,8 +2806,8 @@
     "official": "https://www.igdb.com/games/eternal-anima",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2253,8 +2829,8 @@
     "official": "https://www.igdb.com/games/eternal-anima-limited-edition",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2278,8 +2854,8 @@
     "official": "https://www.igdb.com/games/wo-long-2-wings-of-ember",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2304,8 +2880,8 @@
     "official": "https://www.igdb.com/games/shin-chan-shiro-and-the-coal-town",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2331,8 +2907,8 @@
     "official": "https://www.igdb.com/games/shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2355,8 +2931,8 @@
     "official": "https://www.igdb.com/games/next-the-portopia-serial-murder-case",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2380,8 +2956,8 @@
     "official": "https://www.igdb.com/games/living-dead-outbreak",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2402,8 +2978,8 @@
     "official": "https://www.igdb.com/games/kirby-and-the-world-beyond",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2427,8 +3003,8 @@
     "official": "https://www.igdb.com/games/acornia-mirror-worlds",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2453,8 +3029,8 @@
     "official": "https://www.igdb.com/games/cassette-beasts-2002",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2475,8 +3051,8 @@
     "official": "https://www.igdb.com/games/windblown",
     "release": "2027-03-04",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2499,8 +3075,8 @@
     "official": "https://www.igdb.com/games/gundam-rogue-orbit",
     "release": "2027-03-05",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2522,8 +3098,8 @@
     "official": "https://www.igdb.com/games/petal-runner",
     "release": "2027-03-08",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2545,8 +3121,8 @@
     "official": "https://www.igdb.com/games/frieda-is-changing",
     "release": "2027-03-08",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2569,8 +3145,8 @@
     "official": "https://www.igdb.com/games/rockleaf",
     "release": "2027-03-08",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2594,8 +3170,33 @@
     "official": "https://www.igdb.com/games/grave-seasons",
     "release": "2027-03-09",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc171.jpg",
+    "id": 500824,
+    "title": "Aliens: Fireteam Elite 2",
+    "genre": "シューティング",
+    "platforms": [
+      "Xbox Series X|S",
+      "Switch 2",
+      "PC",
+      "PS5"
+    ],
+    "maker": "Daybreak Game Company",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/aliens-fireteam-elite-2",
+    "release": "2027-03-09",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2617,8 +3218,8 @@
     "official": "https://www.igdb.com/games/trainwatch",
     "release": "2027-03-10",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2639,8 +3240,8 @@
     "official": "https://www.igdb.com/games/shadow-of-the-road",
     "release": "2027-03-10",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2663,8 +3264,8 @@
     "official": "https://www.igdb.com/games/ghost-haunting--1",
     "release": "2027-03-10",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2689,8 +3290,8 @@
     "official": "https://www.igdb.com/games/into-the-dead-our-darkest-days",
     "release": "2027-03-10",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2713,8 +3314,8 @@
     "official": "https://www.igdb.com/games/road-kings",
     "release": "2027-03-11",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2736,8 +3337,8 @@
     "official": "https://www.igdb.com/games/sakunaverse",
     "release": "2027-03-11",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2762,8 +3363,8 @@
     "official": "https://www.igdb.com/games/category-connections",
     "release": "2027-03-11",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2784,8 +3385,8 @@
     "official": "https://www.igdb.com/games/phase-zero--1",
     "release": "2027-03-11",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2809,8 +3410,8 @@
     "official": "https://www.igdb.com/games/my-arms-are-longer-now",
     "release": "2027-03-11",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2833,8 +3434,8 @@
     "official": "https://www.igdb.com/games/the-talos-principle-iii",
     "release": "2027-03-11",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2855,8 +3456,8 @@
     "official": "https://www.igdb.com/games/nautus",
     "release": "2027-03-11",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2880,8 +3481,8 @@
     "official": "https://www.igdb.com/games/nobunagas-ambition-hishou",
     "release": "2027-03-12",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2903,8 +3504,8 @@
     "official": "https://www.igdb.com/games/tremble-of-towers",
     "release": "2027-03-16",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2925,8 +3526,8 @@
     "official": "https://www.igdb.com/games/humankind-ii",
     "release": "2027-03-16",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2950,8 +3551,8 @@
     "official": "https://www.igdb.com/games/007-first-light",
     "release": "2027-03-18",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -2975,8 +3576,8 @@
     "official": "https://www.igdb.com/games/the-apothecary-diaries-the-false-imperial-brother",
     "release": "2027-03-18",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -3000,8 +3601,8 @@
     "official": "https://www.igdb.com/games/xplorite",
     "release": "2027-03-18",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -3022,8 +3623,8 @@
     "official": "https://www.igdb.com/games/the-duskbloods",
     "release": "2027-03-18",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -3047,8 +3648,8 @@
     "official": "https://www.igdb.com/games/blinkino-fishing",
     "release": "2027-03-18",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -3072,8 +3673,33 @@
     "official": "https://www.igdb.com/games/darkness-maze-cube--1",
     "release": "2027-03-19",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc3hi.jpg",
+    "id": 441134,
+    "title": "Scale the Depths",
+    "genre": "シミュレーション",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "PS5",
+      "Mac"
+    ],
+    "maker": "Pretty Soon",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/scale-the-depths",
+    "release": "2027-03-24",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -3097,33 +3723,8 @@
     "official": "https://www.igdb.com/games/super-battle-golf",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
-    "shops": {
-      "amazon": null,
-      "rakuten": null,
-      "yahoo": null
-    }
-  },
-  {
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxii.jpg",
-    "id": 529424,
-    "title": "恋爱，初次见面",
-    "genre": "RPG",
-    "platforms": [
-      "PS4",
-      "PC",
-      "PS5",
-      "Switch"
-    ],
-    "maker": "AirVelocity",
-    "price": null,
-    "online": null,
-    "official": "https://www.igdb.com/games/koihaji-loser-to-lover",
-    "release": "2027-03-25",
-    "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -3146,8 +3747,8 @@
     "official": "https://www.igdb.com/games/girls-und-panzer-all-star-tank-carnival",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -3171,8 +3772,8 @@
     "official": "https://www.igdb.com/games/baptiste",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -3194,8 +3795,8 @@
     "official": "https://www.igdb.com/games/sentimental-graffiti-re",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -3217,8 +3818,8 @@
     "official": "https://www.igdb.com/games/sentimental-graffiti-re-famitsu-dx-pack",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -3240,8 +3841,8 @@
     "official": "https://www.igdb.com/games/sentimental-graffiti-re-wondergoo-original-limited-set",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -3263,8 +3864,8 @@
     "official": "https://www.igdb.com/games/sentimental-graffiti-re-melonbooks-limited-edition",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -3286,8 +3887,8 @@
     "official": "https://www.igdb.com/games/sentimental-graffiti-re-animate-limited-set",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -3311,8 +3912,8 @@
     "official": "https://www.igdb.com/games/winning-post-dreams",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -3336,8 +3937,8 @@
     "official": "https://www.igdb.com/games/mr-records",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
@@ -3360,8 +3961,445 @@
     "official": "https://www.igdb.com/games/gungrave-g-dot-o-r-dot-e-blood-heat",
     "release": "2027-03-25",
     "precision": "確定",
-    "checkedAt": "2026-12-31T03:45:48+09:00",
-    "addedAt": "2026-12-31",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd18.jpg",
+    "id": 529295,
+    "title": "Sale a Devolver",
+    "genre": "シミュレーション",
+    "platforms": [
+      "PC"
+    ],
+    "maker": "Red Tape Studio",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/sale-a-devolver",
+    "release": "2027-04-01",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzcj.jpg",
+    "id": 352349,
+    "title": "Toxic Crusaders",
+    "genre": "アクション",
+    "platforms": [
+      "Xbox Series X|S",
+      "PS4",
+      "PC",
+      "PS5",
+      "Xbox One",
+      "Switch"
+    ],
+    "maker": "Retroware",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/toxic-crusaders--4",
+    "release": "2027-04-01",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coav92.jpg",
+    "id": 478230,
+    "title": "Erosion",
+    "genre": "アドベンチャー",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "PS5"
+    ],
+    "maker": "Lyrical Games",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/erosion--1",
+    "release": "2027-04-02",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdc.jpg",
+    "id": 505090,
+    "title": "Spyro: A Realm Beyond",
+    "genre": "アクション",
+    "platforms": [
+      "Xbox Series X|S",
+      "Switch 2",
+      "PC",
+      "PS5"
+    ],
+    "maker": "Activision",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/spyro-a-realm-beyond",
+    "release": "2027-04-02",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaott.jpg",
+    "id": 379621,
+    "title": "Exodus",
+    "genre": "RPG",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "PS5"
+    ],
+    "maker": "Wizards of the Coast",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/exodus--5",
+    "release": "2027-04-07",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocbgb.jpg",
+    "id": 504721,
+    "title": "Final Fantasy VII Revelation",
+    "genre": "RPG",
+    "platforms": [
+      "Xbox Series X|S",
+      "Switch 2",
+      "PC",
+      "PS5"
+    ],
+    "maker": "Square Enix",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/final-fantasy-vii-revelation",
+    "release": "2027-04-07",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobvt1.jpg",
+    "id": 414553,
+    "title": "Psycho Dead",
+    "genre": "パズル",
+    "platforms": [
+      "PC",
+      "PS5"
+    ],
+    "maker": "MOON CATALYST",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/psycho-dead",
+    "release": "2027-04-15",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77z.jpg",
+    "id": 505145,
+    "title": "Stronghold 4",
+    "genre": "シミュレーション",
+    "platforms": [
+      "PC"
+    ],
+    "maker": "Firefly Studios",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/stronghold-4--1",
+    "release": "2027-04-20",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxp9.jpg",
+    "id": 498521,
+    "title": "Kitaria Fables 2",
+    "genre": "RPG",
+    "platforms": [
+      "Xbox Series X|S",
+      "Switch 2",
+      "PC",
+      "PS5",
+      "Xbox One"
+    ],
+    "maker": "PQube",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/kitaria-fables-2",
+    "release": "2027-04-22",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe41o.jpg",
+    "id": 540140,
+    "title": "Melty Blood: Twi-Lumina - First Press Limited Edition",
+    "genre": "格闘",
+    "platforms": [
+      "PS5",
+      "Switch"
+    ],
+    "maker": "Aniplex",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/melty-blood-twi-lumina-first-press-limited-edition",
+    "release": "2027-04-22",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwjm.jpg",
+    "id": 370984,
+    "title": "Design & Conjure",
+    "genre": "シミュレーション",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "PS5",
+      "Switch"
+    ],
+    "maker": "Tiny Kiwi Games",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/design-and-conjure",
+    "release": "2027-04-23",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codza5.jpg",
+    "id": 481249,
+    "title": "Mega Man: Dual Override",
+    "genre": "アクション",
+    "platforms": [
+      "Xbox Series X|S",
+      "PS4",
+      "Switch 2",
+      "PC",
+      "PS5",
+      "Xbox One",
+      "Switch"
+    ],
+    "maker": "Capcom",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/mega-man-dual-override",
+    "release": "2027-04-23",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co93lp.jpg",
+    "id": 352852,
+    "title": "Mariachi Legends",
+    "genre": "アクション",
+    "platforms": [
+      "Xbox Series X|S",
+      "PC",
+      "PS5",
+      "Switch"
+    ],
+    "maker": "Freedom Games",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/mariachi-legends",
+    "release": "2027-04-27",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7h9g.jpg",
+    "id": 379613,
+    "title": "Pony Island 2: Panda Circus",
+    "genre": "パズル",
+    "platforms": [
+      "PC"
+    ],
+    "maker": "Daniel Mullins Games",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/pony-island-2-panda-circus",
+    "release": "2027-04-27",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocno0.jpg",
+    "id": 462038,
+    "title": "Magical Girl: Taboo Village",
+    "genre": "シミュレーション",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "maker": "Good Smile Company",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/magical-girl-taboo-village--1",
+    "release": "2027-04-27",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxde.jpg",
+    "id": 239807,
+    "title": "Injustice 3",
+    "genre": "格闘",
+    "platforms": [
+      "Xbox Series X|S",
+      "Switch 2",
+      "PC",
+      "PS5"
+    ],
+    "maker": "Warner Bros. Games",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/injustice-3",
+    "release": "2027-04-27",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocryq.jpg",
+    "id": 515258,
+    "title": "Sugar Lies",
+    "genre": "アドベンチャー",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "maker": "Kogado Studio",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/sugar-lies",
+    "release": "2027-04-28",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
+    "shops": {
+      "amazon": null,
+      "rakuten": null,
+      "yahoo": null
+    }
+  },
+  {
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc2z.jpg",
+    "id": 418503,
+    "title": "Lords of the Fallen II",
+    "genre": "RPG",
+    "platforms": [
+      "Xbox Series X|S",
+      "Switch 2",
+      "PC",
+      "PS5"
+    ],
+    "maker": "CI Games",
+    "price": null,
+    "online": null,
+    "official": "https://www.igdb.com/games/lords-of-the-fallen-ii",
+    "release": "2027-04-29",
+    "precision": "確定",
+    "checkedAt": "2027-01-01T03:42:54+09:00",
+    "addedAt": "2027-01-01",
     "shops": {
       "amazon": null,
       "rakuten": null,
