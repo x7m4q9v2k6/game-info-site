@@ -1,13 +1,13 @@
 [
   {
-    "id": "rss-85bf37d056c8a8dc67403eb5318169c847a7f19a4d950fef33e6dec68fdc1736",
+    "id": "rss-bac393d05c09db597e3c91b7c69b7329ce3101e3a59e9bd462a9d04990054744",
     "game": null,
-    "type": "イベント・ガチャ",
-    "headline": "「NGS ver.2」，ニューイヤーキャンペーンを開催",
-    "summary": "",
+    "type": "その他",
+    "headline": "「FFXI」，25周年を迎える2027年の運営方針を公開。ソロプレイの幅を広げる新たなバトルコンテンツや新規クエストを制作中",
+    "summary": "スクウェア・エニックスは本日（2027年1月1日），MMORPG「ファイナルファンタジーXI」の公式サイトで，プロデューサー兼ディレクターの藤戸洋司氏による新年の挨拶を公開し，2027年の運営方針を発表した。現在は新規クエストとして，いく…",
     "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/521/G052100/20261225063/",
-    "published": "2027-01-01T17:00:00+09:00"
+    "url": "https://www.4gamer.net/games/005/G000546/20270101006/",
+    "published": "2027-01-01T22:34:05+09:00"
   },
   {
     "id": "rss-803a75eb268f0cb09595ff3eb92c74055fec017ee05540d869ca8bff60c0e398",
@@ -17,6 +17,16 @@
     "summary": "",
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/842/G084212/20261225041/",
+    "published": "2027-01-01T17:00:00+09:00"
+  },
+  {
+    "id": "rss-85bf37d056c8a8dc67403eb5318169c847a7f19a4d950fef33e6dec68fdc1736",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "「NGS ver.2」，ニューイヤーキャンペーンを開催",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/521/G052100/20261225063/",
     "published": "2027-01-01T17:00:00+09:00"
   },
   {
@@ -588,15 +598,5 @@
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/548/G054848/20261228034/",
     "published": "2026-12-28T20:09:37+09:00"
-  },
-  {
-    "id": "rss-342e5a6b6e047bc44ea4aad3ac9e982dcc2897c9ce80dc014146eb1f04358859",
-    "game": null,
-    "type": "その他",
-    "headline": "わしゃがなTVの最新動画では，「HUNTER×HUNTER」の水見式グッズなどジャンプショップの購入品を紹介。1986年発行のジャンプ本誌も登場",
-    "summary": "本日，声優の中村悠一さんと，フリーライターのマフィア梶田さんによるWeb番組「わしゃがなTV」の最新動画が公開された。今回は，東京・渋谷にあるジャンプショップで購入したグッズを紹介。「HUNTER×HUNTER」の“水見式”をテーマにした…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/991/G999106/20261228013/",
-    "published": "2026-12-28T20:00:00+09:00"
   }
 ]
