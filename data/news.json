@@ -1,5 +1,25 @@
 [
   {
+    "id": "rss-85bf37d056c8a8dc67403eb5318169c847a7f19a4d950fef33e6dec68fdc1736",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "「NGS ver.2」，ニューイヤーキャンペーンを開催",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/521/G052100/20261225063/",
+    "published": "2027-01-01T17:00:00+09:00"
+  },
+  {
+    "id": "rss-803a75eb268f0cb09595ff3eb92c74055fec017ee05540d869ca8bff60c0e398",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "「ソニックランブル パーティ」，アニメ「ソニックプライム」イベントを開催",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/842/G084212/20261225041/",
+    "published": "2027-01-01T17:00:00+09:00"
+  },
+  {
     "id": "rss-1004bafc18a7556ef7f7746c52a3c16ef7ec87560f4d71a44fc6c5e2d6d38f99",
     "game": null,
     "type": "イベント・ガチャ",
@@ -70,16 +90,6 @@
     "published": "2027-01-01T10:00:00+09:00"
   },
   {
-    "id": "rss-b0b11b0a02bbb03ad6ad7a19fb983a670e8482928406c44047fa09a72c345468",
-    "game": null,
-    "type": "その他",
-    "headline": "「D2メガテン」，新★5悪魔「女魔 アグラト」と「女魔 エイシェト」が登場",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/393/G039361/20261225066/",
-    "published": "2027-01-01T10:00:00+09:00"
-  },
-  {
     "id": "rss-77de1c1cc5fdc62eaee27b983945d3dfd4b201ecc62337b0db4afb8787304cf8",
     "game": null,
     "type": "その他",
@@ -87,6 +97,16 @@
     "summary": "",
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/223/G022384/20261225059/",
+    "published": "2027-01-01T10:00:00+09:00"
+  },
+  {
+    "id": "rss-b0b11b0a02bbb03ad6ad7a19fb983a670e8482928406c44047fa09a72c345468",
+    "game": null,
+    "type": "その他",
+    "headline": "「D2メガテン」，新★5悪魔「女魔 アグラト」と「女魔 エイシェト」が登場",
+    "summary": "",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/393/G039361/20261225066/",
     "published": "2027-01-01T10:00:00+09:00"
   },
   {
@@ -578,25 +598,5 @@
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/991/G999106/20261228013/",
     "published": "2026-12-28T20:00:00+09:00"
-  },
-  {
-    "id": "rss-abdbb9c59eb6a00066ef3e448860c211f69235b00f037970fd75020bad523cb8",
-    "game": null,
-    "type": "その他",
-    "headline": "「チェンクロ」，ユニの生き別れの妹「ドゥエ」が登場するフェスを開催",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/223/G022384/20261228012/",
-    "published": "2026-12-28T20:00:00+09:00"
-  },
-  {
-    "id": "rss-6427b4afd632c2239c5d01b399ca1d5e77205390350d92d2a218470bd79a1183",
-    "game": null,
-    "type": "発売",
-    "headline": "妻から反乱の計画を打ち明けられることも。中世風シミュレーション「歴史の終わり」，正式版の発売日が2027年1月11日に決定",
-    "summary": "WorldMapは本日，「歴史の終わり」のPC正式版とPS5/XBOXSeriesX|S版の発売日が，2027年1月11日に決定したと発表した。本作は，架空の中世風世界を舞台にしたシミュレーションゲームだ。プレイヤーは名もなき浪人として旅…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/935/G093580/20261228031/",
-    "published": "2026-12-28T19:58:18+09:00"
   }
 ]
