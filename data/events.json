@@ -342,13 +342,94 @@
     "official": "https://www.igdb.com/games/super-smoothie"
   },
   {
-    "id": 528677,
-    "game": 528677,
-    "name": "Heal Me Faster 発売",
+    "id": 401031,
+    "game": 401031,
+    "name": "13Z: The Zodiac Trials 発売",
     "type": "発売",
-    "start": "2027-01-31T00:00:00+09:00",
+    "start": "2027-01-14T00:00:00+09:00",
     "end": null,
-    "official": "https://www.igdb.com/games/heal-me-faster"
+    "official": "https://www.igdb.com/games/13z-the-zodiac-trials"
+  },
+  {
+    "id": 514224,
+    "game": 514224,
+    "name": "Terranigma 発売",
+    "type": "発売",
+    "start": "2027-01-14T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/terranigma--1"
+  },
+  {
+    "id": 522546,
+    "game": 522546,
+    "name": "Sturmjäger 発売",
+    "type": "発売",
+    "start": "2027-01-14T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/sturmjager"
+  },
+  {
+    "id": 424225,
+    "game": 424225,
+    "name": "Nubby's Number Factory 発売",
+    "type": "発売",
+    "start": "2027-01-14T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/nubbys-number-factory"
+  },
+  {
+    "id": 530574,
+    "game": 530574,
+    "name": "Deck of Robin Hood 発売",
+    "type": "発売",
+    "start": "2027-01-14T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/deck-of-robin-hood"
+  },
+  {
+    "id": 484977,
+    "game": 484977,
+    "name": "Sovereign Tower 発売",
+    "type": "発売",
+    "start": "2027-01-14T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/sovereign-tower"
+  },
+  {
+    "id": 295825,
+    "game": 295825,
+    "name": "Remnants of R'lyeh 発売",
+    "type": "発売",
+    "start": "2027-01-14T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/remnants-of-rlyeh"
+  },
+  {
+    "id": 535427,
+    "game": 535427,
+    "name": "Game of Rebirth 発売",
+    "type": "発売",
+    "start": "2027-01-14T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/game-of-rebirth"
+  },
+  {
+    "id": 481917,
+    "game": 481917,
+    "name": "Bounty Sisters 発売",
+    "type": "発売",
+    "start": "2027-01-14T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/bounty-sisters"
+  },
+  {
+    "id": 468377,
+    "game": 468377,
+    "name": "怪物实验室模拟器 発売",
+    "type": "発売",
+    "start": "2027-01-14T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/monster-lab-simulator"
   },
   {
     "id": 486440,
@@ -1008,24 +1089,6 @@
     "official": "https://www.igdb.com/games/warhammer-40000-dark-heresy"
   },
   {
-    "id": 235993,
-    "game": 235993,
-    "name": "State of Decay 3 発売",
-    "type": "発売",
-    "start": "2027-03-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/state-of-decay-3"
-  },
-  {
-    "id": 447840,
-    "game": 447840,
-    "name": "A Heavy Morning 発売",
-    "type": "発売",
-    "start": "2027-03-02T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/a-heavy-morning"
-  },
-  {
     "id": 448268,
     "game": 448268,
     "name": "Arcane Eats 発売",
@@ -1512,24 +1575,6 @@
     "official": "https://www.igdb.com/games/gungrave-g-dot-o-r-dot-e-blood-heat"
   },
   {
-    "id": 529295,
-    "game": 529295,
-    "name": "Sale a Devolver 発売",
-    "type": "発売",
-    "start": "2027-04-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/sale-a-devolver"
-  },
-  {
-    "id": 352349,
-    "game": 352349,
-    "name": "Toxic Crusaders 発売",
-    "type": "発売",
-    "start": "2027-04-01T00:00:00+09:00",
-    "end": null,
-    "official": "https://www.igdb.com/games/toxic-crusaders--4"
-  },
-  {
     "id": 478230,
     "game": 478230,
     "name": "Erosion 発売",
@@ -1672,5 +1717,14 @@
     "start": "2027-04-29T00:00:00+09:00",
     "end": null,
     "official": "https://www.igdb.com/games/lords-of-the-fallen-ii"
+  },
+  {
+    "id": 477637,
+    "game": 477637,
+    "name": "Ratchet & Clank: Ranger Rumble 発売",
+    "type": "発売",
+    "start": "2027-05-01T00:00:00+09:00",
+    "end": null,
+    "official": "https://www.igdb.com/games/ratchet-and-clank-ranger-rumble"
   }
 ]
