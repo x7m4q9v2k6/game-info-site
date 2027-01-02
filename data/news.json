@@ -1,5 +1,35 @@
 [
   {
+    "id": "rss-de5ba637718f4e01f9c0cf0a89e9e47ab103fecc743ddc92e27d3adc5d1c8af9",
+    "game": null,
+    "type": "イベント・ガチャ",
+    "headline": "「VRChat」，年越しイベントで同時接続が20万人を突破。過去最高の記録に",
+    "summary": "VRChatは本日（2027年1月2日），同社が運営する「VRChat」の同時接続者数が年越しイベントで過去最高の20万人以上に達したと公式Blueskyで発表した。前年の年越しと比べて約5万人の増加となる。ログインなどに一時的な障害が発…",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/794/G079439/20270102001/",
+    "published": "2027-01-02T13:19:37+09:00"
+  },
+  {
+    "id": "rss-e716c1e8a3b71daa4a0f8393379b39c865254c14ca1b29adec8047ed24c1ea2c",
+    "game": null,
+    "type": "その他",
+    "headline": "「ファイアーエムブレム 万紫千紅」の感想。私はたぶん，このゲームがけっこう嫌いだが，かなり大好きだ",
+    "summary": "Switch2「ファイアーエムブレム万紫千紅」の感想を語る。1週間で100時間遊んだゲームは人生初かもしれない。クリアは約3週間で計218時間。なお，本稿は“クリアした人にだけ”向けるので，未クリア者はよせ行くなバッカニア。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/945/G094545/20261228017/",
+    "published": "2027-01-02T12:00:00+09:00"
+  },
+  {
+    "id": "rss-c23b8b7e3563d027b3a0746dfeec4e55f67a6cbf1abdbc5ff78f1a76d22f367e",
+    "game": null,
+    "type": "その他",
+    "headline": "「グランド・セフト・オートVI」が描く「もうひとつの現実」。現実味を増したオープンワールドは，なぜ賛否を呼ぶのか",
+    "summary": "2026年，最大の注目作といえば「グランド・セフト・オートVI」だろう。名実ともにオープンワールドの歴史的到達点として称賛されている一方，プレイヤーの反応は一様ではない。オープンワールドゲームが辿り着いた最先端について考察してみたい。",
+    "source": "4Gamer.net",
+    "url": "https://www.4gamer.net/games/758/G075801/20261224040/",
+    "published": "2027-01-02T11:00:00+09:00"
+  },
+  {
     "id": "rss-bac393d05c09db597e3c91b7c69b7329ce3101e3a59e9bd462a9d04990054744",
     "game": null,
     "type": "その他",
@@ -568,35 +598,5 @@
     "source": "4Gamer.net",
     "url": "https://www.4gamer.net/games/550/G055019/20261226001/",
     "published": "2026-12-28T21:00:00+09:00"
-  },
-  {
-    "id": "rss-ad41e9cfdb9cf06d8d9edff9e88b4f9973fcb88a2b4216371b1b61512fdc2caf",
-    "game": null,
-    "type": "イベント・ガチャ",
-    "headline": "オトメイトのファンイベント「Dessert de Otomate 2027」，配信チケットを販売開始。各種配信チケットの特典も公開",
-    "summary": "アイディアファクトリーの女性向けゲームブランド「オトメイト」は本日（2026年12月28日），2027年2月14日に開催するファンイベント「DessertdeOtomate2027」の配信チケットの販売を開始した。各種配信チケットの特典も…",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/828/G082877/20261228036/",
-    "published": "2026-12-28T20:41:40+09:00"
-  },
-  {
-    "id": "rss-372129c3015829edc84b243139709bfb8fe37dfa9bbf96b44e9ede77472f8aff",
-    "game": null,
-    "type": "その他",
-    "headline": "「The Monster: Tiny Hatch」など，G123の新作3タイトルの事前登録を開始",
-    "summary": "",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/070/G107080/20261228035/",
-    "published": "2026-12-28T20:23:07+09:00"
-  },
-  {
-    "id": "rss-714f5cf4b584f5591d2678950d4a78815dcbbac6f49a4e9c6adbc255d33b0570",
-    "game": null,
-    "type": "その他",
-    "headline": "「ドルフロ2」，コミックマーケット109の出展ブースの見どころを紹介",
-    "summary": "「ドールズフロントライン2：エクシリウム」が，12月29日〜31日開催の「コミックマーケット109」に出展する。見どころを紹介。",
-    "source": "4Gamer.net",
-    "url": "https://www.4gamer.net/games/548/G054848/20261228034/",
-    "published": "2026-12-28T20:09:37+09:00"
   }
 ]
